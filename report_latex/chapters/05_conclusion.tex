@@ -1,0 +1,73 @@
+\chapter{Kết luận và hướng phát triển}
+\label{chap:conclusion}
+
+\section{Kết luận}
+
+Project đã xây dựng và thực thi trọn vẹn một pipeline efficient fine-tuning cho bài toán tuân thủ chỉ dẫn tiếng Việt. Qwen2.5-1.5B Base được fine-tune trên 3.000 mẫu Vietnamese Alpaca bằng ba phương pháp LoRA FP16, QLoRA NF4 và LoRA+ FP16. Toàn bộ thí nghiệm chạy trên một NVIDIA Tesla T4 với cùng split, prompt template, số epoch và cấu hình adapter. Việc đánh giá dùng 200 mẫu validation để theo dõi loss và 105 prompt SEA-IFEval độc lập để đo hành vi ngoài tập huấn luyện.
+
+Về hiệu quả tham số, mỗi phương pháp chỉ cập nhật 18.464.768 tham số, tương ứng 1,182\% tổng số tham số logic. Adapter trọng số khoảng 70,49 MB. Điều này đáp ứng trực tiếp mục tiêu PEFT: thay vì tạo một bản model đầy đủ mới, project chỉ lưu phần sai khác low-rank nhỏ và có thể gắn vào base model khi suy luận.
+
+Về tối ưu hóa, LoRA+ đạt validation loss tốt nhất 0,966207, tiếp theo là LoRA 0,972923 và QLoRA 1,002353. Cả ba đều đạt checkpoint tốt nhất sau epoch 1; epoch thứ hai tiếp tục giảm training loss nhưng validation loss tăng nhẹ. Kết quả củng cố vai trò của validation set và cơ chế chọn checkpoint thay vì mặc định dùng trạng thái cuối cùng.
+
+Về instruction following, Base đạt 35,24\% language-normalized accuracy. LoRA tăng lên 39,05\%, QLoRA đạt cao nhất 40,00\%, còn LoRA+ đạt 36,19\%. Correct-language rate tăng rõ từ 80,95\% lên 92,38\% với LoRA và QLoRA, và 91,43\% với LoRA+. Kiểm định cặp cho thấy cải thiện ngôn ngữ có ý nghĩa, trong khi mức tăng constraint tổng thể chưa có ý nghĩa thống kê. Vì vậy, kết luận trung thực là fine-tuning thành công rõ ở khả năng duy trì tiếng Việt và thành công ở mức khiêm tốn đối với constraint following.
+
+Về tài nguyên, LoRA hoàn thành trong 49,50 phút với throughput 477,13 token/s. QLoRA giảm peak training VRAM từ 4,872 GB xuống 4,015 GB và peak inference VRAM từ 3,017 GB xuống 1,213 GB, nhưng kéo dài thời gian huấn luyện lên 67,00 phút. LoRA+ gần như có cùng chi phí với LoRA. Kết quả minh họa đúng bản chất của efficient fine-tuning: ``efficient'' là một vector gồm tham số, bộ nhớ, thời gian, chất lượng và lưu trữ, không phải một con số duy nhất.
+
+Nếu phải chọn một cấu hình từ thí nghiệm hiện tại, LoRA là lựa chọn cân bằng cho T4 khi model đã vừa bộ nhớ; QLoRA là lựa chọn ưu tiên khi VRAM là ràng buộc cứng hoặc muốn mở rộng lên model lớn hơn. Chưa có cơ sở chọn LoRA+ cho production từ một run này, dù loss tốt hơn và chi phí không tăng.
+
+\section{Những bài học kỹ thuật}
+
+\subsection{Loss và benchmark đo hai đối tượng khác nhau}
+
+Validation loss thấp không bảo đảm constraint accuracy cao. LoRA+ là ví dụ rõ nhất: nó dự đoán completion Vi-Alpaca tốt nhất nhưng không đạt điểm SEA-IFEval tốt nhất. Vì thế, một project fine-tuning cần ít nhất một metric nội miền dùng cho tối ưu hóa và một benchmark hành vi ngoài miền. Chỉ báo cáo loss sẽ không trả lời được mô hình có làm theo chỉ dẫn hay không.
+
+\subsection{QLoRA không mặc nhiên nhanh hơn}
+
+Lượng tử hóa 4-bit giảm bộ nhớ base weight nhưng cần dequantization trong quá trình tính toán. Trên Tesla T4 và stack phần mềm của project, QLoRA chậm hơn LoRA. Điều này không phải lỗi triển khai; nó là trade-off hợp lý. QLoRA phát huy giá trị khi không lượng tử hóa thì model không vừa GPU hoặc phải giảm batch/sequence length quá nhiều.
+
+\subsection{Benchmark nhỏ cần số đếm và paired analysis}
+
+Với 105 prompt, một mẫu tương ứng gần một điểm phần trăm. Báo cáo thêm số đúng, Wilson interval và McNemar exact giúp tránh kết luận quá mức từ mức tăng 3--5 điểm. Phân tích subcategory năm mẫu chỉ nên dùng để phát hiện kiểu lỗi. Đây là một bài học thực hành quan trọng khi benchmark tiếng Việt có quy mô hạn chế.
+
+\subsection{Artifact là một phần của kết quả}
+
+Notebook không chỉ lưu adapter mà còn lưu split manifest, dữ liệu sau làm sạch, training log, peak memory, generation từng mẫu, checker, hash và môi trường. Nhờ đó có thể kiểm tra LoRA+ thật sự dùng learning-rate ratio 16, có thể tái chấm response mà không sinh lại, và có thể truy vết một điểm tổng xuống response cụ thể. Đối với project môn học về kỹ thuật fine-tuning, khả năng giải thích và tái lập này có giá trị tương đương một biểu đồ điểm số.
+
+\section{Hướng phát triển}
+
+\subsection{Thực nghiệm nhiều seed}
+
+Ưu tiên cao nhất là chạy ít nhất ba seed cho mỗi phương pháp. Khi đó có thể báo cáo trung bình, độ lệch chuẩn và khoảng tin cậy giữa các run. Để giữ ngân sách, có thể huấn luyện một epoch vì cả ba cấu hình hiện tại đều chọn checkpoint epoch 1. Đây là mở rộng có giá trị khoa học lớn hơn việc chỉ tăng epoch.
+
+\subsection{Tìm kiếm siêu tham số có kiểm soát}
+
+LoRA+ nên được thử với ratio $\{4,8,16,32\}$ và learning rate $A$ khác nhau; LoRA/QLoRA có thể thử rank $\{8,16,32\}$, alpha và target module. Mỗi thí nghiệm phải dùng cùng split và không dùng SEA-IFEval để chọn hyperparameter, tránh biến test set thành validation set. Lựa chọn vẫn dựa trên validation loss hoặc một validation benchmark riêng.
+
+\subsection{Nâng chất lượng dữ liệu}
+
+Vi-Alpaca có quy mô lớn nhưng project mới lấy ngẫu nhiên 3.000 mẫu. Có thể xây dựng sampling cân bằng theo dạng nhiệm vụ, độ dài và định dạng; lọc response lặp, code lỗi hoặc tiếng Việt kém tự nhiên; bổ sung các mẫu constraint như JSON, số đoạn, từ cấm và vị trí chuỗi. Kết quả subcategory gợi ý thiếu dữ liệu cho repeat exact, two responses và cấu trúc phức tạp.
+
+\subsection{Mở rộng đánh giá}
+
+SEA-IFEval nên được giữ làm benchmark constraint chính, đồng thời bổ sung:
+\begin{itemize}
+  \item một tập prompt tiếng Việt do người đánh giá xây dựng và đóng băng trước khi thử model;
+  \item chấm cặp ẩn danh về helpfulness, fluency, relevance và factuality;
+  \item benchmark kiến thức/lập luận tiếng Việt phù hợp nếu mục tiêu mở rộng ngoài instruction following;
+  \item đánh giá hội thoại nhiều lượt và độ bền trước prompt dài;
+  \item đo latency, năng lượng và memory trên nhiều GPU hoặc môi trường local.
+\end{itemize}
+
+Nếu dùng LLM-as-a-judge, cần mô tả model judge, rubric, thứ tự response, kiểm tra position bias và đối chiếu một phần với người chấm. Checker xác định như SEA-IFEval vẫn nên là trụ cột vì minh bạch và có thể tái chạy.
+
+\subsection{Mở rộng mô hình và phương pháp}
+
+Khi có GPU phù hợp, pipeline có thể áp dụng cho Qwen2.5-3B/7B hoặc một base model đa ngôn ngữ khác. QLoRA nhiều khả năng trở nên quan trọng hơn khi kích thước tăng. Các biến thể như DoRA, rsLoRA, rank allocation hoặc adapter composition có thể bổ sung, nhưng mỗi phương pháp mới cần một giả thuyết rõ ràng và ngân sách so sánh công bằng. Mục tiêu không nên là tăng số tên phương pháp mà là hiểu cơ chế nào tạo ra thay đổi.
+
+\subsection{Triển khai}
+
+Adapter tốt nhất có thể được merge với base model cho deployment đơn lẻ hoặc giữ tách rời để thay đổi tác vụ linh hoạt. Trước triển khai cần bổ sung safety evaluation, factuality, prompt injection, kiểm tra giấy phép và theo dõi regression. Quantization phục vụ huấn luyện không đồng nghĩa cấu hình suy luận tối ưu; nên benchmark riêng GGUF/AWQ/GPTQ hoặc engine phù hợp thiết bị đích.
+
+\section{Kết lời}
+
+Đồ án cho thấy một pipeline nhỏ, được kiểm soát và lưu artifact đầy đủ có thể giúp hiểu sâu các kỹ thuật fine-tuning hơn một ứng dụng gọi API đơn thuần. Kết quả không chỉ là adapter tốt hơn Base vài điểm, mà còn là hiểu được vì sao loss, VRAM, tốc độ và instruction following có thể đi theo các hướng khác nhau. Đây là nền tảng phù hợp để mở rộng thành nghiên cứu lớn hơn khi có thêm thời gian và tài nguyên.

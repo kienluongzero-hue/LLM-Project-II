@@ -1,0 +1,16 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Cấu trúc một lớp tuyến tính được bổ sung LoRA. Trọng số gốc đóng băng; chỉ hai ma trận low-rank nhận gradient.\relax }}{7}{figure.caption.7}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Luồng tính toán khái quát của QLoRA. Việc giải lượng tử giảm dung lượng lưu base nhưng tạo thêm overhead runtime.\relax }}{9}{figure.caption.8}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Pipeline thực nghiệm từ dữ liệu đến đánh giá và báo cáo.\relax }}{13}{figure.caption.10}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Phân bố độ dài token của prompt cộng completion sau làm sạch. Đường dọc biểu thị ngưỡng 512 và 1.024 token.\relax }}{15}{figure.caption.12}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Training loss và validation loss của LoRA FP16.\relax }}{22}{figure.caption.17}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Training loss và validation loss của QLoRA NF4.\relax }}{22}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Training loss và validation loss của LoRA+ FP16.\relax }}{23}{figure.caption.19}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces So sánh chất lượng tuân thủ chỉ dẫn và hiệu quả tài nguyên.\relax }}{25}{figure.caption.25}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }

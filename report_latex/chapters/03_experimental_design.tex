@@ -1,0 +1,244 @@
+\chapter{Thiết kế thực nghiệm}
+\label{chap:design}
+
+\section{Tổng quan pipeline}
+
+Pipeline được xây dựng dưới dạng một notebook có thể chạy tuần tự trên Kaggle. Mỗi giai đoạn lưu artifact ngay sau khi hoàn thành để tránh mất toàn bộ kết quả nếu session bị ngắt. Luồng tổng quát được trình bày ở \cref{fig:pipeline}.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=0.85cm,
+  box/.style={draw,rounded corners,minimum width=11.8cm,minimum height=0.85cm,align=center},
+  arr/.style={-{Latex[length=2.5mm]},thick,primary}
+]
+\node[box,fill=lightblue] (data) {Tải Vi-Alpaca $\rightarrow$ làm sạch $\rightarrow$ token audit $\rightarrow$ split cố định};
+\node[box,fill=lightgray,below=of data] (base) {Tải Qwen2.5-1.5B Base và tokenizer tại revision cố định};
+\node[box,fill=lightblue,below=of base] (train) {Huấn luyện tuần tự LoRA FP16, QLoRA NF4 và LoRA+ FP16};
+\node[box,fill=lightgray,below=of train] (save) {Lưu adapter, training log, loss curve, VRAM, throughput và config};
+\node[box,fill=lightblue,below=of save] (eval) {Sinh response SEA-IFEval cho Base và ba adapter bằng greedy decoding};
+\node[box,fill=lightgray,below=of eval] (score) {Checker chính thức $\rightarrow$ metric tổng $\rightarrow$ subcategory $\rightarrow$ paired analysis};
+\node[box,fill=lightblue,below=of score] (report) {Bảng so sánh, hình, ví dụ định tính và archive tái lập};
+\draw[arr] (data)--(base);
+\draw[arr] (base)--(train);
+\draw[arr] (train)--(save);
+\draw[arr] (save)--(eval);
+\draw[arr] (eval)--(score);
+\draw[arr] (score)--(report);
+\end{tikzpicture}
+\caption{Pipeline thực nghiệm từ dữ liệu đến đánh giá và báo cáo.}
+\label{fig:pipeline}
+\end{figure}
+
+Thiết kế tuần tự chỉ dùng GPU 0 dù Kaggle cung cấp hai T4. Quyết định này giữ phép đo bộ nhớ nhất quán và tránh phụ thuộc vào data parallel. Sau mỗi phương pháp, model và trainer được giải phóng, garbage collector được gọi và CUDA cache được dọn trước khi tải model kế tiếp.
+
+\section{Mô hình nền}
+
+Base model là \code{Qwen/Qwen2.5-1.5B}, phát hành dưới giấy phép Apache 2.0 \cite{qwenmodelcard,yang2024qwen25}. Artifact ghi nhận tổng số tham số logic sau khi gắn adapter là 1.562.179.072. Kích thước này phù hợp với T4: FP16 base weights vào khoảng vài GB, còn phần bộ nhớ còn lại dành cho activation, adapter, gradient và optimizer state.
+
+Project dùng bản Base thay vì \code{Qwen2.5-1.5B-Instruct}. Nếu dùng bản Instruct, mô hình đã trải qua post-training và có thể đạt SEA-IFEval cao ngay từ đầu, làm giảm khả năng quan sát tác động của 3.000 mẫu tiếng Việt. Base model cung cấp baseline rõ hơn cho câu hỏi liệu SFT quy mô nhỏ có thay đổi hành vi hay không.
+
+Tokenizer được tải cùng model. Nếu chưa có pad token, EOS token được dùng làm pad token. Padding side là right trong huấn luyện và left trong batched generation logic; mỗi request đánh giá trong project dùng batch size 1. Revision/commit hash, config model và tokenizer artifacts được lưu để hỗ trợ tái lập.
+
+\section{Dữ liệu huấn luyện Vietnamese Alpaca}
+
+Dataset \code{bkai-foundation-models/vi-alpaca} chứa các cột \code{instruction}, \code{input} và \code{output} \cite{bkai2024vialpaca}. Tổng số record ban đầu là 50.006. Dữ liệu phù hợp SFT vì bao phủ nhiều kiểu yêu cầu như giải thích, viết lại, hỏi đáp, sinh code và tạo nội dung có cấu trúc.
+
+\subsection{Quy trình làm sạch}
+
+Các bước preprocessing được áp dụng theo thứ tự:
+\begin{enumerate}
+  \item Chuyển giá trị thiếu thành chuỗi rỗng và chuẩn hóa CRLF/CR về newline.
+  \item Chỉ loại whitespace ở đầu và cuối; không gộp whitespace bên trong nhằm bảo toàn code indentation và paragraph structure.
+  \item Loại record có instruction hoặc output rỗng.
+  \item Tạo khóa dedup bằng cách case-fold và gộp whitespace chỉ trong bản sao dùng so sánh; không sửa nội dung huấn luyện.
+  \item Ghép prompt và completion, thêm EOS rồi token hóa không truncation để đo độ dài thật.
+  \item Loại mẫu dài hơn 1.024 token trước khi lấy split.
+  \item Shuffle bằng seed 42; lấy 3.000 mẫu đầu làm train và 200 mẫu tiếp theo làm validation.
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\caption{Kết quả làm sạch dữ liệu Vietnamese Alpaca.}
+\label{tab:cleaning}
+\begin{tabular}{lr}
+\toprule
+\textbf{Chỉ số} & \textbf{Giá trị} \\
+\midrule
+Số record ban đầu & 50.006 \\
+Record rỗng bị loại & 1 \\
+Prompt trùng chính xác bị loại & 0 \\
+Record sạch duy nhất & 50.005 \\
+Record dài hơn 1.024 token & 68 \\
+Tỷ lệ dài hơn 1.024 token & 0,136\% \\
+Record đủ điều kiện & 49.937 \\
+Train split & 3.000 \\
+Validation split & 200 \\
+Seed & 42 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Không phát hiện duplicate theo khóa instruction--input trong bản dataset đã tải. Điều này không chứng minh không có near-duplicate về ngữ nghĩa, nhưng loại trừ trùng lặp văn bản trực tiếp theo chuẩn hóa đã mô tả. Split manifest lưu source index, split và token length của từng mẫu được chọn.
+
+\subsection{Phân bố độ dài}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth]{token_length_distribution.png}
+\caption{Phân bố độ dài token của prompt cộng completion sau làm sạch. Đường dọc biểu thị ngưỡng 512 và 1.024 token.}
+\label{fig:length-dist}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Thống kê độ dài token trên 50.005 record sạch.}
+\label{tab:length-stats}
+\begin{tabular}{lr@{\qquad}lr}
+\toprule
+\textbf{Thống kê} & \textbf{Token} & \textbf{Thống kê} & \textbf{Token} \\
+\midrule
+Trung bình & 241,45 & Trung vị & 196 \\
+Độ lệch chuẩn & 169,42 & P90 & 481 \\
+Nhỏ nhất & 20 & P95 & 553 \\
+P99 & 702 & Lớn nhất & 2.557 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Nếu chọn max length 512, khoảng 7,47\% dữ liệu sẽ bị truncation hoặc phải loại. Với 1.024, tỷ lệ chỉ còn 0,136\%. Project chọn 1.024 để bảo toàn gần như toàn bộ nội dung mà vẫn phù hợp bộ nhớ T4. Mẫu vượt ngưỡng được loại thay vì truncate, vì truncation có thể cắt mất EOS hoặc phần cuối câu trả lời, tạo tín hiệu huấn luyện sai.
+
+\section{Prompt template và định nghĩa completion}
+
+Prompt được tạo theo ba phần: chỉ dẫn, dữ liệu đầu vào tùy chọn và marker trả lời. Khi \code{input} rỗng, phần dữ liệu đầu vào không xuất hiện. Completion là output chuẩn hóa cộng EOS token. Cách tách prompt/completion cho phép TRL áp dụng completion-only loss và tự kiểm tra EOS.
+
+Ví dụ khái niệm:
+\begin{lstlisting}
+prompt = "### Chi dan:\n" + instruction
+if input_text:
+    prompt += "\n\n### Du lieu dau vao:\n" + input_text
+prompt += "\n\n### Tra loi:\n"
+completion = output + eos_token
+\end{lstlisting}
+
+Template không dùng chat template của Qwen Instruct vì checkpoint là Base và dữ liệu Vi-Alpaca đã có cấu trúc instruction--response. Khi đánh giá SEA-IFEval, prompt benchmark cũng được đặt vào cùng template để Base và ba adapter nhận input giống nhau.
+
+\section{Cấu hình huấn luyện chung}
+
+\begin{table}[H]
+\centering
+\caption{Hyperparameter chung của ba phương pháp.}
+\label{tab:common-hparams}
+\begin{tabularx}{\textwidth}{YlYl}
+\toprule
+\textbf{Tham số} & \textbf{Giá trị} & \textbf{Tham số} & \textbf{Giá trị} \\
+\midrule
+Epoch & 2 & Max length & 1.024 \\
+Micro batch size & 1 & Gradient accumulation & 16 \\
+Effective batch size & 16 & Optimizer class & AdamW \\
+Scheduler & Cosine & Warmup ratio & 0,03 \\
+Weight decay & 0 & Max grad norm & 1,0 \\
+Gradient checkpointing & Có & Precision compute & FP16 \\
+LoRA rank & 16 & LoRA alpha & 32 \\
+LoRA dropout & 0,05 & Target modules & All linear \\
+Loss & Completion-only & Seed/data seed & 42 \\
+Packing & Không & Save/eval strategy & Mỗi epoch \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Mỗi epoch có $\lceil 3000/16\rceil=188$ optimizer step, nên hai epoch tạo 376 step. Evaluation được thực hiện cuối mỗi epoch. \code{load\_best\_model\_at\_end=True} chọn checkpoint có validation loss thấp nhất. Sau khi train kết thúc, project gọi evaluate lần cuối trên model đã khôi phục; vì vậy training log có thể chứa một điểm evaluation bổ sung tại epoch 2 mang loss của best checkpoint.
+
+\subsection{LoRA FP16}
+
+Base model được tải FP16 và chuyển lên GPU. PEFT chèn adapter rank 16 vào all-linear modules. AdamW dùng learning rate $2\times10^{-4}$. Đây là reference method để so QLoRA và LoRA+.
+
+\subsection{QLoRA NF4}
+
+Base model được tải bằng BitsAndBytes với \code{load\_in\_4bit=True}, quant type NF4, double quantization và FP16 compute. Hàm \code{prepare\_model\_for\_kbit\_training} đóng băng và chuẩn bị layer phù hợp trước khi gắn cùng LoRA config. Learning rate và các hyperparameter còn lại giống LoRA.
+
+\subsection{LoRA+ FP16}
+
+Base model và adapter giống LoRA FP16. Khác biệt nằm ở optimizer: nhóm $A$ dùng learning rate $5\times10^{-5}$, nhóm $B$ dùng $8\times10^{-4}$, tỷ lệ 16. Scheduler cosine nhân cùng hệ số decay lên learning rate ban đầu của từng param group. File optimizer config được lưu riêng để chứng minh LoRA+ không chỉ tồn tại dưới dạng biến cấu hình mà thực sự được đưa vào trainer.
+
+\begin{table}[H]
+\centering
+\caption{Khác biệt có chủ ý giữa ba run huấn luyện.}
+\label{tab:method-config}
+\begin{tabular}{llll}
+\toprule
+ & \textbf{LoRA} & \textbf{QLoRA} & \textbf{LoRA+} \\
+\midrule
+Base precision & FP16 & NF4 4-bit & FP16 \\
+Learning rate $A$ & $2\times10^{-4}$ & $2\times10^{-4}$ & $5\times10^{-5}$ \\
+Learning rate $B$ & $2\times10^{-4}$ & $2\times10^{-4}$ & $8\times10^{-4}$ \\
+LR ratio $B/A$ & 1 & 1 & 16 \\
+Rank/alpha & 16/32 & 16/32 & 16/32 \\
+Trainable params & 18.464.768 & 18.464.768 & 18.464.768 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Thiết kế đánh giá SEA-IFEval}
+
+SEA-IFEval được tải với config \code{vi}, split \code{eval}; notebook assert đúng 105 mẫu. Kiểm tra overlap chuẩn hóa giữa prompt benchmark và instruction--input của 3.000 mẫu train cho kết quả 0. Đây là exact normalized overlap, không loại trừ hoàn toàn near-duplicate hay dữ liệu benchmark từng xuất hiện trong pretraining của base model.
+
+Checker được tải trực tiếp từ repository SEA-HELM. Notebook lưu URL và SHA-256 \code{c397e596...66af}. Việc lưu file nguồn cùng archive giúp tái lập kết quả ngay cả khi branch chính của repository thay đổi sau này.
+
+Generation dùng cùng cấu hình cho mọi model:
+\begin{itemize}
+  \item greedy decoding, \code{do\_sample=False};
+  \item tối đa 1.024 new tokens;
+  \item batch size 1;
+  \item EOS và pad token từ tokenizer Qwen;
+  \item cùng prompt template;
+  \item không merge adapter vào base trước inference.
+\end{itemize}
+
+Mỗi generation được append ngay vào \code{generations.jsonl} kèm example ID, prompt, response, token count và thời gian. Khi cell chạy lại, các ID hoàn thành được tái sử dụng. Cơ chế này đã tránh phải sinh lại 105 response Base sau khi phát hiện khác biệt API của \code{fast-langdetect}.
+
+Sau generation, checker đánh giá constraint, detector kiểm tra ngôn ngữ và notebook lưu CSV per-example, CSV theo subcategory và JSON metric tổng. Cùng một evaluator được dùng cho Base, LoRA, QLoRA và LoRA+.
+
+\section{Môi trường thực nghiệm}
+
+\begin{table}[H]
+\centering
+\caption{Môi trường phần cứng và phần mềm chính.}
+\label{tab:environment}
+\begin{tabular}{ll}
+\toprule
+\textbf{Thành phần} & \textbf{Phiên bản/cấu hình} \\
+\midrule
+Nền tảng & Kaggle, Linux x86\_64 \\
+Python & 3.13.16 \\
+GPU sử dụng & NVIDIA Tesla T4 \\
+VRAM khả dụng theo PyTorch & 14,56 GiB \\
+CUDA / cuDNN & 13.0 / 9.2.7 \\
+PyTorch & 2.11.0+cu130 \\
+Transformers & 4.57.6 \\
+Datasets & 3.6.0 \\
+Accelerate & 1.16.0 \\
+PEFT & 0.22.0 \\
+TRL & 0.19.1 \\
+BitsAndBytes & 0.48.2 \\
+fast-langdetect & 1.2.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Kaggle báo hai GPU T4 trong \code{nvidia-smi}, nhưng biến \code{CUDA\_VISIBLE\_DEVICES=0} giới hạn process vào một GPU. Các cảnh báo dependency từ những package Kaggle không dùng trong project, như Gradio hoặc BigFrames, không ảnh hưởng code path huấn luyện. Phiên bản thực tế được lưu từ \code{importlib.metadata} và toàn bộ \code{pip freeze} được đưa vào artifact.
+
+\section{Nguyên tắc tái lập và kiểm soát sai lệch}
+
+Các quyết định sau được áp dụng để giảm sai lệch:
+\begin{enumerate}
+  \item Dùng cùng source indices cho cả ba phương pháp.
+  \item Cố định seed Python, NumPy, PyTorch, Trainer và data seed bằng 42.
+  \item Không thay đổi baseline sau khi xem kết quả SEA-IFEval.
+  \item Chọn best checkpoint chỉ bằng validation loss, không dùng test score.
+  \item Đánh giá mọi model bằng cùng prompt và decoding.
+  \item Lưu raw generation để có thể audit checker.
+  \item Báo cáo cả kết quả có lợi và bất lợi, bao gồm LoRA+ không vượt LoRA.
+\end{enumerate}
+
+Determinism tuyệt đối trên GPU không được bảo đảm vì một số CUDA kernel có thể không deterministic. Tuy nhiên, decoding không sampling và cùng một saved adapter làm giảm phần lớn biến thiên inference. Giới hạn còn lại được thảo luận ở \cref{sec:limitations}.

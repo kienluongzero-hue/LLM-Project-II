@@ -1,0 +1,35 @@
+\chapter*{Danh mục từ viết tắt và ký hiệu}
+\addcontentsline{toc}{chapter}{Danh mục từ viết tắt và ký hiệu}
+
+\begin{longtable}{p{3.0cm}p{10.8cm}}
+\toprule
+\textbf{Từ viết tắt} & \textbf{Ý nghĩa} \\
+\midrule
+LLM & Large Language Model -- mô hình ngôn ngữ lớn. \\
+SFT & Supervised Fine-tuning -- tinh chỉnh có giám sát. \\
+PEFT & Parameter-Efficient Fine-tuning -- tinh chỉnh hiệu quả tham số. \\
+LoRA & Low-Rank Adaptation. \\
+QLoRA & Quantized Low-Rank Adaptation. \\
+LoRA+ & Biến thể LoRA dùng learning rate khác nhau cho hai ma trận low-rank. \\
+NF4 & 4-bit NormalFloat, kiểu lượng tử hóa dùng trong QLoRA. \\
+VRAM & Bộ nhớ đồ họa trên GPU. \\
+NLL & Negative Log-Likelihood. \\
+PPL & Perplexity. \\
+EOS & End-of-Sequence token. \\
+SEA-IFEval & Southeast Asian Instruction-Following Evaluation. \\
+FP16 & Số thực dấu phẩy động 16 bit. \\
+JSON & JavaScript Object Notation. \\
+CI & Confidence Interval -- khoảng tin cậy. \\
+\midrule
+$W$ & Ma trận trọng số gốc của một lớp tuyến tính. \\
+$A,B$ & Hai ma trận low-rank được huấn luyện trong LoRA. \\
+$r$ & Rank của adapter LoRA. \\
+$\alpha$ & Hệ số scaling của LoRA. \\
+$\eta_A,\eta_B$ & Learning rate áp dụng cho $A$ và $B$ trong LoRA+. \\
+$\rho$ & Tỷ lệ learning rate $\eta_B/\eta_A$. \\
+$\theta$ & Tập tham số của mô hình. \\
+$N$ & Số mẫu đánh giá. \\
+\bottomrule
+\end{longtable}
+
+Trong các bảng kết quả, ``điểm phần trăm'' được dùng để mô tả chênh lệch tuyệt đối giữa hai tỷ lệ. Ví dụ, tăng từ 35\% lên 40\% tương ứng tăng 5 điểm phần trăm, không phải tăng 5\% tương đối.

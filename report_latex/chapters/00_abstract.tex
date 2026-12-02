@@ -1,0 +1,30 @@
+\chapter*{Tóm tắt}
+\addcontentsline{toc}{chapter}{Tóm tắt}
+
+Các mô hình ngôn ngữ lớn có khả năng sinh văn bản tự nhiên, nhưng một mô hình nền chưa chắc hiểu và thực hiện ổn định các chỉ dẫn của người dùng bằng tiếng Việt. Fine-tuning toàn bộ tham số có thể cải thiện hành vi này nhưng đòi hỏi bộ nhớ GPU lớn, thời gian huấn luyện dài và khó triển khai trong điều kiện tài nguyên giới hạn. Project nghiên cứu ba phương pháp tinh chỉnh hiệu quả tham số gồm LoRA, QLoRA và LoRA+ trên mô hình Qwen2.5-1.5B, với mục tiêu khảo sát đồng thời chất lượng tuân thủ chỉ dẫn, chi phí bộ nhớ và tốc độ thực thi.
+
+Tập dữ liệu huấn luyện là \code{bkai-foundation-models/vi-alpaca}. Sau làm sạch, project chọn cố định 3.000 mẫu huấn luyện và 200 mẫu validation từ 49.937 mẫu đủ điều kiện, dùng seed 42 và giới hạn độ dài 1.024 token. Loss chỉ được tính trên phần câu trả lời để mô hình tập trung học ánh xạ từ chỉ dẫn sang completion. Ba phương pháp sử dụng cùng rank 16, hệ số LoRA alpha 32, dropout 0,05, target tất cả lớp tuyến tính, hai epoch, effective batch size 16 và cùng cách chia dữ liệu. LoRA và QLoRA sử dụng learning rate $2\times10^{-4}$; LoRA+ sử dụng learning rate $5\times10^{-5}$ cho ma trận $A$ và tỷ lệ learning rate $B/A=16$.
+
+Đánh giá hành vi được thực hiện trên 105 prompt tiếng Việt của SEA-IFEval bằng checker chính thức của SEA-HELM. Ba thước đo chính gồm constraint accuracy, correct-language rate và language-normalized accuracy. Project đồng thời ghi lại validation loss, thời gian huấn luyện, throughput, peak VRAM, kích thước adapter và kết quả trên từng prompt. So sánh theo cặp được thực hiện bằng kiểm định McNemar chính xác để tránh diễn giải quá mức chênh lệch trên một tập test nhỏ.
+
+Kết quả cho thấy cả ba phương pháp chỉ cập nhật 18.464.768 tham số, tương đương 1,182\% tổng số tham số, và mỗi adapter nặng khoảng 70,49 MB. Language-normalized accuracy lần lượt là 35,24\% cho Base, 39,05\% cho LoRA, 40,00\% cho QLoRA và 36,19\% cho LoRA+. LoRA và QLoRA nâng correct-language rate từ 80,95\% lên 92,38\%; cải thiện này có ý nghĩa theo kiểm định McNemar chính xác ($p=0{,}000488$). Tuy nhiên, chênh lệch language-normalized accuracy giữa Base và các phương pháp fine-tuning chưa đạt ý nghĩa thống kê ở mức 0,05.
+
+QLoRA giảm peak training VRAM allocated khoảng 17,6\% và peak inference VRAM khoảng 59,8\% so với LoRA, nhưng thời gian huấn luyện tăng khoảng 35,4\% do overhead lượng tử hóa và giải lượng tử trên GPU T4. LoRA+ đạt validation loss tốt nhất, 0,9662, nhưng không đạt điểm SEA-IFEval tốt nhất. Kết quả này cho thấy language-modeling loss và khả năng tuân thủ constraint đo hai khía cạnh khác nhau. Nhìn chung, project xác nhận PEFT cho phép điều chỉnh hành vi tiếng Việt với tỷ lệ tham số rất nhỏ; QLoRA phù hợp khi bộ nhớ là ràng buộc chính, còn LoRA phù hợp hơn khi ưu tiên tốc độ. LoRA+ cần được tuning learning rate và đánh giá qua nhiều seed trước khi có thể kết luận về lợi ích so với LoRA chuẩn.
+
+\noindent\textbf{Từ khóa:} mô hình ngôn ngữ lớn, instruction tuning, tiếng Việt, LoRA, QLoRA, LoRA+, PEFT, SEA-IFEval.
+
+\clearpage
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+
+Large language models can generate fluent text, yet a pretrained base model does not necessarily follow Vietnamese user instructions reliably. Full-parameter fine-tuning can improve this behavior but is expensive in GPU memory and training time. This project compares three parameter-efficient fine-tuning methods---LoRA, QLoRA, and LoRA+---on Qwen2.5-1.5B, focusing on instruction-following quality, memory consumption, and runtime efficiency.
+
+The training corpus is \code{bkai-foundation-models/vi-alpaca}. After cleaning, 3,000 training examples and 200 validation examples were selected from 49,937 eligible records with seed 42 and a maximum sequence length of 1,024 tokens. Completion-only loss was used. All methods shared the same split, two training epochs, effective batch size 16, LoRA rank 16, alpha 32, dropout 0.05, and all-linear target modules. LoRA and QLoRA used a learning rate of $2\times10^{-4}$. LoRA+ used $5\times10^{-5}$ for matrix $A$ and a $B/A$ learning-rate ratio of 16.
+
+Behavioral evaluation used 105 Vietnamese SEA-IFEval prompts and the official SEA-HELM checkers. The main metrics were constraint accuracy, correct-language rate, and language-normalized accuracy. Validation loss, wall-clock time, throughput, peak GPU memory, adapter size, and per-example outcomes were also recorded. Exact McNemar tests were applied to paired outcomes.
+
+All three methods trained only 18,464,768 parameters, or 1.182\% of the model, and produced adapters of approximately 70.49 MB. Language-normalized accuracy was 35.24\% for Base, 39.05\% for LoRA, 40.00\% for QLoRA, and 36.19\% for LoRA+. LoRA and QLoRA improved the correct-language rate from 80.95\% to 92.38\%, with an exact McNemar $p$-value of 0.000488. Improvements in the combined language-normalized metric were descriptive but not statistically significant at the 0.05 level.
+
+Compared with LoRA, QLoRA reduced peak allocated training memory by 17.6\% and peak inference memory by 59.8\%, while increasing training time by 35.4\%. LoRA+ achieved the lowest validation loss but did not obtain the best SEA-IFEval score, demonstrating that next-token loss and strict instruction compliance capture different properties. Overall, PEFT successfully modified Vietnamese response behavior with a small trainable parameter budget. QLoRA is preferable under memory constraints, whereas standard LoRA offers better runtime efficiency on the tested T4 GPU. LoRA+ requires a wider hyperparameter and multi-seed study before its benefits can be established.
+
+\noindent\textbf{Keywords:} large language models, instruction tuning, Vietnamese, LoRA, QLoRA, LoRA+, PEFT, SEA-IFEval.

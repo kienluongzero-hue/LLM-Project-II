@@ -1,0 +1,28 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces So sánh lý thuyết giữa LoRA, QLoRA và LoRA+.\relax }}{12}{table.caption.9}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Kết quả làm sạch dữ liệu Vietnamese Alpaca.\relax }}{15}{table.caption.11}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Thống kê độ dài token trên 50.005 record sạch.\relax }}{16}{table.caption.13}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Hyperparameter chung của ba phương pháp.\relax }}{17}{table.caption.14}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Khác biệt có chủ ý giữa ba run huấn luyện.\relax }}{18}{table.caption.15}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Môi trường phần cứng và phần mềm chính.\relax }}{19}{table.caption.16}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Tóm tắt kết quả tối ưu hóa trên validation set.\relax }}{23}{table.caption.20}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Số tham số và kích thước adapter.\relax }}{24}{table.caption.22}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Chi phí huấn luyện trên một NVIDIA Tesla T4.\relax }}{24}{table.caption.23}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Chi phí sinh câu trả lời SEA-IFEval.\relax }}{25}{table.caption.24}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Kết quả SEA-IFEval trên 105 prompt tiếng Việt.\relax }}{25}{table.caption.26}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Khoảng tin cậy Wilson 95\% cho language-normalized accuracy.\relax }}{26}{table.caption.27}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces McNemar exact cho language-normalized accuracy.\relax }}{27}{table.caption.28}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces Language-normalized accuracy theo subcategory (\%).\relax }}{27}{table.4.8}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces Một số mẫu bất đồng tiêu biểu (Đ: đạt checker, S: không đạt).\relax }}{30}{table.caption.31}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{\ignorespaces Các tham số chính của thí nghiệm.\relax }}{37}{table.A.1}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces Môi trường được ghi trong artifact.\relax }}{40}{table.A.2}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {B.1}{\ignorespaces Training summary chi tiết.\relax }}{42}{table.caption.32}%
+\contentsline {table}{\numberline {B.2}{\ignorespaces Evaluation runtime và output length.\relax }}{42}{table.caption.33}%
+\contentsline {table}{\numberline {B.3}{\ignorespaces Số mẫu bất đồng với Base theo từng metric.\relax }}{43}{table.caption.34}%
+\addvspace {10\p@ }

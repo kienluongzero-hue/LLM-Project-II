@@ -1,0 +1,243 @@
+\chapter{Cơ sở lý thuyết và phương pháp}
+\label{chap:background}
+
+\section{Mô hình ngôn ngữ tự hồi quy}
+
+Một causal language model mô hình hóa xác suất của chuỗi token $y=(y_1,\ldots,y_T)$ bằng phân rã tự hồi quy:
+\begin{equation}
+  p_\theta(y)=\prod_{t=1}^{T}p_\theta(y_t\mid y_{<t}),
+  \label{eq:autoregressive}
+\end{equation}
+trong đó $\theta$ là tham số mô hình và $y_{<t}$ là toàn bộ token đứng trước vị trí $t$. Trong giai đoạn pretraining, mục tiêu thông dụng là cực tiểu negative log-likelihood trên corpus lớn. Mô hình học cú pháp, ngữ nghĩa và tri thức phân bố, nhưng objective không phân biệt đâu là ``yêu cầu'' và đâu là ``văn bản cần tiếp tục''.
+
+Qwen2.5 thuộc họ decoder-only Transformer \cite{yang2024qwen25}. Mỗi block gồm cơ chế self-attention và mạng feed-forward. Các phép biến đổi chính đều chứa lớp tuyến tính với ma trận trọng số lớn. Nếu một lớp ánh xạ vector $x\in\mathbb{R}^{d_{\mathrm{in}}}$ sang $h\in\mathbb{R}^{d_{\mathrm{out}}}$, phép tính cơ bản là
+\begin{equation}
+  h = Wx+b,
+\end{equation}
+với $W\in\mathbb{R}^{d_{\mathrm{out}}\times d_{\mathrm{in}}}$. Full fine-tuning cập nhật mọi $W$ trong mô hình. PEFT khai thác giả thuyết rằng thay đổi cần thiết cho downstream task nằm trong một không gian có intrinsic dimension thấp hơn nhiều so với toàn bộ không gian tham số.
+
+\section{Instruction tuning và supervised fine-tuning}
+
+Instruction tuning sử dụng dữ liệu dạng $(i,x,o)$, trong đó $i$ là instruction, $x$ là input bổ sung không bắt buộc và $o$ là output mong muốn. Mục đích không chỉ học nội dung của từng mẫu mà còn học quy ước tương tác: đọc yêu cầu, dùng dữ liệu đầu vào khi có, trả lời theo đúng dạng và kết thúc hợp lý. FLAN cho thấy việc diễn đạt tác vụ dưới dạng instruction giúp tăng khả năng zero-shot trên tác vụ chưa thấy \cite{wei2022flan}. Tác dụng này phụ thuộc vào độ đa dạng tác vụ, chất lượng demonstration và năng lực có sẵn của base model.
+
+Trong project, mỗi mẫu được chuyển thành prompt có cấu trúc:
+\begin{lstlisting}
+### Chi dan:
+{instruction}
+
+### Du lieu dau vao:
+{input -- neu co}
+
+### Tra loi:
+{completion}
+\end{lstlisting}
+Các nhãn tiếng Việt thật trong notebook có dấu đầy đủ; listing dùng ASCII để bảo đảm hiển thị code ổn định. EOS được gắn vào cuối completion để mô hình học điểm dừng. Nếu dữ liệu chứa code hoặc văn bản nhiều dòng, newline và indentation phải được bảo toàn. Việc thu gọn mọi whitespace có thể làm hỏng cú pháp code và làm mất cấu trúc mà mô hình cần học.
+
+\subsection{Completion-only loss}
+
+Nếu tính loss trên toàn chuỗi prompt và completion, mô hình được thưởng cả khi dự đoán lại các token cố định như ``Chỉ dẫn'', ``Dữ liệu đầu vào'' và nội dung instruction. Điều này làm objective bị chi phối một phần bởi prompt, trong khi hành vi cần tối ưu là câu trả lời. Completion-only loss dùng mask $m_t\in\{0,1\}$, với $m_t=1$ cho token thuộc completion:
+\begin{equation}
+  \mathcal{L}_{\mathrm{comp}}(\theta)
+  =-\frac{1}{\sum_{t=1}^{T}m_t}
+  \sum_{t=1}^{T}m_t\log p_\theta(y_t\mid y_{<t}).
+  \label{eq:completionloss}
+\end{equation}
+Objective vẫn dùng teacher forcing: khi dự đoán token thứ $t$, mô hình nhìn thấy prefix đúng từ dữ liệu. Khi inference, mô hình phải điều kiện trên chính token đã sinh. Vì vậy, validation loss thấp là chỉ báo về khả năng dự đoán completion cùng phân phối, không bảo đảm generation tự do sẽ tuân thủ mọi constraint.
+
+Perplexity là phép biến đổi của NLL:
+\begin{equation}
+  \mathrm{PPL}=\exp(\mathcal{L}).
+\end{equation}
+Perplexity chỉ có ý nghĩa so sánh khi tokenizer, mask, dữ liệu và cách chuẩn hóa loss giống nhau. Trong project, validation loss được dùng để chọn checkpoint giữa hai epoch của cùng phương pháp và so sánh mô tả giữa các phương pháp. SEA-IFEval mới là metric chính cho hành vi instruction following.
+
+\section{Full fine-tuning và động lực của PEFT}
+
+Với AdamW, ngoài trọng số còn cần gradient và hai moment estimate. Một ước lượng đơn giản cho tham số FP16 có thể gồm 2 byte trọng số, 2 byte gradient và khoảng 8 byte trạng thái optimizer FP32, chưa kể master weights, activation và workspace. Vì thế tổng bộ nhớ huấn luyện có thể lớn hơn nhiều lần dung lượng checkpoint. Gradient checkpointing giảm activation memory bằng cách tính lại một phần forward trong backward, đổi bộ nhớ lấy thời gian.
+
+PEFT đóng băng base model và chỉ cập nhật một số tham số nhỏ. Lợi ích gồm:
+\begin{itemize}
+  \item giảm bộ nhớ gradient và optimizer state;
+  \item lưu adapter riêng thay vì sao chép toàn bộ model;
+  \item cho phép nhiều adapter dùng chung một base model;
+  \item giảm chi phí thử nghiệm và chia sẻ checkpoint;
+  \item hạn chế mức thay đổi trực tiếp lên tri thức pretraining.
+\end{itemize}
+Tuy nhiên, PEFT không tự động bảo đảm chất lượng hoặc tốc độ. Target modules, rank, alpha, learning rate, dữ liệu và quantization đều ảnh hưởng kết quả. Vì vậy project đo trực tiếp thay vì suy luận hiệu quả chỉ từ số tham số trainable.
+
+\section{LoRA}
+
+LoRA giữ $W_0$ cố định và biểu diễn cập nhật dưới dạng tích hai ma trận hạng thấp \cite{hu2022lora}:
+\begin{equation}
+  W = W_0 + \Delta W,
+  \qquad
+  \Delta W = \frac{\alpha}{r}BA,
+  \label{eq:lora}
+\end{equation}
+trong đó $A\in\mathbb{R}^{r\times d_{\mathrm{in}}}$, $B\in\mathbb{R}^{d_{\mathrm{out}}\times r}$ và $r\ll\min(d_{\mathrm{in}},d_{\mathrm{out}})$. Forward trở thành
+\begin{equation}
+  h=W_0x+\frac{\alpha}{r}B(Ax).
+\end{equation}
+Số tham số trainable của adapter cho một lớp là
+\begin{equation}
+  N_{\mathrm{LoRA}}=r(d_{\mathrm{in}}+d_{\mathrm{out}}),
+\end{equation}
+thay vì $d_{\mathrm{in}}d_{\mathrm{out}}$ của ma trận đầy đủ. Với rank nhỏ, tỷ lệ giảm rất lớn.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=1.3cm and 1.5cm,
+  box/.style={draw,rounded corners,minimum width=2.5cm,minimum height=0.9cm,align=center},
+  frozen/.style={box,fill=lightgray},
+  train/.style={box,fill=lightblue},
+  arr/.style={-{Latex[length=2.5mm]},thick}
+]
+\node[box] (x) {Đầu vào $x$};
+\node[frozen,right=of x] (w) {$W_0x$\\đóng băng};
+\node[train,below=of w] (a) {$Ax$\\trainable};
+\node[train,right=of a] (b) {$B(Ax)$\\trainable};
+\node[box,right=of w] (sum) {Cộng};
+\node[box,right=of sum] (h) {Đầu ra $h$};
+\draw[arr] (x)--(w);
+\draw[arr] (x)|-(a);
+\draw[arr] (a)--(b);
+\draw[arr] (w)--(sum);
+\draw[arr] (b)-|(sum);
+\draw[arr] (sum)--(h);
+\end{tikzpicture}
+\caption{Cấu trúc một lớp tuyến tính được bổ sung LoRA. Trọng số gốc đóng băng; chỉ hai ma trận low-rank nhận gradient.}
+\label{fig:lora-architecture}
+\end{figure}
+
+Trong khởi tạo phổ biến, một ma trận được khởi tạo ngẫu nhiên và ma trận còn lại bằng zero để $\Delta W=0$ tại bước đầu. Scaling $\alpha/r$ kiểm soát độ lớn nhánh adapter. Dropout được áp dụng trên nhánh LoRA như một regularizer. Project đặt $r=16$, $\alpha=32$, dropout 0,05 và \code{target\_modules=all-linear}; do đó adapter được chèn vào toàn bộ lớp tuyến tính phù hợp thay vì chỉ query/value projection.
+
+LoRA FP16 trong project giữ base weights ở FP16. Đây là baseline PEFT có đường tính toán tương đối trực tiếp: matrix multiplication của base và adapter đều dùng half precision trên T4. Nó không tối thiểu hóa VRAM mạnh như QLoRA nhưng thường có kernel ổn định và throughput tốt.
+
+\section{QLoRA và lượng tử hóa NF4}
+
+QLoRA kết hợp frozen quantized base model với LoRA adapter \cite{dettmers2023qlora}. Thay vì lưu $W_0$ ở FP16, trọng số được mã hóa 4-bit. Trong forward, kernel giải lượng tử block cần thiết sang compute dtype rồi thực hiện phép nhân. Gradient không cập nhật mã 4-bit của $W_0$ mà đi qua phép tính đến $A$ và $B$.
+
+\subsection{NormalFloat 4-bit}
+
+NF4 thiết kế các mức lượng tử phù hợp hơn với phân bố gần chuẩn của trọng số mạng neuron. Về khái niệm, mỗi block trọng số được chuẩn hóa theo scale, ánh xạ đến một tập mức rời rạc 4-bit và lưu chỉ số. Khi tính toán, chỉ số được ánh xạ ngược sang giá trị gần đúng. Sai số lượng tử là
+\begin{equation}
+  \epsilon_q = W_0 - \mathrm{dequant}(q(W_0)).
+\end{equation}
+QLoRA chấp nhận $\epsilon_q$ trong frozen path và dùng adapter để học downstream update. Project dùng NF4, double quantization và FP16 compute.
+
+Double quantization tiếp tục lượng tử hóa các hằng số scale của quá trình lượng tử lần đầu, giảm overhead metadata. QLoRA gốc còn đề xuất paged optimizers để quản lý memory spike \cite{dettmers2023qlora}. Trong thí nghiệm này, optimizer là AdamW thông thường cho adapter; đóng góp bộ nhớ chính đến từ base weights NF4 và việc chỉ tối ưu adapter.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=1.1cm and 1.2cm,
+  box/.style={draw,rounded corners,minimum width=3.1cm,minimum height=0.85cm,align=center},
+  arr/.style={-{Latex[length=2.5mm]},thick}
+]
+\node[box,fill=lightgray] (q) {Base weights\\NF4 4-bit};
+\node[box,fill=lightgray,right=of q] (dq) {Giải lượng tử\\FP16 compute};
+\node[box,fill=lightblue,right=of dq] (mul) {Forward qua base\\+ LoRA adapter};
+\node[box,fill=lightblue,below=of mul] (grad) {Gradient chỉ cập nhật\\$A$ và $B$};
+\draw[arr] (q)--(dq);
+\draw[arr] (dq)--(mul);
+\draw[arr] (mul)--(grad);
+\draw[arr] (grad.west)-|($(dq.south)+(0,-0.2)$);
+\end{tikzpicture}
+\caption{Luồng tính toán khái quát của QLoRA. Việc giải lượng tử giảm dung lượng lưu base nhưng tạo thêm overhead runtime.}
+\label{fig:qlora-flow}
+\end{figure}
+
+Số tham số logic của QLoRA không giảm. Một ma trận 4-bit vẫn chứa cùng số phần tử và kiến trúc vẫn có cùng tổng tham số; chỉ số bit dùng để lưu từng phần tử thay đổi. Vì LoRA và QLoRA dùng cùng rank và target modules, số tham số trainable cũng bằng nhau. Khác biệt phải được quan sát ở VRAM, throughput và sai số gây ra bởi quantized forward.
+
+\section{LoRA+}
+
+LoRA chuẩn thường áp dụng cùng learning rate cho $A$ và $B$. LoRA+ lập luận rằng ở mô hình có width lớn, hai ma trận có scaling và động lực học khác nhau; dùng cùng learning rate có thể dẫn đến feature learning kém hiệu quả. Phương pháp đặt
+\begin{equation}
+  \eta_B=\rho\eta_A,\qquad \rho>1,
+  \label{eq:lorapluslr}
+\end{equation}
+trong đó $\eta_A$ và $\eta_B$ lần lượt là learning rate của hai nhóm tham số \cite{hayou2024loraplus}. Kiến trúc forward, rank và số tham số không thay đổi so với LoRA.
+
+Project dùng $\eta_A=5\times10^{-5}$ và $\rho=16$, suy ra $\eta_B=8\times10^{-4}$. Optimizer được tạo bằng hàm \code{create\_loraplus\_optimizer} của PEFT. Log optimizer xác nhận nhóm $A$ có 8.142.848 tham số ở learning rate $5\times10^{-5}$ và nhóm $B$ có 10.321.920 tham số ở $8\times10^{-4}$. Tổng hai nhóm đúng bằng 18.464.768 tham số trainable.
+
+Điểm quan trọng là một cấu hình LoRA+ không thể được đánh giá chỉ bằng validation loss. Learning rate lớn của $B$ có thể giúp fit completion nhanh hơn nhưng cũng có thể thay đổi hành vi generation hoặc overfit sau ít epoch. Project so sánh loss, SEA-IFEval và tài nguyên để kiểm tra toàn diện hơn.
+
+\section{Đánh giá instruction following}
+
+\subsection{SEA-IFEval}
+
+IFEval tập trung vào ``verifiable instructions'': yêu cầu có thể được chấm bằng code thay vì reference answer hoặc đánh giá chủ quan \cite{zhou2023ifeval}. SEA-IFEval mở rộng cách tiếp cận cho ngôn ngữ Đông Nam Á và cung cấp 105 prompt tiếng Việt được dịch thủ công bởi người bản ngữ \cite{aisingapore2024seaifeval}. Mỗi prompt thuộc một subcategory như:
+\begin{itemize}
+  \item số từ, câu hoặc đoạn;
+  \item số placeholder, bullet hoặc section;
+  \item JSON, quotation hoặc title;
+  \item keyword bắt buộc, từ cấm hoặc tần suất;
+  \item chuỗi bắt đầu/kết thúc;
+  \item lặp lại prompt hoặc tạo hai response;
+  \item ngôn ngữ câu trả lời.
+\end{itemize}
+Checker trả về pass/fail cho constraint. Project dùng chính file checker từ SEA-HELM và lưu SHA-256 để truy vết phiên bản. Một lớp tương thích nhỏ chuyển output top-1 của phiên bản \code{fast-langdetect} mới từ list về dictionary mà checker mong đợi; quy tắc chấm và mã nguồn checker không bị sửa.
+
+\subsection{Các metric chính}
+
+Với $N$ prompt, đặt $c_i=1$ nếu response $i$ vượt checker constraint và $l_i=1$ nếu ngôn ngữ được phát hiện khớp ngôn ngữ mong đợi. Khi đó:
+\begin{align}
+  \mathrm{ConstraintAcc} &= \frac{1}{N}\sum_{i=1}^{N}c_i,\\
+  \mathrm{LanguageRate} &= \frac{1}{N}\sum_{i=1}^{N}l_i,\\
+  \mathrm{LangNormAcc} &= \frac{1}{N}\sum_{i=1}^{N}c_il_i.
+  \label{eq:ifevalmetrics}
+\end{align}
+Language-normalized accuracy nghiêm ngặt hơn constraint accuracy: một response tuân thủ định dạng nhưng dùng sai ngôn ngữ không được tính pass. Trong subcategory yêu cầu một ngôn ngữ cụ thể, ngôn ngữ mong đợi lấy từ metadata; ở các prompt còn lại, ngôn ngữ mong đợi là tiếng Việt.
+
+Mỗi trong 21 subcategory có khoảng 5 mẫu nên điểm subcategory thay đổi theo bước 20 điểm phần trăm. Các điểm này phù hợp để xác định kiểu lỗi và chọn ví dụ định tính, nhưng không đủ mạnh để xếp hạng phương pháp riêng cho từng constraint.
+
+\section{Chỉ số hiệu quả tài nguyên}
+
+Project báo cáo đồng thời các chỉ số sau:
+\begin{description}[style=nextline,leftmargin=0cm]
+  \item[Trainable parameters và trainable percentage] đo mức parameter efficiency. Tổng tham số logic không phản ánh precision lưu trữ.
+  \item[Peak VRAM allocated] là mức cao nhất của tensor đang được PyTorch cấp phát trong vùng đo.
+  \item[Peak VRAM reserved] gồm cả vùng CUDA caching allocator giữ sẵn; thường gần hơn với mức quan sát trên giao diện GPU.
+  \item[Wall-clock time] bao gồm toàn bộ vòng \code{trainer.train()} và đồng bộ GPU.
+  \item[Estimated tokens per second] lấy tổng token của tập train nhân số epoch chia thời gian. Đây là ước lượng vì padding và cách batching có thể làm số phép tính thực tế khác.
+  \item[Inference tokens per second] lấy tổng generated tokens chia tổng thời gian generation. Metric chịu ảnh hưởng của độ dài output và fixed cost mỗi request, vì vậy cần đọc cùng mean latency và tổng token.
+  \item[Adapter size] cho biết chi phí lưu trữ và phân phối kết quả fine-tuning.
+\end{description}
+
+\section{Độ không chắc chắn và kiểm định theo cặp}
+
+Với accuracy $\hat p=k/N$, project dùng Wilson interval 95\% thay vì normal approximation đơn giản, vì $N=105$ tương đối nhỏ \cite{wilson1927probable}. Khoảng Wilson được tính bởi
+\begin{equation}
+\frac{\hat p+\frac{z^2}{2N}\ \pm\ z\sqrt{\frac{\hat p(1-\hat p)}{N}+\frac{z^2}{4N^2}}}
+{1+\frac{z^2}{N}},\qquad z=1{,}96.
+\label{eq:wilson}
+\end{equation}
+
+Vì bốn model được chấm trên cùng prompt, outcome có tính paired. Gọi $b$ là số prompt model 1 pass nhưng model 2 fail và $c$ là số prompt model 1 fail nhưng model 2 pass. McNemar test kiểm tra giả thuyết hai xác suất chuyển đổi bằng nhau, chỉ dùng hai ô bất đồng $b,c$ \cite{mcnemar1947note}. Với số lượng nhỏ, project dùng exact binomial two-sided:
+\begin{equation}
+  p_{\mathrm{exact}}=2\Pr\left[X\leq\min(b,c)\right],
+  \qquad X\sim\mathrm{Binomial}(b+c,0{,}5),
+\end{equation}
+và chặn $p$ tối đa bằng 1. Mức ý nghĩa được đặt trước là 0,05. Kết quả không có ý nghĩa thống kê không đồng nghĩa hai model giống hệt nhau; nó chỉ cho biết dữ liệu hiện tại chưa đủ mạnh để loại trừ dao động ngẫu nhiên.
+
+\section{Tổng hợp khác biệt giữa ba phương pháp}
+
+\begin{table}[H]
+\centering
+\caption{So sánh lý thuyết giữa LoRA, QLoRA và LoRA+.}
+\label{tab:method-theory}
+\begin{tabularx}{\textwidth}{lYYY}
+\toprule
+\textbf{Thuộc tính} & \textbf{LoRA} & \textbf{QLoRA} & \textbf{LoRA+} \\
+\midrule
+Base weights & FP16, đóng băng & NF4 4-bit, đóng băng & FP16, đóng băng \\
+Adapter & Low-rank FP16 & Low-rank FP16 & Low-rank FP16 \\
+Learning rate & Chung cho $A,B$ & Chung cho $A,B$ & $\eta_B=\rho\eta_A$ \\
+Số trainable params & Thấp & Bằng LoRA & Bằng LoRA \\
+Mục tiêu chính & PEFT đơn giản & Giảm VRAM base & Cải thiện động lực tối ưu \\
+Rủi ro & Cần chọn rank/LR & Overhead dequantization & Nhạy với $\eta_A,\rho$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Ba phương pháp không đại diện cho ba kiến trúc độc lập mà là ba can thiệp có kiểm soát trên cùng low-rank adaptation. Điều này cho phép quy nguyên nhân: LoRA--QLoRA chủ yếu khác precision của base; LoRA--LoRA+ chủ yếu khác optimizer grouping và learning rate. Thiết kế thực nghiệm ở chương sau được xây dựng để giữ các yếu tố còn lại càng giống nhau càng tốt.

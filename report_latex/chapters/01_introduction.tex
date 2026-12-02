@@ -1,0 +1,75 @@
+\chapter{Giới thiệu}
+\label{chap:introduction}
+
+\section{Bối cảnh}
+
+Mô hình ngôn ngữ lớn được huấn luyện trước bằng mục tiêu dự đoán token tiếp theo trên lượng văn bản rất lớn. Cách huấn luyện này giúp mô hình tích lũy kiến thức ngôn ngữ và các mẫu biểu diễn tổng quát, nhưng không trực tiếp dạy mô hình cách phản hồi một yêu cầu của người dùng. Một base model có thể tiếp tục văn bản hợp lý mà vẫn không hiểu rằng phần đầu vào là một chỉ dẫn cần thực hiện. Instruction tuning khắc phục khoảng cách này bằng cách fine-tune mô hình trên các cặp chỉ dẫn--câu trả lời. Các nghiên cứu FLAN cho thấy việc huấn luyện trên nhiều tác vụ được mô tả bằng ngôn ngữ tự nhiên có thể cải thiện đáng kể khả năng zero-shot trên tác vụ chưa thấy \cite{wei2022flan,chung2024scalingflan}.
+
+Đối với tiếng Việt, nhu cầu instruction tuning xuất phát từ hai vấn đề. Thứ nhất, phần lớn dữ liệu và benchmark phổ biến được xây dựng cho tiếng Anh; mô hình có thể hiểu tiếng Việt ở mức từ vựng nhưng vẫn chuyển sang tiếng Anh, dùng cách diễn đạt thiếu tự nhiên hoặc bỏ qua các ràng buộc hình thức. Thứ hai, nhóm nghiên cứu và sinh viên thường chỉ tiếp cận GPU có bộ nhớ 16 GB. Full fine-tuning một mô hình hàng tỷ tham số không chỉ cần lưu trọng số mà còn cần gradient, trạng thái optimizer và activation. Tổng chi phí bộ nhớ có thể vượt xa dung lượng của trọng số suy luận.
+
+Parameter-Efficient Fine-tuning giải quyết vấn đề bằng cách đóng băng phần lớn mô hình và chỉ học một tập tham số nhỏ. LoRA chèn các ma trận low-rank vào lớp tuyến tính, giúp số tham số trainable giảm nhiều bậc so với full fine-tuning \cite{hu2022lora}. QLoRA tiếp tục giảm bộ nhớ bằng cách giữ mô hình nền ở dạng lượng tử hóa NF4 4-bit và truyền gradient qua trọng số đã lượng tử hóa đến adapter \cite{dettmers2023qlora}. LoRA+ thay đổi động lực tối ưu bằng cách dùng learning rate lớn hơn cho ma trận $B$ so với ma trận $A$ \cite{hayou2024loraplus}. Ba phương pháp tạo thành một phổ đánh đổi phù hợp để khảo sát trên phần cứng phổ thông.
+
+Project chọn Qwen2.5-1.5B làm base model. Đây là kích thước đủ lớn để thể hiện hành vi của một LLM hiện đại nhưng vẫn có thể fine-tune trên NVIDIA T4 16 GB. Qwen2.5 hỗ trợ ngữ cảnh dài, nhiều ngôn ngữ và các dạng dữ liệu có cấu trúc; dòng mô hình được mô tả trong technical report của Qwen \cite{yang2024qwen25}. Project cố ý dùng bản Base thay vì bản Instruct để quan sát rõ hơn tác động của SFT tiếng Việt.
+
+\section{Vấn đề nghiên cứu}
+
+Khái niệm ``fine-tuning thành công'' không thể chỉ được quyết định bởi training loss. Một mô hình có thể giảm cross-entropy trên validation set vì học tốt phong cách câu trả lời trong dữ liệu, nhưng vẫn thất bại khi người dùng yêu cầu đúng ba đoạn, JSON hợp lệ hoặc cấm một từ cụ thể. Ngược lại, một phương pháp có loss cao hơn đôi chút vẫn có thể tạo output tuân thủ constraint tốt hơn. Vì vậy, project tách ba nhóm tiêu chí:
+
+\begin{enumerate}
+  \item \textbf{Khả năng học dữ liệu SFT}: training loss, validation loss và checkpoint tốt nhất.
+  \item \textbf{Hành vi instruction following}: constraint accuracy, tỷ lệ đúng ngôn ngữ và language-normalized accuracy trên SEA-IFEval.
+  \item \textbf{Hiệu quả tài nguyên}: tỷ lệ tham số trainable, kích thước adapter, peak VRAM, thời gian và throughput.
+\end{enumerate}
+
+Việc đánh giá instruction following cho văn bản sinh tự do khó hơn bài toán phân loại. Một prompt có thể có nhiều câu trả lời đúng về nội dung; exact match với một reference là không phù hợp. Chấm bằng người tốn thời gian và khó tái lập, còn LLM-as-a-judge có thể chịu ảnh hưởng từ model chấm, prompt chấm và vị trí câu trả lời. IFEval đề xuất các chỉ dẫn có thể kiểm chứng bằng chương trình, ví dụ số từ, keyword, định dạng hoặc cụm bắt đầu \cite{zhou2023ifeval}. SEA-IFEval dịch và điều chỉnh cách tiếp cận đó cho các ngôn ngữ Đông Nam Á, trong đó có tiếng Việt \cite{aisingapore2024seaifeval}. Đây là benchmark chính của project.
+
+Một khó khăn khác là phân biệt ``parameter-efficient'', ``memory-efficient'' và ``time-efficient''. LoRA và QLoRA có cùng số tham số adapter, do đó đều parameter-efficient. QLoRA có thể giảm VRAM vì base weights ở dạng 4-bit, nhưng kernel lượng tử hóa có thể làm chậm huấn luyện. LoRA+ giữ cùng kiến trúc và số tham số như LoRA nên lợi ích, nếu có, phải đến từ động lực tối ưu và chất lượng sau một ngân sách huấn luyện cố định. Báo cáo không gộp các khái niệm này thành một nhãn ``hiệu quả'' duy nhất mà đo riêng từng chiều.
+
+\section{Mục tiêu}
+
+Mục tiêu tổng quát của project là xây dựng và phân tích một pipeline có thể tái lập để fine-tune base language model cho Vietnamese instruction following trong giới hạn một GPU T4. Các mục tiêu cụ thể gồm:
+
+\begin{itemize}
+  \item Chuẩn hóa dữ liệu Vietnamese Alpaca, bảo toàn xuống dòng và indentation trong code, loại mẫu rỗng, kiểm soát độ dài token và cố định split.
+  \item Huấn luyện LoRA FP16, QLoRA NF4 và LoRA+ FP16 với cấu hình chung để bảo đảm so sánh công bằng.
+  \item Ghi nhận đầy đủ loss, thời gian, throughput, peak VRAM, tham số trainable và kích thước adapter.
+  \item Đánh giá Base và ba adapter trên cùng 105 prompt SEA-IFEval tiếng Việt bằng deterministic decoding và checker chính thức.
+  \item Phân tích kết quả theo cả thống kê tổng, outcome từng prompt, subcategory và ví dụ định tính.
+  \item Xác định phương pháp phù hợp khi ưu tiên tốc độ, bộ nhớ hoặc chất lượng instruction following.
+\end{itemize}
+
+\section{Câu hỏi nghiên cứu}
+
+Project được tổ chức quanh bốn câu hỏi nghiên cứu sau:
+
+\begin{description}[style=nextline,leftmargin=0cm]
+  \item[\textbf{RQ1 -- Tác động của instruction tuning.}]
+  Fine-tuning trên 3.000 mẫu Vietnamese Alpaca có cải thiện khả năng tuân thủ chỉ dẫn tiếng Việt so với Qwen2.5-1.5B Base hay không?
+
+  \item[\textbf{RQ2 -- Đánh đổi của lượng tử hóa.}]
+  QLoRA giảm bao nhiêu bộ nhớ so với LoRA FP16, và mức tiết kiệm đó ảnh hưởng thế nào đến thời gian, loss và SEA-IFEval?
+
+  \item[\textbf{RQ3 -- Lợi ích của LoRA+.}]
+  Việc áp dụng learning rate bất đối xứng cho hai ma trận low-rank có đem lại chất lượng tốt hơn LoRA chuẩn trong cùng số epoch và cùng split hay không?
+
+  \item[\textbf{RQ4 -- Quan hệ giữa loss và hành vi.}]
+  Validation loss có dự báo đúng thứ hạng instruction-following performance giữa LoRA, QLoRA và LoRA+ hay không?
+\end{description}
+
+Các câu hỏi được trả lời bằng kết quả thực nghiệm, không giả định trước một phương pháp luôn tốt hơn. Đặc biệt, một kết quả âm của LoRA+ vẫn có giá trị nếu pipeline xác nhận optimizer được áp dụng đúng và chỉ ra được sự khác biệt giữa loss với benchmark hành vi.
+
+\section{Phạm vi và nguyên tắc so sánh}
+
+Project chỉ xét một base model 1,5 tỷ tham số, một seed, một tập huấn luyện và một cấu hình chính cho mỗi phương pháp. Mục tiêu không phải tìm hyperparameter tối ưu tuyệt đối mà là tạo một so sánh có kiểm soát trong ngân sách tính toán của môn học. Các yếu tố được giữ cố định gồm dữ liệu, thứ tự mẫu, prompt template, rank, alpha, dropout, target modules, batch hiệu dụng, số epoch, scheduler và quy trình đánh giá. Các khác biệt chủ ý chỉ gồm precision của base model và optimizer learning-rate scheme.
+
+SEA-IFEval có 105 mẫu nên đủ để cung cấp một benchmark chuẩn hóa nhưng chưa đủ để kết luận chắc chắn về các chênh lệch nhỏ. Báo cáo trình bày cả số lượng prompt pass, khoảng tin cậy và kiểm định paired McNemar. Những kết quả không có ý nghĩa thống kê được mô tả là xu hướng quan sát, không được diễn giải thành bằng chứng tổng quát.
+
+Project cũng không tuyên bố đánh giá toàn bộ chất lượng của LLM tiếng Việt. SEA-IFEval đo tuân thủ constraint có thể kiểm chứng, không trực tiếp đo factuality, reasoning, helpfulness, safety hoặc độ tự nhiên của văn phong. Các ví dụ định tính được dùng để bổ sung ngữ cảnh, nhưng không thay thế human evaluation quy mô lớn.
+
+\section{Đóng góp thực nghiệm}
+
+Trong phạm vi môn học, project tạo ra năm đóng góp thực nghiệm chính. Thứ nhất, pipeline lưu lại cấu hình, môi trường, split manifest, training log, raw generations, điểm từng mẫu và checker provenance. Thứ hai, ba kỹ thuật PEFT được triển khai trên cùng một code path, giảm nguy cơ khác biệt ngoài ý muốn. Thứ ba, kết quả cho thấy QLoRA thực sự giảm VRAM nhưng chậm hơn trên T4, làm rõ rằng tiết kiệm bộ nhớ không đồng nghĩa tăng tốc. Thứ tư, LoRA+ đạt validation loss tốt nhất nhưng không đạt SEA-IFEval tốt nhất, cung cấp một trường hợp cụ thể về metric mismatch. Cuối cùng, phân tích paired outcome chỉ ra cải thiện đúng ngôn ngữ có ý nghĩa thống kê, trong khi cải thiện strict constraint còn chưa chắc chắn.
+
+\section{Cấu trúc báo cáo}
+
+Phần còn lại của báo cáo gồm bốn chương. \Cref{chap:background} trình bày instruction tuning, completion-only objective, LoRA, QLoRA, LoRA+ và các metric. \Cref{chap:design} mô tả mô hình, dữ liệu, preprocessing, cấu hình huấn luyện và quy trình đánh giá. \Cref{chap:results} trình bày kết quả, kiểm định thống kê và thảo luận. \Cref{chap:conclusion} trả lời các câu hỏi nghiên cứu, nêu hạn chế và hướng phát triển. Phụ lục cung cấp cấu hình chi tiết, bảng subcategory, ví dụ định tính và hướng dẫn tái lập.

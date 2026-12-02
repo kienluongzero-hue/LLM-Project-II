@@ -1,0 +1,7 @@
+# Môi trường ảo Python
+.venv/
+
+# Thư mục công cụ cá nhân
+tools/
+*.zip
+vietnamese_llm_project_artifacts/

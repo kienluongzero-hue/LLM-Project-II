@@ -1,0 +1,167 @@
+\documentclass[12pt,a4paper,oneside]{report}
+
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}[Scale=0.82]
+
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3.0cm,right=2.2cm,headheight=16pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.25}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{booktabs,longtable,tabularx,array,multirow}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc}
+\usepackage{listings}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\crefname{chapter}{chương}{các chương}
+\crefname{section}{mục}{các mục}
+\crefname{subsection}{mục}{các mục}
+\crefname{figure}{hình}{các hình}
+\crefname{table}{bảng}{các bảng}
+\crefname{equation}{phương trình}{các phương trình}
+\crefname{appendix}{phụ lục}{các phụ lục}
+
+\definecolor{primary}{HTML}{1F4E79}
+\definecolor{secondary}{HTML}{5B9BD5}
+\definecolor{lightblue}{HTML}{D9EAF7}
+\definecolor{lightgray}{HTML}{F2F2F2}
+\definecolor{darkgray}{HTML}{444444}
+\definecolor{success}{HTML}{2E7D32}
+\definecolor{warning}{HTML}{B26A00}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=primary,
+  citecolor=primary,
+  urlcolor=secondary,
+  pdftitle={Efficient Fine-tuning of Language Models for Vietnamese Instruction Following},
+  pdfauthor={[Họ và tên sinh viên]}
+}
+
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\listfigurename}{Danh mục hình}
+\renewcommand{\listtablename}{Danh mục bảng}
+\renewcommand{\bibname}{Tài liệu tham khảo}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\chaptername}{Chương}
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{primary}}
+  {\filleft\Large\chaptername\ \thechapter}
+  {0.5ex}
+  {\titlerule\vspace{1ex}\Huge}
+\titlespacing*{\chapter}{0pt}{-10pt}{24pt}
+\titleformat{\section}{\Large\bfseries\color{primary}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{darkgray}}{\thesubsection}{0.7em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyhead[R]{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\setlength{\parindent}{1.1cm}
+\setlength{\parskip}{0.25em}
+\setlist[itemize]{topsep=0.4em,itemsep=0.25em,leftmargin=1.8em}
+\setlist[enumerate]{topsep=0.4em,itemsep=0.25em,leftmargin=2em}
+\setlength{\emergencystretch}{3em}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\method}[1]{\textsc{#1}}
+\newcommand{\pp}{\,điểm phần trăm}
+\newcommand{\School}{[Tên trường]}
+\newcommand{\Faculty}{[Khoa/Viện]}
+\newcommand{\Course}{Môn học: Mô hình ngôn ngữ lớn}
+\newcommand{\StudentName}{[Họ và tên sinh viên]}
+\newcommand{\StudentID}{[Mã sinh viên]}
+\newcommand{\Instructor}{[Giảng viên hướng dẫn]}
+
+\lstdefinestyle{projectcode}{
+  basicstyle=\ttfamily\footnotesize,
+  backgroundcolor=\color{lightgray},
+  frame=single,
+  rulecolor=\color{secondary},
+  breaklines=true,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+  xleftmargin=0.5em,
+  xrightmargin=0.5em
+}
+\lstset{style=projectcode}
+
+\begin{document}
+\pagenumbering{gobble}
+
+\begin{titlepage}
+  \centering
+  {\large\bfseries \School\par}
+  \vspace{0.4cm}
+  {\large \Faculty\par}
+  \vspace{1.3cm}
+  {\Large\bfseries BÁO CÁO PROJECT\par}
+  \vspace{0.35cm}
+  {\large \Course\par}
+  \vfill
+  {\Huge\bfseries\color{primary}
+    EFFICIENT FINE-TUNING OF LANGUAGE MODELS FOR VIETNAMESE INSTRUCTION FOLLOWING\par}
+  \vspace{0.8cm}
+  {\Large Tinh chỉnh hiệu quả mô hình ngôn ngữ cho bài toán tuân thủ chỉ dẫn tiếng Việt\par}
+  \vfill
+  \begin{tabular}{rl}
+    \textbf{Sinh viên:} & \StudentName \\
+    \textbf{Mã sinh viên:} & \StudentID \\
+    \textbf{Giảng viên:} & \Instructor \\
+  \end{tabular}
+  \vfill
+  {\large Thành phố Hồ Chí Minh, 2026\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\input{chapters/00_abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+\input{chapters/00_abbreviations}
+
+\clearpage
+\pagenumbering{arabic}
+\input{chapters/01_introduction}
+\input{chapters/02_background}
+\input{chapters/03_experimental_design}
+\input{chapters/04_results}
+\input{chapters/05_conclusion}
+
+\appendix
+\input{chapters/appendices}
+
+\input{chapters/references}
+
+\end{document}

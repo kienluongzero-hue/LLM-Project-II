@@ -1,0 +1,109 @@
+\contentsline {chapter}{Tóm tắt}{i}{chapter*.1}%
+\contentsline {chapter}{Abstract}{iii}{chapter*.2}%
+\contentsline {chapter}{Danh mục từ viết tắt và ký hiệu}{x}{chapter*.6}%
+\contentsline {chapter}{\numberline {1}Giới thiệu}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Bối cảnh}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Vấn đề nghiên cứu}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Mục tiêu}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Câu hỏi nghiên cứu}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Phạm vi và nguyên tắc so sánh}{3}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Đóng góp thực nghiệm}{4}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Cấu trúc báo cáo}{4}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Cơ sở lý thuyết và phương pháp}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Mô hình ngôn ngữ tự hồi quy}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Instruction tuning và supervised fine-tuning}{5}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Completion-only loss}{6}{subsection.2.2.1}%
+\contentsline {section}{\numberline {2.3}Full fine-tuning và động lực của PEFT}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}LoRA}{7}{section.2.4}%
+\contentsline {section}{\numberline {2.5}QLoRA và lượng tử hóa NF4}{8}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}NormalFloat 4-bit}{8}{subsection.2.5.1}%
+\contentsline {section}{\numberline {2.6}LoRA+}{9}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Đánh giá instruction following}{9}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}SEA-IFEval}{10}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Các metric chính}{10}{subsection.2.7.2}%
+\contentsline {section}{\numberline {2.8}Chỉ số hiệu quả tài nguyên}{11}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Độ không chắc chắn và kiểm định theo cặp}{11}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Tổng hợp khác biệt giữa ba phương pháp}{12}{section.2.10}%
+\contentsline {chapter}{\numberline {3}Thiết kế thực nghiệm}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Tổng quan pipeline}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Mô hình nền}{14}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Dữ liệu huấn luyện Vietnamese Alpaca}{14}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Quy trình làm sạch}{14}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Phân bố độ dài}{15}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Prompt template và định nghĩa completion}{16}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Cấu hình huấn luyện chung}{17}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}LoRA FP16}{17}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}QLoRA NF4}{17}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}LoRA+ FP16}{17}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}Thiết kế đánh giá SEA-IFEval}{18}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Môi trường thực nghiệm}{19}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Nguyên tắc tái lập và kiểm soát sai lệch}{19}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Kết quả thực nghiệm và thảo luận}{21}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Kiểm tra tính toàn vẹn của thí nghiệm}{21}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Diễn biến tối ưu hóa}{21}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}LoRA FP16}{22}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}QLoRA NF4}{22}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}LoRA+ FP16}{23}{subsection.4.2.3}%
+\contentsline {paragraph}{Nhận xét chung.}{23}{paragraph*.21}%
+\contentsline {section}{\numberline {4.3}Hiệu quả tham số và kích thước artifact}{24}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Thời gian, thông lượng và bộ nhớ}{24}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Kết quả SEA-IFEval tổng thể}{25}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Vì sao dùng ba metric?}{26}{subsection.4.5.1}%
+\contentsline {section}{\numberline {4.6}Độ bất định và kiểm định cặp}{26}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}Khoảng tin cậy Wilson}{26}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.6.2}McNemar exact trên cùng prompt}{27}{subsection.4.6.2}%
+\contentsline {section}{\numberline {4.7}Phân tích theo nhóm ràng buộc}{27}{section.4.7}%
+\contentsline {paragraph}{Các ràng buộc được cải thiện.}{28}{paragraph*.29}%
+\contentsline {paragraph}{Các ràng buộc suy giảm.}{28}{paragraph*.30}%
+\contentsline {section}{\numberline {4.8}Phân tích định tính}{28}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Trường hợp Base qua checker nhờ lặp prompt}{29}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {4.8.2}Trường hợp QLoRA tuân thủ JSON}{29}{subsection.4.8.2}%
+\contentsline {subsection}{\numberline {4.8.3}Trường hợp bốn phần}{29}{subsection.4.8.3}%
+\contentsline {subsection}{\numberline {4.8.4}Tính đúng nội dung và hallucination}{29}{subsection.4.8.4}%
+\contentsline {section}{\numberline {4.9}Trả lời câu hỏi nghiên cứu}{30}{section.4.9}%
+\contentsline {subsection}{\numberline {4.9.1}RQ1: PEFT có cải thiện instruction following tiếng Việt không?}{30}{subsection.4.9.1}%
+\contentsline {subsection}{\numberline {4.9.2}RQ2: QLoRA đánh đổi chất lượng và tài nguyên như thế nào?}{30}{subsection.4.9.2}%
+\contentsline {subsection}{\numberline {4.9.3}RQ3: LoRA+ có tạo lợi ích rõ ràng không?}{30}{subsection.4.9.3}%
+\contentsline {subsection}{\numberline {4.9.4}RQ4: Metric nào phù hợp nhất?}{31}{subsection.4.9.4}%
+\contentsline {section}{\numberline {4.10}Các mối đe dọa tới độ tin cậy}{31}{section.4.10}%
+\contentsline {subsection}{\numberline {4.10.1}Internal validity}{31}{subsection.4.10.1}%
+\contentsline {subsection}{\numberline {4.10.2}Construct validity}{31}{subsection.4.10.2}%
+\contentsline {subsection}{\numberline {4.10.3}External validity}{31}{subsection.4.10.3}%
+\contentsline {subsection}{\numberline {4.10.4}Conclusion validity}{31}{subsection.4.10.4}%
+\contentsline {section}{\numberline {4.11}Tổng kết chương}{32}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Kết luận và hướng phát triển}{33}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Kết luận}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Những bài học kỹ thuật}{34}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Loss và benchmark đo hai đối tượng khác nhau}{34}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}QLoRA không mặc nhiên nhanh hơn}{34}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Benchmark nhỏ cần số đếm và paired analysis}{34}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}Artifact là một phần của kết quả}{34}{subsection.5.2.4}%
+\contentsline {section}{\numberline {5.3}Hướng phát triển}{34}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Thực nghiệm nhiều seed}{35}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Tìm kiếm siêu tham số có kiểm soát}{35}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Nâng chất lượng dữ liệu}{35}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4}Mở rộng đánh giá}{35}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {5.3.5}Mở rộng mô hình và phương pháp}{36}{subsection.5.3.5}%
+\contentsline {subsection}{\numberline {5.3.6}Triển khai}{36}{subsection.5.3.6}%
+\contentsline {section}{\numberline {5.4}Kết lời}{36}{section.5.4}%
+\contentsline {chapter}{\numberline {A}Cấu hình và khả năng tái lập}{37}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Cấu hình thí nghiệm đầy đủ}{37}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Prompt template và loss masking}{38}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Thuật toán triển khai}{38}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Môi trường phần mềm và phần cứng}{39}{section.A.4}%
+\contentsline {section}{\numberline {A.5}Cấu trúc thư mục artifact}{40}{section.A.5}%
+\contentsline {section}{\numberline {A.6}Checklist tái lập}{41}{section.A.6}%
+\contentsline {chapter}{\numberline {B}Bảng kết quả bổ sung}{42}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Training summary}{42}{section.B.1}%
+\contentsline {section}{\numberline {B.2}Evaluation summary}{42}{section.B.2}%
+\contentsline {section}{\numberline {B.3}Ma trận cải thiện so với Base}{43}{section.B.3}%
+\contentsline {section}{\numberline {B.4}Diễn giải các nhóm lỗi chính}{43}{section.B.4}%
+\contentsline {subsection}{\numberline {B.4.1}Exact repetition}{43}{subsection.B.4.1}%
+\contentsline {subsection}{\numberline {B.4.2}Structured output}{44}{subsection.B.4.2}%
+\contentsline {subsection}{\numberline {B.4.3}Length constraints}{44}{subsection.B.4.3}%
+\contentsline {subsection}{\numberline {B.4.4}Language control}{44}{subsection.B.4.4}%
+\contentsline {chapter}{\numberline {C}Hướng dẫn đọc và sử dụng artifact}{45}{appendix.C}%
+\contentsline {section}{\numberline {C.1}Tái tạo bảng trong báo cáo}{45}{section.C.1}%
+\contentsline {section}{\numberline {C.2}Nạp adapter để suy luận}{45}{section.C.2}%
+\contentsline {section}{\numberline {C.3}Giới hạn sử dụng}{46}{section.C.3}%
+\contentsline {section}{\numberline {C.4}Thông tin cần điền trước khi nộp}{46}{section.C.4}%

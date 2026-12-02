@@ -1,0 +1,342 @@
+\chapter{Cấu hình và khả năng tái lập}
+\label{app:reproducibility}
+
+\section{Cấu hình thí nghiệm đầy đủ}
+
+\begin{longtable}{p{5.7cm}>{\raggedright\arraybackslash}p{7.5cm}}
+\caption{Các tham số chính của thí nghiệm.}\label{tab:full-config}\\
+\toprule
+Trường & Giá trị\\
+\midrule
+\endfirsthead
+\multicolumn{2}{c}{\tablename\ \thetable{} -- tiếp theo}\\
+\toprule Trường & Giá trị\\ \midrule
+\endhead
+\bottomrule
+\endlastfoot
+Model ID & \code{Qwen/Qwen2.5-1.5B}\\
+Model revision & \code{main}\\
+Dataset ID & \code{bkai-foundation-models/vi-alpaca}\\
+Dataset fingerprint & \code{04988191e3c30b3b}\\
+Evaluation dataset & \code{aisingapore/Instruction-}\newline\code{Following-IFEval}, config \code{vi}, split \code{eval}\\
+Train/validation/evaluation & 3.000 / 200 / 105 mẫu\\
+Seed & 42\\
+Maximum sequence length & 1.024 token\\
+Epoch & 2\\
+Micro batch size & 1\\
+Gradient accumulation & 16\\
+Effective batch size & 16\\
+Optimizer & AdamW (\code{adamw\_torch})\\
+Learning rate LoRA/QLoRA & $2\times10^{-4}$\\
+Scheduler & cosine\\
+Warmup ratio & 0,03\\
+LoRA rank & 16\\
+LoRA alpha & 32\\
+LoRA dropout & 0,05\\
+Target modules & \code{all-linear}\\
+Loss masking & completion-only\\
+LoRA/LoRA+ base precision & FP16\\
+QLoRA base precision & NF4 4-bit, double quantization, FP16 compute\\
+LoRA+ LR của $A$ & $5\times10^{-5}$\\
+LoRA+ LR của $B$ & $8\times10^{-4}$\\
+LoRA+ ratio $B/A$ & 16\\
+Decoding & greedy, \code{do\_sample=False}\\
+Max new tokens & 1.024\\
+Checkpoint selection & validation loss nhỏ nhất\\
+\end{longtable}
+
+\section{Prompt template và loss masking}
+
+Template được dùng nhất quán cho train, validation và phần prompt trước khi generation:
+
+\begin{lstlisting}[language={},caption={Prompt template của project.}]
+### Chi dan:
+{instruction}
+
+### Du lieu dau vao:
+{input}               # only when input is non-empty
+
+### Tra loi:
+{output}              # train/validation only
+\end{lstlisting}
+
+Trong training, token thuộc phần prompt được gán label $-100$, nên PyTorch cross-entropy bỏ qua chúng. Chỉ token của output và EOS đóng góp vào loss. Thiết kế này ngăn model dành năng lực để học lại câu hỏi và phù hợp với mục tiêu sinh completion. Việc thêm EOS thống nhất giúp model học điểm dừng; tokenizer dùng EOS làm pad token nếu không có pad token riêng.
+
+\section{Thuật toán triển khai}
+
+\begin{lstlisting}[language=Python,caption={Pseudo-code cho một run LoRA/QLoRA.}]
+set_seed(42)
+tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
+
+if method == "qlora":
+    quant_config = BitsAndBytesConfig(
+        load_in_4bit=True,
+        bnb_4bit_quant_type="nf4",
+        bnb_4bit_use_double_quant=True,
+        bnb_4bit_compute_dtype=torch.float16,
+    )
+    model = AutoModelForCausalLM.from_pretrained(
+        MODEL_ID, quantization_config=quant_config
+    )
+    model = prepare_model_for_kbit_training(model)
+else:
+    model = AutoModelForCausalLM.from_pretrained(
+        MODEL_ID, torch_dtype=torch.float16
+    )
+
+peft_config = LoraConfig(
+    r=16, lora_alpha=32, lora_dropout=0.05,
+    target_modules="all-linear", task_type="CAUSAL_LM"
+)
+model = get_peft_model(model, peft_config)
+trainer = SFTTrainer(model=model, args=training_args, ...)
+trainer.train()
+trainer.save_model(adapter_dir)
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,caption={Nguyên tắc tạo optimizer LoRA+.}]
+params_A, params_B = [], []
+for name, parameter in model.named_parameters():
+    if not parameter.requires_grad:
+        continue
+    if "lora_B" in name:
+        params_B.append(parameter)
+    else:
+        params_A.append(parameter)
+
+optimizer = AdamW([
+    {"params": params_A, "lr": 5e-5},
+    {"params": params_B, "lr": 8e-4},
+])
+assert optimizer.param_groups[1]["lr"] / \
+       optimizer.param_groups[0]["lr"] == 16
+\end{lstlisting}
+
+Artifact ghi nhận 8.142.848 phần tử ở nhóm $A$ và 10.321.920 phần tử ở nhóm $B$. Tổng bằng đúng 18.464.768 tham số trainable. Kiểm tra này đặc biệt cần thiết vì chỉ khai báo biến \code{LORAPLUS\_LR\_RATIO} không tự động làm trainer áp dụng LoRA+; optimizer thực sự phải có hai parameter group.
+
+\section{Môi trường phần mềm và phần cứng}
+
+\begin{longtable}{p{5.2cm}p{8.0cm}}
+\caption{Môi trường được ghi trong artifact.}\label{tab:artifact-environment}\\
+\toprule Thành phần & Phiên bản/giá trị\\ \midrule
+\endfirsthead
+\toprule Thành phần & Phiên bản/giá trị\\ \midrule
+\endhead
+\bottomrule
+\endlastfoot
+Nền tảng & Kaggle, Linux x86\_64\\
+GPU được dùng & 1 $\times$ NVIDIA Tesla T4\\
+VRAM PyTorch nhìn thấy & khoảng 14,562 GiB\\
+Python & 3.13.16\\
+PyTorch & 2.11.0+cu130\\
+CUDA / cuDNN & 13.0 / 92700\\
+Transformers & 4.57.6\\
+Datasets & 3.6.0\\
+Accelerate & 1.16.0\\
+PEFT & 0.22.0\\
+TRL & 0.19.1\\
+bitsandbytes & 0.48.2\\
+fast-langdetect & 1.2\\
+\end{longtable}
+
+Các cảnh báo dependency từ \code{pip} về Gradio, BigFrames, Pathos hoặc GCSFS thuộc package cài sẵn trong image Kaggle và không được notebook gọi. Ba run và evaluation hoàn thành, do đó cảnh báo không làm sai thí nghiệm. Tuy nhiên, file \code{pip\_freeze.txt} vẫn được lưu để người tái lập biết chính xác môi trường, thay vì giả định cảnh báo không tồn tại.
+
+\section{Cấu trúc thư mục artifact}
+
+\begin{lstlisting}[language={},caption={Cấu trúc artifact rút gọn.}]
+vietnamese_llm_project_artifacts/
+|-- adapters/
+|   |-- lora/
+|   |-- qlora/
+|   `-- loraplus/
+|-- data/
+|   |-- train.jsonl
+|   |-- validation.jsonl
+|   `-- split_manifest.csv
+|-- evaluation/
+|   |-- base/
+|   |-- lora/
+|   |-- qlora/
+|   `-- loraplus/
+|-- external_source/
+|   |-- instruction_checkers.py
+|   `-- checker_provenance.json
+|-- report/
+|   |-- final_comparison.csv
+|   |-- qualitative_all_examples.csv
+|   |-- experiment_config.json
+|   `-- environment.json
+`-- runs/
+    |-- lora/
+    |-- qlora/
+    `-- loraplus/
+\end{lstlisting}
+
+Mỗi thư mục evaluation chứa response nguyên bản, metric tổng, metric theo subcategory, kết quả từng mẫu và memory record. Việc tách response khỏi checker cho phép sửa lỗi checker rồi chấm lại mà không phải tốn hàng giờ generation. Đây chính là cách project đã xử lý thay đổi kiểu trả về của \code{fast\_langdetect}: response Base đã sinh được tái sử dụng thay vì sinh lại.
+
+\section{Checklist tái lập}
+
+Một lần chạy lại được xem là hợp lệ khi thỏa các điều kiện sau:
+\begin{enumerate}
+  \item bật Internet trong giai đoạn cài package và tải model/dataset;
+  \item chọn GPU accelerator, bảo đảm CUDA nhận ít nhất một GPU;
+  \item chạy cell theo thứ tự từ trên xuống, không thay đổi seed hoặc split;
+  \item xác nhận data cleaning cho 50.006 record ban đầu và 49.937 record đủ điều kiện;
+  \item kiểm tra mỗi adapter báo 18.464.768 trainable parameters;
+  \item kiểm tra mỗi run hoàn tất 376 optimizer step;
+  \item kiểm tra LoRA+ artifact báo ratio $B/A=16$;
+  \item xác nhận SEA-IFEval có 105 mẫu và exact overlap bằng 0;
+  \item xác nhận có đủ 420 generation record;
+  \item tải toàn bộ thư mục artifact, không chỉ file notebook.
+\end{enumerate}
+
+Do GPU kernel và phiên bản package có thể thay đổi, thời gian và loss có thể lệch nhẹ. Điểm checker với greedy response thường ổn định hơn nếu model revision và adapter giống hệt. Khi cần tái lập nghiêm ngặt, nên pin model commit, wheel version và container image thay vì chỉ ghi \code{main}.
+
+\chapter{Bảng kết quả bổ sung}
+\label{app:supplementary}
+
+\section{Training summary}
+
+\begin{table}[H]
+\centering
+\caption{Training summary chi tiết.}
+\begin{tabular}{lrrr}
+\toprule
+Chỉ số & LoRA & QLoRA & LoRA+\\
+\midrule
+Global steps & 376 & 376 & 376\\
+Epoch & 2 & 2 & 2\\
+Train runtime (s) & 2.969,07 & 4.019,14 & 2.969,76\\
+Samples/s & 2,021 & 1,493 & 2,020\\
+Steps/s & 0,127 & 0,094 & 0,127\\
+Estimated processed tokens & 1.416.968 & 1.416.968 & 1.416.968\\
+Estimated token/s & 477,13 & 352,50 & 477,02\\
+Train loss & 1,010909 & 1,037778 & 0,956653\\
+Best eval loss & 0,972923 & 1,002353 & 0,966207\\
+Adapter weights (MB) & 70,487 & 70,487 & 70,487\\
+Adapter artifact (MB) & 85,637 & 85,637 & 85,637\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Evaluation summary}
+
+\begin{table}[H]
+\centering
+\caption{Evaluation runtime và output length.}
+\begin{tabular}{lrrrr}
+\toprule
+Chỉ số & Base & LoRA & QLoRA & LoRA+\\
+\midrule
+Số prompt & 105 & 105 & 105 & 105\\
+Runtime (s) & 1.943,06 & 2.049,45 & 3.058,96 & 2.139,23\\
+Giây/mẫu & 18,51 & 19,52 & 29,13 & 20,37\\
+Token đã sinh & 53.868 & 28.855 & 25.685 & 29.581\\
+Token/s & 27,72 & 14,08 & 8,40 & 13,83\\
+Peak VRAM (GB) & 2,948 & 3,017 & 1,213 & 3,017\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Base sinh trung bình khoảng 513 token/mẫu, trong khi LoRA khoảng 275, QLoRA 245 và LoRA+ 282 token/mẫu. Output ngắn hơn không nhất thiết tốt hơn, nhưng kiểm tra định tính cho thấy Base thường lặp template. Adapter học điểm dừng tốt hơn có thể là một phần nguyên nhân giảm chiều dài. Mặt khác, response quá ngắn cũng làm mất các cấu trúc bắt buộc như lặp prompt hoặc hai câu trả lời.
+
+\section{Ma trận cải thiện so với Base}
+
+\begin{table}[H]
+\centering
+\caption{Số mẫu bất đồng với Base theo từng metric.}
+\small
+\begin{tabular}{llrrr}
+\toprule
+Metric & Adapter & Base đúng/adapter sai & Base sai/adapter đúng & $p$ exact\\
+\midrule
+Đúng ngôn ngữ & LoRA & 0 & 12 & 0,000488\\
+Đúng ngôn ngữ & QLoRA & 0 & 12 & 0,000488\\
+Đúng ngôn ngữ & LoRA+ & 1 & 12 & 0,003418\\
+Constraint & LoRA & 11 & 13 & 0,838820\\
+Constraint & QLoRA & 14 & 16 & 0,855536\\
+Constraint & LoRA+ & 15 & 14 & 1,000000\\
+Chuẩn hóa ngôn ngữ & LoRA & 11 & 15 & 0,557197\\
+Chuẩn hóa ngôn ngữ & QLoRA & 13 & 18 & 0,473130\\
+Chuẩn hóa ngôn ngữ & LoRA+ & 13 & 14 & 1,000000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Các cặp constraint có nhiều chuyển đổi theo cả hai chiều dù điểm tổng thay đổi ít. Ví dụ LoRA cải thiện 13 prompt nhưng làm mất 11 prompt Base từng đạt. Đây là lý do chỉ nhìn chênh lệch tổng $45-43=2$ sẽ bỏ qua sự thay đổi hành vi đáng kể. Fine-tuning không chỉ cộng thêm năng lực; nó tái phân phối xác suất và có thể gây regression ở kiểu yêu cầu khác.
+
+\section{Diễn giải các nhóm lỗi chính}
+
+\subsection{Exact repetition}
+
+Exact repetition nhạy với mọi khác biệt về dấu câu, xuống dòng và tiền tố. Adapter có xu hướng diễn đạt lại hoặc trả lời trực tiếp, nên không đạt dù response có vẻ hợp lý. Để cải thiện, dữ liệu train cần mẫu yêu cầu copy chính xác và loss cần bao phủ toàn bộ chuỗi đích. Một hướng khác là dùng constrained decoding cho tác vụ yêu cầu sao chép, nhưng điều đó thay đổi hệ thống suy luận chứ không còn là đánh giá model thuần.
+
+\subsection{Structured output}
+
+JSON, số section và bullet list cần cả hiểu chỉ dẫn lẫn kiểm soát decoder. Với 3.000 mẫu ngẫu nhiên, tần suất schema cụ thể có thể thấp. QLoRA thành công một mẫu JSON không đủ chứng minh ưu thế; cần một benchmark structured generation lớn hơn và validator parse thực tế. Trong ứng dụng, nên kết hợp instruction-tuned model với JSON schema hoặc grammar decoding.
+
+\subsection{Length constraints}
+
+Đếm chính xác số từ/câu/đoạn khó vì tokenizer của model khác cách checker phân tách ngôn ngữ tự nhiên. Model không có bộ đếm ký hiệu rõ ràng trong decoding. Dữ liệu synthetic có reasoning đếm hoặc self-check có thể giúp, nhưng cũng cần quy ước tiếng Việt nhất quán về từ ghép và dấu câu.
+
+\subsection{Language control}
+
+Đây là nhóm cải thiện mạnh nhất. Vi-Alpaca cung cấp tín hiệu tiếng Việt trực tiếp trên cả instruction và output, nên gradient dễ tăng xác suất token tiếng Việt. Tuy vậy, một số response chứa code, tên riêng hoặc ký tự Hán có thể làm detector không chắc chắn. Với triển khai thực tế, có thể bổ sung bộ phân loại ngôn ngữ và retry, nhưng benchmark hiện tại giữ generation nguyên bản để so sánh công bằng.
+
+\chapter{Hướng dẫn đọc và sử dụng artifact}
+\label{app:artifact-guide}
+
+\section{Tái tạo bảng trong báo cáo}
+
+Bảng kết quả chính được lấy từ \code{report/final\_comparison.csv}. Bảng loss và tài nguyên lấy từ \code{runs/<method>/training\_summary.json}. Điểm subcategory nằm trong \code{evaluation/<method>/ifeval\_by\_subcategory.csv}. Khi số trong hình và CSV khác nhau do cách làm tròn, CSV/JSON là nguồn chuẩn.
+
+Mỗi hàng của \code{ifeval\_per\_example.csv} có prompt, response, subcategory, kết quả constraint, kết quả ngôn ngữ và kết quả kết hợp. Có thể join bốn file theo example ID để tính McNemar hoặc tìm prompt bất đồng. File \code{qualitative\_examples\_selected.csv} đã thực hiện join này cho một tập ví dụ đại diện.
+
+\section{Nạp adapter để suy luận}
+
+\begin{lstlisting}[language=Python,caption={Ví dụ nạp adapter LoRA để suy luận.}]
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from peft import PeftModel
+
+base_id = "Qwen/Qwen2.5-1.5B"
+adapter_path = "vietnamese_llm_project_artifacts/adapters/lora"
+
+tokenizer = AutoTokenizer.from_pretrained(adapter_path)
+base = AutoModelForCausalLM.from_pretrained(
+    base_id, torch_dtype="auto", device_map="auto"
+)
+model = PeftModel.from_pretrained(base, adapter_path)
+model.eval()
+
+prompt = """### Chi dan:
+Explain LoRA briefly in Vietnamese.
+
+### Tra loi:
+"""
+inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
+output = model.generate(
+    **inputs, do_sample=False, max_new_tokens=256,
+    pad_token_id=tokenizer.eos_token_id
+)
+print(tokenizer.decode(output[0][inputs.input_ids.shape[1]:],
+                       skip_special_tokens=True))
+\end{lstlisting}
+
+QLoRA adapter không bắt buộc inference base luôn ở NF4; có thể nạp base FP16 rồi gắn adapter, hoặc tiếp tục dùng 4-bit để tiết kiệm VRAM. Hai cách có thể tạo sai khác số học nhỏ, nên khi tái lập benchmark phải giữ đúng cấu hình notebook.
+
+\section{Giới hạn sử dụng}
+
+Adapter được huấn luyện cho mục đích học tập trên dữ liệu công khai. Project chưa thực hiện safety alignment, red teaming, factuality benchmark hoặc đánh giá thiên lệch. Không nên dùng trực tiếp cho tư vấn y tế, pháp lý, tài chính hoặc quyết định quan trọng. Người sử dụng cũng cần kiểm tra license của model và dataset tại thời điểm triển khai.
+
+\section{Thông tin cần điền trước khi nộp}
+
+Trong \code{main.tex}, sinh viên cần thay các macro sau:
+\begin{itemize}
+  \item \code{School}: tên trường;
+  \item \code{Faculty}: khoa hoặc viện;
+  \item \code{StudentName}: họ tên sinh viên;
+  \item \code{StudentID}: mã sinh viên;
+  \item \code{Instructor}: giảng viên hướng dẫn.
+\end{itemize}
+
+Ngoài ra cần kiểm tra quy định riêng của môn học về logo, mẫu bìa, font, giãn dòng và cách đánh số tài liệu tham khảo. Nội dung kỹ thuật và số liệu không phụ thuộc các thay đổi trình bày này.

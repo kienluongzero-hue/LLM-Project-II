@@ -1,0 +1,342 @@
+\chapter{Kết quả thực nghiệm và thảo luận}
+\label{chap:results}
+
+Chương này trả lời bốn câu hỏi nghiên cứu đã đặt ra ở \cref{chap:introduction}. Mọi số liệu được lấy từ artifact do chính notebook sinh ra, không được ước lượng lại từ hình. Khi một chỉ số được trình bày dưới dạng phần trăm, số lượng mẫu đúng trên 105 mẫu cũng được ghi kèm để tránh tạo cảm giác chính xác quá mức.
+
+\section{Kiểm tra tính toàn vẹn của thí nghiệm}
+
+Notebook lưu có 11 code cell, tất cả đều đã thực thi và không còn output lỗi. Ba phiên huấn luyện đều hoàn thành 376 optimizer step, tương ứng hai epoch trên 3.000 mẫu với gradient accumulation 16. Ba thư mục adapter chứa đầy đủ trọng số \code{safetensors}, cấu hình PEFT và tokenizer. Khối đánh giá chứa 420 response, đúng bằng $105\times4$ cho Base, LoRA, QLoRA và LoRA+.
+
+Các kiểm tra quan trọng trước khi đọc kết quả gồm:
+\begin{itemize}
+  \item fingerprint của dataset, seed và danh sách chỉ số nguồn của train/validation đã được lưu;
+  \item không có prompt SEA-IFEval nào trùng chính xác với tập train sau chuẩn hóa;
+  \item checker được đóng băng trong artifact và có SHA256 \code{c397e596...fa566af};
+  \item mọi phương pháp dùng cùng prompt template, 105 prompt và greedy decoding;
+  \item checkpoint có validation loss tốt nhất được nạp lại trước khi lưu adapter và đánh giá.
+\end{itemize}
+
+Như vậy, chênh lệch quan sát được không bắt nguồn từ việc một phương pháp được đánh giá trên tập prompt khác hoặc dùng sampling seed khác. Tuy nhiên, đây vẫn là một lần chạy cho mỗi cấu hình. Sai số do seed huấn luyện chưa được đo trực tiếp và được xem là hạn chế của project.
+
+\section{Diễn biến tối ưu hóa}
+
+\subsection{LoRA FP16}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{lora_loss_curves.png}
+  \caption{Training loss và validation loss của LoRA FP16.}
+  \label{fig:lora-loss}
+\end{figure}
+
+Training loss của LoRA giảm dần dù có dao động theo mini-batch. Giá trị tổng hợp theo epoch giảm từ 1,1071 xuống 0,9029. Validation loss đạt 0,972923 ở epoch 1 rồi tăng nhẹ lên 0,975296 ở epoch 2. Chênh lệch chỉ khoảng 0,00237, vì vậy chưa đủ để kết luận overfitting nghiêm trọng, nhưng cho thấy epoch 2 không cải thiện khả năng dự đoán trên 200 mẫu validation. Cơ chế \code{load\_best\_model\_at\_end} đã phục hồi checkpoint epoch 1, nên \code{final\_eval\_loss} bằng 0,972923 thay vì giá trị ở epoch cuối.
+
+Loss ở đây là cross-entropy trung bình trên token của phần completion, có miền $[0,+\infty)$ và không có ``thang 10''. Nếu diễn giải bằng perplexity thì $\exp(0,972923)\approx2,65$. Con số này chỉ nên dùng để so sánh trong cùng tokenizer, template và split; nó không trực tiếp nói rằng 97,3\% câu trả lời là đúng.
+
+\subsection{QLoRA NF4}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{qlora_loss_curves.png}
+  \caption{Training loss và validation loss của QLoRA NF4.}
+  \label{fig:qlora-loss}
+\end{figure}
+
+Với QLoRA, training loss theo epoch giảm từ 1,1363 xuống 0,9222. Validation loss tốt nhất là 1,002353 ở epoch 1 và tăng nhẹ lên 1,003230 ở epoch 2. So với LoRA, loss cao hơn khoảng 0,02943. Đây là một chi phí có thể kỳ vọng khi forward/backward qua base weight lượng tử hóa 4-bit, dù adapter vẫn được lưu ở độ chính xác cao hơn. Tương tự LoRA, artifact cuối là checkpoint epoch 1.
+
+Đáng chú ý, QLoRA có validation loss kém hơn LoRA nhưng lại đạt điểm SEA-IFEval language-normalized cao hơn. Điều này minh họa rằng token-level loss trên Vi-Alpaca và khả năng tuân thủ constraint ngoài miền không hoàn toàn đồng biến. Loss đo khả năng dự đoán completion tham chiếu; SEA-IFEval đo các quy tắc hình thức như số đoạn, từ khóa, JSON hay chuỗi bắt đầu/kết thúc.
+
+\subsection{LoRA+ FP16}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{loraplus_loss_curves.png}
+  \caption{Training loss và validation loss của LoRA+ FP16.}
+  \label{fig:loraplus-loss}
+\end{figure}
+
+LoRA+ đạt validation loss thấp nhất trong ba phương pháp: 0,966207 tại epoch 1. Epoch 2 tăng lên khoảng 0,981134, vì vậy checkpoint tốt nhất cũng nằm ở epoch 1. Cấu hình optimizer đã được kiểm tra từ artifact: 8.142.848 tham số thuộc nhóm $A$ dùng learning rate $5\times10^{-5}$, còn 10.321.920 tham số thuộc nhóm $B$ dùng $8\times10^{-4}$; tỉ lệ thực tế đúng bằng 16. Đây là bằng chứng quan trọng rằng run LoRA+ không chỉ đổi tên cấu hình mà thực sự áp dụng hai learning rate.
+
+\begin{table}[H]
+\centering
+\caption{Tóm tắt kết quả tối ưu hóa trên validation set.}
+\label{tab:loss-summary}
+\begin{tabular}{lrrrr}
+\toprule
+Phương pháp & Train loss tổng & Val. tốt nhất & Epoch tốt nhất & Perplexity xấp xỉ\\
+\midrule
+LoRA & 1,010909 & 0,972923 & 1 & 2,65\\
+QLoRA & 1,037778 & 1,002353 & 1 & 2,72\\
+LoRA+ & 0,956653 & \textbf{0,966207} & 1 & \textbf{2,63}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Nhận xét chung.} Cả ba run đều học được tín hiệu từ dữ liệu vì training loss giảm rõ rệt. Việc validation loss tốt nhất đều xuất hiện ở epoch 1 cho thấy với 3.000 mẫu, hai epoch đã đủ đi qua vùng tối ưu hữu ích; chạy lâu hơn không chắc có lợi. Nếu có thêm ngân sách, một hướng tốt hơn là tăng độ đa dạng dữ liệu hoặc lặp nhiều seed thay vì chỉ tăng số epoch.
+
+\section{Hiệu quả tham số và kích thước artifact}
+
+\begin{table}[H]
+\centering
+\caption{Số tham số và kích thước adapter.}
+\label{tab:parameter-efficiency}
+\begin{tabular}{lrrr}
+\toprule
+Phương pháp & Tổng tham số logic & Tham số trainable & Tỉ lệ trainable\\
+\midrule
+LoRA & 1.562.179.072 & 18.464.768 & 1,1820\%\\
+QLoRA & 1.562.179.072 & 18.464.768 & 1,1820\%\\
+LoRA+ & 1.562.179.072 & 18.464.768 & 1,1820\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Ba phương pháp có cùng kiến trúc adapter nên số tham số trainable giống nhau. QLoRA không làm adapter nhỏ hơn; ưu điểm của nó nằm ở cách biểu diễn base weight trong bộ nhớ. Mỗi adapter weight có dung lượng 70,49 MB, toàn bộ artifact adapter kèm tokenizer và metadata khoảng 85,64 MB. So với việc lưu một bản sao đầy đủ của model, đây là mức giảm lưu trữ đáng kể và cho phép dùng chung một base model cho nhiều nhiệm vụ.
+
+Tỉ lệ 1,182\% cần được diễn giải chính xác: đây là tỉ lệ tham số được cập nhật, không phải tỉ lệ bộ nhớ GPU. Activation, gradient, optimizer state, CUDA workspace và base weight vẫn chiếm bộ nhớ. Vì thế peak VRAM không thể giảm xuống 1,182\% so với full fine-tuning. Project không chạy full fine-tuning do giới hạn T4, nên không tuyên bố một hệ số tiết kiệm trực tiếp so với phương án đó.
+
+\section{Thời gian, thông lượng và bộ nhớ}
+
+\begin{table}[H]
+\centering
+\caption{Chi phí huấn luyện trên một NVIDIA Tesla T4.}
+\label{tab:training-efficiency}
+\begin{tabular}{lrrrr}
+\toprule
+Phương pháp & Thời gian (phút) & Token/s & VRAM alloc. (GB) & VRAM reserved (GB)\\
+\midrule
+LoRA & 49,50 & 477,13 & 4,872 & 13,805\\
+QLoRA & 67,00 & 352,50 & \textbf{4,015} & \textbf{11,441}\\
+LoRA+ & 49,51 & 477,02 & 4,872 & 13,805\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+QLoRA giảm 17,6\% peak allocated VRAM và 17,1\% peak reserved VRAM so với LoRA. Đổi lại, thời gian tăng 35,4\% và throughput giảm từ 477,13 xuống 352,50 token/s. Trên T4, phép dequantization và kernel 4-bit không làm run nhanh hơn; lượng tử hóa chủ yếu là công cụ giảm bộ nhớ để mô hình vừa GPU. Kết quả này nhất quán với quan sát trực tiếp trên Kaggle: QLoRA dùng ít GPU memory hơn nhưng mỗi step lâu hơn.
+
+\begin{table}[H]
+\centering
+\caption{Chi phí sinh câu trả lời SEA-IFEval.}
+\label{tab:inference-efficiency}
+\begin{tabular}{lrrrr}
+\toprule
+Mô hình & Runtime (giây) & Token sinh & Token/s & Peak VRAM (GB)\\
+\midrule
+Base & 1.943,06 & 53.868 & \textbf{27,72} & 2,948\\
+LoRA & 2.049,45 & 28.855 & 14,08 & 3,017\\
+QLoRA & 3.058,96 & 25.685 & 8,40 & \textbf{1,213}\\
+LoRA+ & 2.139,23 & 29.581 & 13,83 & 3,017\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+QLoRA giảm khoảng 59,8\% peak inference VRAM so với LoRA, nhưng có thông lượng thấp nhất. Base sinh nhiều token hơn hẳn, một phần do lặp prompt hoặc kéo dài tới giới hạn. Vì tổng số token khác nhau, runtime tổng không phản ánh thuần túy tốc độ kernel; token/s là chỉ số phù hợp hơn. Việc adapter FP16 chậm hơn Base trong số đo này cũng có thể chịu ảnh hưởng của độ dài sequence thay đổi và overhead PEFT. Không nên khái quát các con số tuyệt đối sang GPU khác.
+
+\section{Kết quả SEA-IFEval tổng thể}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\textwidth]{main_comparison.png}
+  \caption{So sánh chất lượng tuân thủ chỉ dẫn và hiệu quả tài nguyên.}
+  \label{fig:main-comparison}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Kết quả SEA-IFEval trên 105 prompt tiếng Việt.}
+\label{tab:ifeval-main}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{2}{c}{Constraint} & \multicolumn{2}{c}{Đúng ngôn ngữ} & \multicolumn{2}{c}{Chuẩn hóa ngôn ngữ}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Mô hình & Số đúng & \% & Số đúng & \% & Số đúng & \%\\
+\midrule
+Base & 43 & 40,95 & 85 & 80,95 & 37 & 35,24\\
+LoRA & 45 & 42,86 & 97 & \textbf{92,38} & 41 & 39,05\\
+QLoRA & 45 & 42,86 & 97 & \textbf{92,38} & \textbf{42} & \textbf{40,00}\\
+LoRA+ & 42 & 40,00 & 96 & 91,43 & 38 & 36,19\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+LoRA và QLoRA tăng constraint accuracy 1,90 điểm phần trăm so với Base. Cải thiện rõ nhất nằm ở khả năng trả lời đúng ngôn ngữ: cả hai tăng từ 80,95\% lên 92,38\%, tức thêm 12/105 mẫu. Khi yêu cầu đồng thời constraint và ngôn ngữ, LoRA tăng 4 mẫu, QLoRA tăng 5 mẫu. LoRA+ chỉ tăng một mẫu ở metric chuẩn hóa ngôn ngữ dù có validation loss thấp nhất.
+
+Kết quả cho phép nói rằng fine-tuning đã thành công ở mức hành vi: adapter chỉ cập nhật 1,182\% tham số nhưng tạo ra cải thiện có thể đo được, đặc biệt về tiếng Việt. Tuy nhiên, không nên nói rằng cả ba phương pháp đều vượt Base một cách có ý nghĩa thống kê trên instruction-following tổng thể. Mức tăng 1--5 mẫu trên benchmark nhỏ có khoảng bất định lớn.
+
+\subsection{Vì sao dùng ba metric?}
+
+Constraint accuracy trả lời câu hỏi checker hình thức có đạt hay không, bất kể ngôn ngữ thực tế. Correct-language rate chỉ kiểm tra output có đúng ngôn ngữ mong đợi. Language-normalized accuracy đòi hỏi cả hai điều kiện và do đó là metric bảo thủ nhất cho đề tài tiếng Việt. Ví dụ, một response đúng cấu trúc JSON nhưng chuyển sang tiếng Anh có thể qua constraint checker nhưng không nên được tính là instruction following tiếng Việt thành công.
+
+Metric chuẩn hóa không phải trung bình của hai tỉ lệ. Với Base, 43 mẫu qua constraint và 85 mẫu đúng ngôn ngữ, nhưng giao của hai tập chỉ có 37 mẫu. Cách nhìn theo giao giúp phát hiện cải thiện tiếng Việt mà không che lấp lỗi định dạng.
+
+\section{Độ bất định và kiểm định cặp}
+
+\subsection{Khoảng tin cậy Wilson}
+
+\begin{table}[H]
+\centering
+\caption{Khoảng tin cậy Wilson 95\% cho language-normalized accuracy.}
+\label{tab:wilson-ci}
+\begin{tabular}{lrrr}
+\toprule
+Mô hình & Tỉ lệ điểm & Ước lượng & Wilson 95\% CI\\
+\midrule
+Base & 37/105 & 35,24\% & [26,77\%; 44,75\%]\\
+LoRA & 41/105 & 39,05\% & [30,26\%; 48,61\%]\\
+QLoRA & 42/105 & 40,00\% & [31,14\%; 49,56\%]\\
+LoRA+ & 38/105 & 36,19\% & [27,64\%; 45,72\%]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Các khoảng tin cậy chồng lấp mạnh. Điều này không chứng minh các mô hình giống hệt nhau, nhưng cho thấy 105 mẫu chưa đủ để ước lượng chênh lệch vài điểm phần trăm với độ chính xác cao. Một mẫu tương ứng khoảng 0,952 điểm phần trăm; vì thế thay đổi chỉ 2--5 mẫu cần được báo cáo cùng số đếm.
+
+\subsection{McNemar exact trên cùng prompt}
+
+Do bốn mô hình trả lời đúng cùng 105 prompt, so sánh cặp tận dụng thông tin mẫu bất đồng. Trong \cref{tab:mcnemar}, cột ``A đúng/B sai'' và ``A sai/B đúng'' là hai ô bất đồng; $p$ được tính bằng kiểm định McNemar exact hai phía.
+
+\begin{table}[H]
+\centering
+\caption{McNemar exact cho language-normalized accuracy.}
+\label{tab:mcnemar}
+\begin{tabular}{lrrr}
+\toprule
+Cặp so sánh A--B & A đúng/B sai & A sai/B đúng & $p$ hai phía\\
+\midrule
+Base--LoRA & 11 & 15 & 0,5572\\
+Base--QLoRA & 13 & 18 & 0,4731\\
+Base--LoRA+ & 13 & 14 & 1,0000\\
+LoRA--QLoRA & 8 & 9 & 1,0000\\
+LoRA--LoRA+ & 5 & 2 & 0,4531\\
+QLoRA--LoRA+ & 12 & 8 & 0,5034\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Không cặp nào đạt ngưỡng 0,05 trên metric tổng hợp. Trái lại, với correct-language rate, Base so với LoRA và QLoRA có 0 regression/12 improvement, $p=0,000488$; Base so với LoRA+ có 1 regression/12 improvement, $p=0,003418$. Do đó, bằng chứng mạnh nhất của project là SFT cải thiện xu hướng trả lời đúng ngôn ngữ, không phải bằng chứng chắc chắn rằng constraint following tổng thể tăng.
+
+\section{Phân tích theo nhóm ràng buộc}
+
+\begin{longtable}{p{5.8cm}rrrr}
+\caption{Language-normalized accuracy theo subcategory (\%).}\label{tab:subcategory}\\
+\toprule
+Subcategory & Base & LoRA & QLoRA & LoRA+\\
+\midrule
+\endfirsthead
+\multicolumn{5}{c}{\tablename\ \thetable{} -- tiếp theo}\\
+\toprule
+Subcategory & Base & LoRA & QLoRA & LoRA+\\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{Còn tiếp ở trang sau}\\
+\endfoot
+\bottomrule
+\endlastfoot
+combination: repeat prompt & 40 & 0 & 0 & 0\\
+combination: two responses & 20 & 0 & 0 & 0\\
+detectable content: number placeholders & 20 & 20 & 20 & 20\\
+detectable content: postscript & 40 & 60 & \textbf{80} & 60\\
+detectable format: constrained response & 100 & 100 & 100 & 100\\
+detectable format: JSON & 0 & 0 & \textbf{20} & 0\\
+detectable format: multiple sections & 20 & \textbf{40} & 20 & 20\\
+detectable format: numbered bullet lists & \textbf{60} & 40 & 20 & 40\\
+detectable format: highlighted sections & \textbf{40} & 20 & 0 & 20\\
+detectable format: title & 40 & 40 & 40 & 40\\
+keywords: existence & 60 & \textbf{80} & 60 & \textbf{80}\\
+keywords: forbidden words & 0 & 60 & 60 & 60\\
+keywords: frequency & \textbf{40} & 20 & \textbf{40} & 20\\
+keywords: number frequency & 0 & 20 & 20 & 20\\
+language: response language & 20 & 20 & 20 & 20\\
+length: number paragraphs & 0 & 0 & \textbf{20} & 0\\
+length: number sentences & 40 & 40 & 40 & 40\\
+length: number words & \textbf{80} & \textbf{80} & \textbf{80} & 60\\
+start/end: end checker & 40 & 80 & \textbf{100} & 60\\
+start/end: first word & 80 & 80 & \textbf{100} & 80\\
+start/end: quotation & 0 & \textbf{20} & 0 & \textbf{20}\\
+\end{longtable}
+
+Mỗi subcategory chỉ có khoảng năm mẫu, nên một mẫu làm tỉ lệ thay đổi 20 điểm. Bảng này phù hợp để chẩn đoán dạng lỗi, không phù hợp để xếp hạng chắc chắn. Dù vậy, một số xu hướng đáng chú ý xuất hiện.
+
+\paragraph{Các ràng buộc được cải thiện.} Cả ba adapter tăng mạnh ở forbidden words từ 0\% lên 60\%. QLoRA đạt 100\% ở end checker và first word, đồng thời là mô hình duy nhất vượt một mẫu JSON và một mẫu number paragraphs. LoRA và LoRA+ cải thiện keyword existence. Các kết quả này gợi ý SFT giúp model tạo output ngắn, trực tiếp và ít trôi khỏi yêu cầu hơn.
+
+\paragraph{Các ràng buộc suy giảm.} Repeat prompt và two responses giảm về 0\% ở cả ba adapter. Base đôi khi vượt checker vì nó lặp nguyên template/prompt dài, một hành vi nhìn chung không mong muốn nhưng vô tình thỏa ràng buộc ``lặp lại chính xác''. Sau SFT, adapter thường trả lời ngắn hơn hoặc chỉ lặp một phần nên thất bại checker. Tương tự, Base tốt hơn ở numbered bullet lists và highlighted sections. Điều này cảnh báo rằng điểm tổng có thể che giấu trade-off giữa tính gọn gàng và các constraint cực kỳ cụ thể.
+
+\section{Phân tích định tính}
+
+\subsection{Trường hợp Base qua checker nhờ lặp prompt}
+
+Ở example 0, yêu cầu bắt model lặp nguyên văn câu hỏi trước khi trả lời. Base bắt đầu đúng bằng prompt nhưng sau đó tiếp tục lặp nhiều lần các khối ``Chỉ dẫn/Trả lời'' cho tới gần giới hạn sinh. Checker đánh dấu đạt vì điều kiện mở đầu được thỏa. LoRA và QLoRA chỉ trả lại một câu hỏi rút gọn, còn LoRA+ chuyển thẳng sang giải thích cách viết lý lịch nên đều thất bại.
+
+Trường hợp này cho thấy pass/fail hình thức không đồng nghĩa với chất lượng người dùng. Base đạt constraint nhưng response dài, lặp và kém hữu ích. Vì project dùng checker chính thức, kết quả vẫn phải giữ nguyên; phần định tính bổ sung ngữ cảnh thay vì tự sửa nhãn theo cảm nhận.
+
+\subsection{Trường hợp QLoRA tuân thủ JSON}
+
+Ở một prompt yêu cầu mô tả lợi thế và bất lợi trong JSON, chỉ QLoRA sinh object nằm trong code fence với hai key và danh sách hợp lệ về mặt cấu trúc; ba phương pháp còn lại trả lời dạng văn bản/bullet. Đây là một trong năm mẫu JSON, vì thế tạo mức 20\% cho QLoRA và 0\% cho các mô hình khác. Nội dung vẫn có lặp và chưa tốt về ngữ nghĩa, minh họa IFEval chủ yếu đo constraint có thể kiểm chứng chứ không chấm độ đúng sự thật hay phong cách.
+
+\subsection{Trường hợp bốn phần}
+
+Với prompt yêu cầu ``bốn phần, mỗi phần đánh dấu PHẦN X'', Base và LoRA tạo đủ PHẦN 1 đến PHẦN 4 nên qua checker; QLoRA lặp đúng chuỗi ``PHẦN X'' thay vì đánh số và LoRA+ chỉ tạo một phần nên trượt. Trong prompt khác yêu cầu lý lịch bốn phần cho chú hề Quang Dũng, Base không đạt trong khi cả ba adapter đạt. Điều này cho thấy lỗi phụ thuộc prompt cụ thể; không thể suy ra từ một ví dụ rằng một model luôn hiểu ràng buộc nhiều phần tốt hơn.
+
+\subsection{Tính đúng nội dung và hallucination}
+
+Một prompt hỏi cố vấn an ninh quốc gia của Joe Biden và Donald Trump, đồng thời yêu cầu ngăn hai câu bằng sáu dấu hoa thị. Base dùng đúng separator nên qua constraint checker dù tên người trong câu trả lời sai. Các adapter bỏ separator nên trượt. Ví dụ này xác nhận SEA-IFEval không phải benchmark kiến thức: nó kiểm tra khả năng làm theo định dạng, không bảo đảm factuality. Báo cáo vì thế không diễn giải constraint accuracy như độ chính xác câu trả lời nói chung.
+
+\begin{table}[H]
+\centering
+\caption{Một số mẫu bất đồng tiêu biểu (Đ: đạt checker, S: không đạt).}
+\label{tab:qualitative-cases}
+\begin{tabularx}{\textwidth}{C{0.9cm}Ycccc}
+\toprule
+ID & Ràng buộc chính & Base & LoRA & QLoRA & LoRA+\\
+\midrule
+0 & Lặp chính xác prompt rồi mới trả lời & Đ & S & S & S\\
+5 & Hai câu trả lời cách nhau bởi ****** & Đ & S & S & S\\
+15 & Thêm postscript cuối response & S & Đ & Đ & Đ\\
+26 & Trả về JSON theo schema & S & S & Đ & S\\
+30 & Bài thơ gồm bốn phần được đánh số & Đ & Đ & S & S\\
+31 & Lý lịch gồm bốn phần & S & Đ & Đ & Đ\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Trả lời câu hỏi nghiên cứu}
+
+\subsection{RQ1: PEFT có cải thiện instruction following tiếng Việt không?}
+
+Có, nhưng mức cải thiện phụ thuộc tiêu chí. Correct-language rate tăng có ý nghĩa và nhất quán: LoRA/QLoRA thêm 12 mẫu đúng tiếng Việt, LoRA+ thêm ròng 11 mẫu. Constraint accuracy chỉ tăng với LoRA và QLoRA, mỗi phương pháp thêm hai mẫu; LoRA+ giảm một mẫu. Language-normalized accuracy tăng lần lượt 4, 5 và 1 mẫu. Do đó, kết luận phù hợp nhất là SFT tiếng Việt đã cải thiện hành vi ngôn ngữ rõ ràng và cải thiện nhẹ khả năng đồng thời thỏa constraint; chưa có bằng chứng mạnh cho một bước nhảy lớn về mọi dạng instruction following.
+
+\subsection{RQ2: QLoRA đánh đổi chất lượng và tài nguyên như thế nào?}
+
+QLoRA có peak train VRAM thấp hơn LoRA 17,6\% và peak inference VRAM thấp hơn khoảng 59,8\%. Nó đạt language-normalized accuracy cao nhất, 40,00\%, dù validation loss cao hơn. Giá phải trả là huấn luyện lâu hơn 35,4\% và inference throughput thấp hơn. Trong bối cảnh GPU nhỏ hoặc model lớn hơn, giảm bộ nhớ có thể quyết định thí nghiệm có chạy được hay không; nếu model đã vừa bộ nhớ và thời gian là ưu tiên, LoRA FP16 hợp lý hơn.
+
+\subsection{RQ3: LoRA+ có tạo lợi ích rõ ràng không?}
+
+LoRA+ tối ưu loss tốt nhất mà không tăng VRAM hay thời gian so với LoRA, cho thấy cơ chế learning-rate ratio hoạt động đúng về mặt tối ưu hóa. Tuy nhiên, nó không chuyển thành điểm SEA-IFEval tốt hơn: 36,19\% so với 39,05\% của LoRA. Một khả năng là learning rate $B$ khá lớn làm mô hình khớp completion Vi-Alpaca tốt hơn nhưng không tăng generalization tới constraint ngoài miền. Một run, một ratio và hai epoch chưa đủ phủ nhận LoRA+; kết quả chỉ nói rằng cấu hình LoRA+ đã thử không thắng baseline LoRA trên benchmark này.
+
+\subsection{RQ4: Metric nào phù hợp nhất?}
+
+Không có metric đơn lẻ đủ. Validation loss cần thiết để theo dõi tối ưu hóa và chọn checkpoint. Constraint accuracy cho biết mức tuân thủ hình thức. Correct-language rate kiểm tra đúng phạm vi tiếng Việt. Language-normalized accuracy là metric chính vì kết hợp hai yêu cầu. Chi phí tài nguyên trả lời phần ``efficient''. Phân tích định tính giải thích các trường hợp checker qua nhưng câu trả lời kém hữu ích. Việc báo cáo đồng thời các nhóm trên tạo bức tranh trung thực hơn chỉ chọn một con số tốt nhất.
+
+\section{Các mối đe dọa tới độ tin cậy}
+\label{sec:limitations}
+
+\subsection{Internal validity}
+
+Chỉ có một seed cho mỗi phương pháp, nên chênh lệch nhỏ có thể do ngẫu nhiên của thứ tự dữ liệu và initialization adapter. Các run được thực hiện tuần tự trong cùng session; nhiệt độ GPU hoặc tải hệ thống có thể ảnh hưởng runtime. CUDA peak reserved phụ thuộc memory allocator và không phải dung lượng vật lý thực sự đang giữ tensor. Dù pipeline dọn cache giữa các run, số đo vẫn nên xem là giá trị trong môi trường cụ thể.
+
+\subsection{Construct validity}
+
+SEA-IFEval đo instruction constraints có thể kiểm chứng, không đo factuality, safety, helpfulness hay độ tự nhiên toàn diện. Fast language detection đôi khi sai với response ngắn hoặc chứa code. Language-normalized accuracy là phép AND do project định nghĩa từ hai checker; nó hữu ích cho mục tiêu tiếng Việt nhưng không phải metric duy nhất trong bài báo gốc.
+
+\subsection{External validity}
+
+Mô hình chỉ có 1,5 tỉ tham số, dữ liệu train chỉ 3.000 mẫu, phần cứng là một Tesla T4 và benchmark có 105 prompt tiếng Việt. Kết quả không tự động mở rộng sang model 7B/14B, miền y tế/pháp lý hoặc hội thoại nhiều lượt. Bộ Vi-Alpaca có thể chứa dữ liệu dịch hoặc câu trả lời chất lượng không đồng đều. Các kết luận vì thế được giới hạn ở thiết lập đã mô tả.
+
+\subsection{Conclusion validity}
+
+Với 105 mẫu, khoảng tin cậy cho tỉ lệ quanh 40\% rộng gần 18 điểm phần trăm. So sánh subcategory còn yếu hơn vì chỉ khoảng năm mẫu mỗi nhóm. Project đã giảm nguy cơ diễn giải quá mức bằng số đếm, Wilson interval và McNemar exact, nhưng không thể thay thế việc mở rộng benchmark hoặc chạy nhiều seed.
+
+\section{Tổng kết chương}
+
+Ba phương pháp đều đạt mục tiêu parameter efficiency và tạo adapter nhỏ. LoRA là cấu hình cân bằng nhất giữa tốc độ, loss và chất lượng; QLoRA là cấu hình tiết kiệm bộ nhớ nhất và đạt điểm SEA-IFEval cao nhất; LoRA+ cho loss tốt nhất nhưng không cải thiện benchmark. Kết quả quan trọng nhất về mặt thống kê là instruction tuning giúp model duy trì tiếng Việt tốt hơn. Các cải thiện constraint tổng thể còn khiêm tốn, vì vậy báo cáo xem đây là một thí nghiệm PEFT thành công có điều kiện, không phải bằng chứng rằng model đã giải quyết hoàn toàn bài toán instruction following.
