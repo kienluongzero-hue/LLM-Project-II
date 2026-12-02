@@ -1,0 +1,41 @@
+{
+  "method": "loraplus",
+  "status": "completed",
+  "total_parameters": 1562179072,
+  "trainable_parameters": 18464768,
+  "trainable_percent": 1.1819879251333358,
+  "global_steps": 376,
+  "epochs": 2,
+  "wall_clock_sec": 2970.4657582050004,
+  "wall_clock_min": 49.50776263675001,
+  "peak_vram_allocated_gb": 4.8724493980407715,
+  "peak_vram_reserved_gb": 13.814453125,
+  "processed_tokens_estimate": 1416968,
+  "estimated_tokens_per_sec": 477.01879615547176,
+  "adapter_weight_size_mb": 70.48712921142578,
+  "adapter_artifact_size_mb": 85.63654708862305,
+  "best_eval_loss": 0.9662072658538818,
+  "final_eval_loss": 0.9662072658538818,
+  "trainer_train_metrics": {
+    "train_runtime": 2969.8313,
+    "train_samples_per_second": 2.02,
+    "train_steps_per_second": 0.127,
+    "total_flos": 1.1297248176119808e+16,
+    "train_loss": 0.956652746555653
+  },
+  "trainer_final_eval_metrics": {
+    "eval_loss": 0.9662072658538818,
+    "eval_runtime": 23.9967,
+    "eval_samples_per_second": 8.334,
+    "eval_steps_per_second": 8.334
+  },
+  "base_weight_format": "FP16",
+  "optimizer": "LoRA+ asymmetric AdamW",
+  "optimizer_initial_lrs": [
+    5e-05,
+    0.0008
+  ],
+  "loraplus_learning_rate_A": 5e-05,
+  "loraplus_learning_rate_B": 0.0008,
+  "loraplus_lr_ratio_B_over_A": 16
+}

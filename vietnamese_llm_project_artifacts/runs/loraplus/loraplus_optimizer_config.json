@@ -1,0 +1,16 @@
+{
+  "optimizer_class": "torch.optim.AdamW via PEFT create_loraplus_optimizer",
+  "learning_rate_A": 5e-05,
+  "learning_rate_B": 0.0008,
+  "lr_ratio_B_over_A": 16,
+  "optimizer_param_groups": [
+    {
+      "lr": 5e-05,
+      "parameter_count": 8142848
+    },
+    {
+      "lr": 0.0008,
+      "parameter_count": 10321920
+    }
+  ]
+}

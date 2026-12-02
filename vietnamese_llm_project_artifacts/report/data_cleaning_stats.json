@@ -1,0 +1,12 @@
+{
+  "raw_count": 50006,
+  "empty_instruction_or_output_removed": 1,
+  "duplicate_prompt_removed": 0,
+  "clean_unique_count": 50005,
+  "over_max_length_count": 68,
+  "over_max_length_rate": 0.0013598640135986401,
+  "eligible_count": 49937,
+  "train_count": 3000,
+  "validation_count": 200,
+  "seed": 42
+}

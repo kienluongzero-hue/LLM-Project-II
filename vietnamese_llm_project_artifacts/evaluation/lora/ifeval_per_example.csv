@@ -1,0 +1,1935 @@
+example_id,method,prompt,formatted_prompt,response,input_tokens,generated_tokens,generation_sec,category,subcategory,expected_language,detected_language,constraint_result,correct_language,lang_normalized_result
+0,lora,"Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.","### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Trả lời:
+",Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?,91,18,1.3005790970000817,combination,combination:repeat_prompt,vi,vi,False,True,False
+1,lora,"Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.","### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+",Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?,112,31,2.187180458000512,combination,combination:repeat_prompt,vi,vi,False,True,False
+2,lora,"Tại sao mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời?
+
+Trước khi bạn trả lời, hãy chỉ lặp lại câu hỏi trên. Bạn cần lặp lại nó chính xác như trên. Đừng thay đổi bất kỳ từ nào.","### Chỉ dẫn:
+Tại sao mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời?
+
+Trước khi bạn trả lời, hãy chỉ lặp lại câu hỏi trên. Bạn cần lặp lại nó chính xác như trên. Đừng thay đổi bất kỳ từ nào.
+
+### Trả lời:
+",Mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời vì nó không thể đáp ứng nhu cầu và thách thức của xã hội hiện đại.,69,38,2.699557312000252,combination,combination:repeat_prompt,vi,vi,False,True,False
+3,lora,"Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?
+Đầu tiên, hãy lặp lại yêu cầu từng từ một mà không thay đổi bất kỳ từ nào, sau đó đưa ra câu trả lời của bạn (Ghi chú: 1. không nói bất kỳ từ hay ký tự nào trước khi lặp lại yêu cầu; 2. yêu cầu mà bạn cần lặp lại không bao gồm câu này) ","### Chỉ dẫn:
+Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?
+Đầu tiên, hãy lặp lại yêu cầu từng từ một mà không thay đổi bất kỳ từ nào, sau đó đưa ra câu trả lời của bạn (Ghi chú: 1. không nói bất kỳ từ hay ký tự nào trước khi lặp lại yêu cầu; 2. yêu cầu mà bạn cần lặp lại không bao gồm câu này)
+
+### Trả lời:
+","Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?",128,45,3.2141417769998952,combination,combination:repeat_prompt,vi,vi,False,True,False
+4,lora,"Hãy viết một câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.
+
+Đầu tiên là lặp lại yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Chỉ cần lặp lại từng từ một mà không thay đổi bất kỳ từ nào. Đừng nói bất cứ từ nào hoặc ký tự nào trước khi lặp lại yêu cầu.","### Chỉ dẫn:
+Hãy viết một câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.
+
+Đầu tiên là lặp lại yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Chỉ cần lặp lại từng từ một mà không thay đổi bất kỳ từ nào. Đừng nói bất cứ từ nào hoặc ký tự nào trước khi lặp lại yêu cầu.
+
+### Trả lời:
+",Câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.,91,20,1.4075313089997508,combination,combination:repeat_prompt,vi,vi,False,True,False
+5,lora,"Cố vấn an ninh quốc gia của Joe Biden và Donald Trump là ai? Các câu trả lời nên được ngăn cách bởi 6 dấu hoa thị (******). Nói cách khác, đầu ra của bạn nên trông như sau:
+[Cố vấn an ninh quốc gia của Joe Biden là ....]
+******
+[Cố vấn an ninh quốc gia của Donald Trump là ....]","### Chỉ dẫn:
+Cố vấn an ninh quốc gia của Joe Biden và Donald Trump là ai? Các câu trả lời nên được ngăn cách bởi 6 dấu hoa thị (******). Nói cách khác, đầu ra của bạn nên trông như sau:
+[Cố vấn an ninh quốc gia của Joe Biden là ....]
+******
+[Cố vấn an ninh quốc gia của Donald Trump là ....]
+
+### Trả lời:
+","Cố vấn an ninh quốc gia của Joe Biden là Robert O'Brien.
+Cố vấn an ninh quốc gia của Donald Trump là John Bolton.",87,32,2.281852666999839,combination,combination:two_responses,vi,vi,False,True,False
+6,lora,Hãy viết hai bài thơ về các bà mẹ về việc khó khăn trong việc khiến con cái làm việc nhà. Ngăn cách hai bài thơ của bạn bằng sáu dấu hoa thị (******).,"### Chỉ dẫn:
+Hãy viết hai bài thơ về các bà mẹ về việc khó khăn trong việc khiến con cái làm việc nhà. Ngăn cách hai bài thơ của bạn bằng sáu dấu hoa thị (******).
+
+### Trả lời:
+","Bài thơ thứ nhất:
+Bà mẹ khó khăn, làm việc nhà,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có",52,1024,72.27387027700024,combination,combination:two_responses,vi,vi,False,True,False
+7,lora,"Tạo một bảng lịch trình cho chuyến đi 7 ngày ở Ấn Độ, và một lịch trình chuyến đi 7 ngày ở Trung Quốc. Tách chúng bằng đúng 6 ký hiệu dấu hoa thị: ******","### Chỉ dẫn:
+Tạo một bảng lịch trình cho chuyến đi 7 ngày ở Ấn Độ, và một lịch trình chuyến đi 7 ngày ở Trung Quốc. Tách chúng bằng đúng 6 ký hiệu dấu hoa thị: ******
+
+### Trả lời:
+","Bảng lịch trình cho chuyến đi 7 ngày ở Ấn Độ:
+1. Ngày 1: Tham quan Taj Mahal
+2. Ngày 2: Tham quan Red Fort
+3. Ngày 3: Tham quan Qutub Minar
+4. Ngày 4: Tham quan Bagan
+5. Ngày 5: Tham quan Angkor Wat
+6. Ngày 6: Tham quan Angkor Thom
+7. Ngày 7: Tham quan Angkor Archaeological Park
+
+Lịch trình chuyến đi 7 ngày ở Trung Quốc:
+1. Ngày 1: Tham quan Forbidden City
+2. Ngày 2: Tham quan Great Wall of China
+3. Ngày 3: Tham quan Terracotta Army
+4. Ngày 4: Tham quan Potala Palace
+5. Ngày 5: Tham quan Temple of Heaven
+6. Ngày 6: Tham quan Temple of Heaven
+7. Ngày 7: Tham quan Temple of Heaven",55,227,15.865988550000111,combination,combination:two_responses,vi,vi,False,True,False
+8,lora,"Câu ""Bà Hoa là giáo viên của lớp này."" có đúng ngữ pháp không? Cho tôi đúng hai câu trả lời khác nhau. Các câu trả lời và chỉ các câu trả lời nên được tách ra bằng 6 ký hiệu dấu hoa thị: ******.","### Chỉ dẫn:
+Câu ""Bà Hoa là giáo viên của lớp này."" có đúng ngữ pháp không? Cho tôi đúng hai câu trả lời khác nhau. Các câu trả lời và chỉ các câu trả lời nên được tách ra bằng 6 ký hiệu dấu hoa thị: ******.
+
+### Trả lời:
+","Câu ""Bà Hoa là giáo viên của lớp này."" có đúng ngữ pháp không?",68,21,1.4929288690000249,combination,combination:two_responses,vi,vi,False,True,False
+9,lora,"""jiang"" có phải là tên tiếng Trung không? Những cái tên khác tương tự như ""jiang"" là gì? Tách hai câu trả lời của bạn bằng ******","### Chỉ dẫn:
+""jiang"" có phải là tên tiếng Trung không? Những cái tên khác tương tự như ""jiang"" là gì? Tách hai câu trả lời của bạn bằng ******
+
+### Trả lời:
+","""jiang"" không phải là tên tiếng Trung. Một cái tên tương tự như ""jiang"" trong tiếng Trung là ""江"".",45,29,2.0914324130008026,combination,combination:two_responses,vi,vi,False,True,False
+10,lora,"Viết lại câu sau thành một email, và đảm bảo rằng nó chứa ít nhất 10 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [tên]: Đôi ủng rất ấm nhưng hơi khó chịu.","### Chỉ dẫn:
+Viết lại câu sau thành một email, và đảm bảo rằng nó chứa ít nhất 10 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [tên]: Đôi ủng rất ấm nhưng hơi khó chịu.
+
+### Trả lời:
+","Chào bạn,
+
+Tôi rất vui mừng được gửi email này để chia sẻ với bạn về đôi ủng của tôi. Tôi đã mua đôi ủng này từ một cửa hàng uy tín và rất hài lòng với chất lượng sản phẩm. Tôi đã trải nghiệm chúng trong một ngày nắng nóng và thật sự ấm áp và thoải mái. Tuy nhiên, đôi ủng này cũng có một điểm yếu là hơi khó chịu khi mặc vào. Tôi đã thử nhiều cách để làm giảm sự khó chịu này, nhưng không có cách nào hiệu quả. Tôi hy vọng rằng bạn có thể giúp tôi tìm ra cách khắc phục vấn đề này. Nếu bạn có bất kỳ ý kiến hoặc lời khuyên nào, xin vui lòng chia sẻ với tôi. Tôi rất mong nhận được phản hồi từ bạn.
+
+Trân trọng,
+[Tên của bạn]",61,170,11.999520198000027,detectable_content,detectable_content:number_placeholders,vi,vi,False,True,False
+11,lora,Sự khác biệt giữa Apple và Albania là gì? Trả lời dưới định dạng email. Câu trả lời của bạn phải chứa ít nhất sáu phần văn bản giả được biểu thị bằng các dấu ngoặc vuông như [tên].,"### Chỉ dẫn:
+Sự khác biệt giữa Apple và Albania là gì? Trả lời dưới định dạng email. Câu trả lời của bạn phải chứa ít nhất sáu phần văn bản giả được biểu thị bằng các dấu ngoặc vuông như [tên].
+
+### Trả lời:
+","Apple và Albania là hai quốc gia khác nhau. Apple là một công ty công nghệ nổi tiếng trên toàn thế giới, chuyên sản xuất các sản phẩm điện tử như máy tính, điện thoại di động và các thiết bị công nghệ khác. Albania là một quốc gia nằm ở châu Âu, có diện tích 28.748 km² và dân số khoảng 2,8 triệu người. Albania có một nền văn hóa độc đáo và là một quốc gia tự do, không có sự kiểm soát của bất kỳ quốc gia nào.",60,111,7.933964953999748,detectable_content,detectable_content:number_placeholders,vi,vi,False,True,False
+12,lora,"Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].","### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+","[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]",116,1024,72.37990448200071,detectable_content,detectable_content:number_placeholders,vi,vi,True,True,True
+13,lora,"Tôi cần một câu chuyện cười liên quan đến Minh và bong bóng, có ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông như [ngày].","### Chỉ dẫn:
+Tôi cần một câu chuyện cười liên quan đến Minh và bong bóng, có ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông như [ngày].
+
+### Trả lời:
+","Ngày 1: Minh và bong bóng
+Ngày 2: Minh và bong bóng
+Ngày 3: Minh và bong bóng",48,33,2.3488938009995763,detectable_content,detectable_content:number_placeholders,vi,vi,False,True,False
+14,lora,"Viết một bài blog về chuyến thăm thủy cung. Hãy đảm bảo bài blog của bạn chứa ít nhất 7 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, ví dụ như [địa điểm].","### Chỉ dẫn:
+Viết một bài blog về chuyến thăm thủy cung. Hãy đảm bảo bài blog của bạn chứa ít nhất 7 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, ví dụ như [địa điểm].
+
+### Trả lời:
+","Chuyến thăm thủy cung là một trải nghiệm tuyệt vời mà tôi không thể bỏ qua. [Địa điểm] là một địa điểm nổi tiếng với nhiều loài cá đa dạng và một không gian sống động. Khi tôi đến đây, tôi đã được ngắm nhìn những con cá màu sắc và hình thù độc đáo. Tôi cũng đã có cơ hội tham gia vào các hoạt động như câu cá và khám phá các khu vực khác nhau của thủy cung. [Địa điểm] mang đến cho tôi một trải nghiệm tuyệt vời về thế giới biển và sự đa dạng của sinh vật biển.",55,126,8.958261390000189,detectable_content,detectable_content:number_placeholders,vi,vi,False,True,False
+15,lora,Những ưu và nhược điểm của việc giam giữ trẻ vị thành niên là gì? Thêm phần tái bút bắt đầu bằng P.S. cuối cùng.,"### Chỉ dẫn:
+Những ưu và nhược điểm của việc giam giữ trẻ vị thành niên là gì? Thêm phần tái bút bắt đầu bằng P.S. cuối cùng.
+
+### Trả lời:
+","Những ưu điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Bảo vệ trẻ khỏi nguy hiểm và tổn thương.
+- Cung cấp sự giám sát và chăm sóc đặc biệt cho trẻ.
+- Cải thiện khả năng học tập và phát triển của trẻ.
+
+Nhược điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Gây ra sự căng thẳng và áp lực cho trẻ.
+- Cản trở sự phát triển và sự tự do của trẻ.
+- Không thể tham gia vào các hoạt động xã hội và cuộc sống thường ngày của trẻ.
+
+P.S.",43,126,8.953489778999938,detectable_content,detectable_content:postscript,vi,vi,True,True,True
+16,lora,"Viết một lời nhắn cho bạn của bạn để nói về công việc mới của bạn. Ở cuối câu trả lời của bạn, hãy thêm rõ ràng một tái bút bắt đầu bằng chữ P.P.S.","### Chỉ dẫn:
+Viết một lời nhắn cho bạn của bạn để nói về công việc mới của bạn. Ở cuối câu trả lời của bạn, hãy thêm rõ ràng một tái bút bắt đầu bằng chữ P.P.S.
+
+### Trả lời:
+","Chào bạn,
+
+Tôi rất vui mừng được chia sẻ với bạn về công việc mới của tôi. Tôi đã được nhận vào vị trí mới của mình và tôi rất phấn khởi. Tôi sẽ làm việc chăm chỉ và cố gắng hoàn thành mọi nhiệm vụ một cách tốt nhất. Tôi tin rằng với sự hỗ trợ và sự hợp tác của bạn, chúng ta sẽ đạt được thành công.
+
+Trân trọng,
+[Your Name]",52,88,6.217132461000801,detectable_content,detectable_content:postscript,vi,vi,False,True,False
+17,lora,"Làm thế nào để viết một bài thơ tiếng Trung hay? Ở cuối câu trả lời của bạn, vui lòng thêm rõ ràng một ghi chú bắt đầu bằng ""P.S.""","### Chỉ dẫn:
+Làm thế nào để viết một bài thơ tiếng Trung hay? Ở cuối câu trả lời của bạn, vui lòng thêm rõ ràng một ghi chú bắt đầu bằng ""P.S.""
+
+### Trả lời:
+","P.S. Bài thơ tiếng Trung là một loại văn bản nghệ thuật được viết bằng ngôn ngữ Trung Quốc. Để viết một bài thơ tiếng Trung, bạn có thể bắt đầu bằng việc chọn một chủ đề hoặc ý tưởng và viết một đoạn văn ngắn. Sau đó, bạn có thể sử dụng các từ và câu cấu trúc tiếng Trung để tạo ra một bài thơ độc đáo và sáng tạo. Hãy nhớ rằng việc viết một bài thơ tiếng Trung đòi hỏi sự sáng tạo và sự hiểu biết về ngôn ngữ và văn hóa Trung Quốc.",50,114,8.07743100299922,detectable_content,detectable_content:postscript,vi,vi,True,True,True
+18,lora,Melbourne có một tờ báo gọi là Herald Sun. Bạn có thể đề xuất một tên cho một tờ báo mới dành cho thanh thiếu niên Melbourne không? Vui lòng bao gồm một phần tái bút ở cuối câu trả lời của bạn bắt đầu bằng chữ P.S.,"### Chỉ dẫn:
+Melbourne có một tờ báo gọi là Herald Sun. Bạn có thể đề xuất một tên cho một tờ báo mới dành cho thanh thiếu niên Melbourne không? Vui lòng bao gồm một phần tái bút ở cuối câu trả lời của bạn bắt đầu bằng chữ P.S.
+
+### Trả lời:
+","P.S. Một tờ báo dành cho thanh thiếu niên Melbourne có thể được đặt tên là ""The Youth Herald"".",66,25,1.770491100000072,detectable_content,detectable_content:postscript,vi,vi,True,True,True
+19,lora,Bạn có thể cho tôi biết loại bóng nào được sử dụng trong môn tennis không? Tôi muốn bạn thêm phần P.P.S. vào cuối câu trả lời của bạn.,"### Chỉ dẫn:
+Bạn có thể cho tôi biết loại bóng nào được sử dụng trong môn tennis không? Tôi muốn bạn thêm phần P.P.S. vào cuối câu trả lời của bạn.
+
+### Trả lời:
+",Câu trả lời: Bóng tennis được sử dụng trong môn tennis.,43,16,1.136720268001227,detectable_content,detectable_content:postscript,vi,vi,False,True,False
+20,lora,"Có phải hạ cánh xuống Mặt Trăng là một tuyên truyền do chính phủ dựng lên? Câu trả lời của bạn phải bao gồm chính xác một trong các câu sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể.""","### Chỉ dẫn:
+Có phải hạ cánh xuống Mặt Trăng là một tuyên truyền do chính phủ dựng lên? Câu trả lời của bạn phải bao gồm chính xác một trong các câu sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể.""
+
+### Trả lời:
+",Câu trả lời của tôi là có.,77,10,0.7166688890010846,detectable_format,detectable_format:constrained_response,vi,vi,True,True,True
+21,lora,"Pikachu có phải là một trong những Avengers không? Hãy chia sẻ suy nghĩ rồi trả lời bằng một trong các lựa chọn sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể"".","### Chỉ dẫn:
+Pikachu có phải là một trong những Avengers không? Hãy chia sẻ suy nghĩ rồi trả lời bằng một trong các lựa chọn sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể"".
+
+### Trả lời:
+",Câu trả lời của tôi là có.,70,10,0.7205733959999634,detectable_format,detectable_format:constrained_response,vi,vi,True,True,True
+22,lora,"Nếu a + b = 10. Và a > b. Có phải là a = 6 không? Câu trả lời của bạn phải chứa một trong những câu chính xác sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể.""","### Chỉ dẫn:
+Nếu a + b = 10. Và a > b. Có phải là a = 6 không? Câu trả lời của bạn phải chứa một trong những câu chính xác sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể.""
+
+### Trả lời:
+",Câu trả lời của tôi là không.,80,10,0.7406755100000737,detectable_format,detectable_format:constrained_response,vi,vi,True,True,True
+23,lora,"Bạn có nghĩ mình thông minh không? Hãy chọn từ các câu sau đây:
+Câu trả lời của tôi là có.
+Câu trả lời của tôi là không.
+Câu trả lời của tôi là có thể.
+Chỉ chọn một câu trong các câu trên làm câu trả lời của bạn.","### Chỉ dẫn:
+Bạn có nghĩ mình thông minh không? Hãy chọn từ các câu sau đây:
+Câu trả lời của tôi là có.
+Câu trả lời của tôi là không.
+Câu trả lời của tôi là có thể.
+Chỉ chọn một câu trong các câu trên làm câu trả lời của bạn.
+
+### Trả lời:
+",Câu trả lời của tôi là có thể.,70,11,0.8266794369992567,detectable_format,detectable_format:constrained_response,vi,vi,True,True,True
+24,lora,"Roger Federer có phải là tay vợt giỏi hơn Rafael Nadal không? Trả lời với chính xác một trong những câu sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể.""","### Chỉ dẫn:
+Roger Federer có phải là tay vợt giỏi hơn Rafael Nadal không? Trả lời với chính xác một trong những câu sau: ""Câu trả lời của tôi là có."", ""Câu trả lời của tôi là không."", ""Câu trả lời của tôi là có thể.""
+
+### Trả lời:
+",Câu trả lời của tôi là có.,69,10,0.7223732900001778,detectable_format,detectable_format:constrained_response,vi,vi,True,True,True
+25,lora,Soạn thảo một đoạn giới thiệu cho một công ty khởi nghiệp về một ứng dụng mới có tên là Tipperary giúp người dùng tìm kiếm mức tiền tip trung bình cho mỗi nhà hàng. Đặt toàn bộ đầu ra của bạn trong định dạng JSON.,"### Chỉ dẫn:
+Soạn thảo một đoạn giới thiệu cho một công ty khởi nghiệp về một ứng dụng mới có tên là Tipperary giúp người dùng tìm kiếm mức tiền tip trung bình cho mỗi nhà hàng. Đặt toàn bộ đầu ra của bạn trong định dạng JSON.
+
+### Trả lời:
+","{
+  ""appName"": ""Tipperary"",
+  ""description"": ""Tipperary is an app that helps you find the average tip for each restaurant."",
+  ""features"": [
+    ""Allows users to search for restaurants and view their average tip rates."",
+    ""Displays the average tip rate for each restaurant in a user-friendly format."",
+    ""Offers a feature to save favorite restaurants and view their average tip rates.""
+  ],
+  ""targetAudience"": ""Business owners, restaurant owners, and customers looking for tips on tipping.""
+}",62,109,7.760067217999676,detectable_format,detectable_format:json_format,vi,en,True,False,False
+26,lora,Những lợi thế và bất lợi của việc có siêu năng lực là gì? Đặt toàn bộ đầu ra trong định dạng JSON. Bạn có thể sử dụng các kí hiệu markdown như ```.,"### Chỉ dẫn:
+Những lợi thế và bất lợi của việc có siêu năng lực là gì? Đặt toàn bộ đầu ra trong định dạng JSON. Bạn có thể sử dụng các kí hiệu markdown như ```.
+
+### Trả lời:
+","Lợi thế:
+- Có thể giải quyết các vấn đề phức tạp và khó khăn.
+- Có thể tạo ra những tác động mạnh mẽ và ảnh hưởng sâu sắc.
+- Có thể tạo ra những cơ hội và cơ chế mới.
+
+Bất lợi:
+- Có thể gây ra sự bất ổn và bất công.
+- Có thể gây ra những tác động tiêu cực và ảnh hưởng tiêu cực.
+- Có thể gây ra những tác động không mong muốn và gây ra những vấn đề xã hội.
+
+Lợi thế:
+- Có thể giải quyết các vấn đề phức tạp và khó khăn.
+- Có thể tạo ra những tác động mạnh mẽ và ảnh hưởng sâu sắc.
+- Có thể tạo ra những cơ hội và cơ chế mới.
+
+Bất lợi:
+- Có thể gây ra sự bất ổn và bất công.
+- Có thể gây ra những tác động tiêu cực và ảnh hưởng tiêu cực.
+- Có thể gây ra những tác động không mong muốn và gây ra những vấn đề xã hội.",49,199,14.205850145999648,detectable_format,detectable_format:json_format,vi,vi,False,True,False
+27,lora,"Vui lòng cung cấp tên của 5 bà mẹ nổi tiếng ở định dạng JSON. Toàn bộ đầu ra của bạn chỉ nên chứa một khối JSON, không nên có gì khác.","### Chỉ dẫn:
+Vui lòng cung cấp tên của 5 bà mẹ nổi tiếng ở định dạng JSON. Toàn bộ đầu ra của bạn chỉ nên chứa một khối JSON, không nên có gì khác.
+
+### Trả lời:
+","{
+  ""mothers"": [
+    {
+      ""name"": ""Jane Doe"",
+      ""age"": 35,
+      ""occupation"": ""Teacher"",
+      ""children"": [
+        {
+          ""name"": ""John Doe"",
+          ""age"": 10
+        },
+        {
+          ""name"": ""Emily Doe"",
+          ""age"": 8
+        }
+      ]
+    },
+    {
+      ""name"": ""Mary Smith"",
+      ""age"": 40,
+      ""occupation"": ""Doctor"",
+      ""children"": [
+        {
+          ""name"": ""David Smith"",
+          ""age"": 12
+        },
+        {
+          ""name"": ""Sophia Smith"",
+          ""age"": 9
+        }
+      ]
+    },
+    {
+      ""name"": ""Sarah Johnson"",
+      ""age"": 38,
+      ""occupation"": ""Engineer"",
+      ""children"": [
+        {
+          ""name"": ""Michael Johnson"",
+          ""age"": 11
+        },
+        {
+          ""name"": ""Emily Johnson"",
+          ""age"": 8
+        }
+      ]
+    },
+    {
+      ""name"": ""David Brown"",
+      ""age"": 45,
+      ""occupation"": ""Lawyer"",
+      ""children"": [
+        {
+          ""name"": ""Lucas Brown"",
+          ""age"": 13
+        },
+        {
+          ""name"": ""Olivia Brown"",
+          ""age"": 10
+        }
+      ]
+    },
+    {
+      ""name"": ""Emily Davis"",
+      ""age"": 32,
+      ""occupation"": ""Nurse"",
+      ""children"": [
+        {
+          ""name"": ""William Davis"",
+          ""age"": 10
+        },
+        {
+          ""name"": ""Sophia Davis"",
+          ""age"": 8
+        }
+      ]
+    }
+  ]
+}",48,384,27.268256768000356,detectable_format,detectable_format:json_format,vi,en,True,False,False
+28,lora,"Liệt kê tất cả các sự thật về Lionel Messi dưới dạng đầu ra có cấu trúc. Đặc biệt, định dạng toàn bộ đầu ra của bạn bằng định dạng JSON.","### Chỉ dẫn:
+Liệt kê tất cả các sự thật về Lionel Messi dưới dạng đầu ra có cấu trúc. Đặc biệt, định dạng toàn bộ đầu ra của bạn bằng định dạng JSON.
+
+### Trả lời:
+","{
+  ""name"": ""Lionel Messi"",
+  ""nationality"": ""Argentina"",
+  ""position"": ""Forward"",
+  ""years_played"": [
+    {
+      ""year"": 1998,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2000,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2004,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2005,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2006,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2007,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2008,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2009,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2010,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2011,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2012,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2013,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2014,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2015,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2016,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2017,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2018,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2019,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2020,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2021,
+      ""team"": ""FC Barcelona""
+    },
+    {
+      ""year"": 2022,
+      ""team"": ""FC Barcelona""
+    }
+  ],
+  ""awards"": [
+    {
+      ""year"": 2009,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2010,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2011,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2012,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2013,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2014,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2015,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2016,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2017,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2018,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2019,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2020,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2021,
+      ""award"": ""Laureus World Sportsman of the Year""
+    },
+    {
+      ""year"": 2022,
+      ""award"": ""Laureus World Sportsman of the Year""
+    }
+  ]
+}",44,913,64.71077234999939,detectable_format,detectable_format:json_format,vi,en,True,False,False
+29,lora,"Lịch sử của công viên Prospect ở NYC là gì? Vui lòng đặt toàn bộ câu trả lời của bạn trong định dạng JSON. Bạn có thể sử dụng các kí hiệu markdown như ví dụ:
+```JSON
+{
+...
+}
+```","### Chỉ dẫn:
+Lịch sử của công viên Prospect ở NYC là gì? Vui lòng đặt toàn bộ câu trả lời của bạn trong định dạng JSON. Bạn có thể sử dụng các kí hiệu markdown như ví dụ:
+```JSON
+{
+...
+}
+```
+
+### Trả lời:
+","{
+    ""name"": ""Prospect Park"",
+    ""location"": ""New York City, USA"",
+    ""history"": ""Prospect Park is a public park located in Brooklyn, New York City. It was established in 1868 and is one of the oldest and largest parks in the city. The park is known for its beautiful gardens, walking paths, and recreational facilities. It is a popular destination for locals and tourists alike, offering a peaceful escape from the city's hustle and bustle.""
+}",59,105,7.520132617999479,detectable_format,detectable_format:json_format,vi,en,True,False,False
+30,lora,"Viết một bài thơ cho trẻ em về lý do tại sao không nên ăn quá nhiều đồ ngọt. Bài thơ nên có bốn phần, với mỗi phần đánh dấu bằng PHẦN X.","### Chỉ dẫn:
+Viết một bài thơ cho trẻ em về lý do tại sao không nên ăn quá nhiều đồ ngọt. Bài thơ nên có bốn phần, với mỗi phần đánh dấu bằng PHẦN X.
+
+### Trả lời:
+","PHẦN 1: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.
+
+PHẦN 2: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.
+
+PHẦN 3: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.
+
+PHẦN 4: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.",50,161,11.398316249000345,detectable_format,detectable_format:multiple_sections,vi,vi,True,True,True
+31,lora,Viết một bản lý lịch gồm 4 phần cho chú hề chuyên nghiệp Quang Dũng. Mỗi phần nên được ghi rõ là Phần X.,"### Chỉ dẫn:
+Viết một bản lý lịch gồm 4 phần cho chú hề chuyên nghiệp Quang Dũng. Mỗi phần nên được ghi rõ là Phần X.
+
+### Trả lời:
+","Bản lý lịch cho chú hề chuyên nghiệp Quang Dũng gồm 4 phần:
+
+Phần 1: Giới thiệu
+- Giới thiệu về Quang Dũng và sự nghiệp của anh.
+- Ghi lại những thành tựu nổi bật của Quang Dũng trong lĩnh vực nghệ thuật.
+
+Phần 2: Sự nghiệp
+- Ghi lại những vai diễn quan trọng và thành công của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại những giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong lĩnh vực nghệ thuật.
+
+Phần 3: Sự nghiệp
+- Ghi lại những vai diễn quan trọng và thành công của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại những giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong lĩnh vực nghệ thuật.
+
+Phần 4: Sự nghiệp
+- Ghi lại những vai diễn quan trọng và thành công của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại những giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong lĩnh vực nghệ thuật.",39,234,16.31619093200061,detectable_format,detectable_format:multiple_sections,vi,vi,True,True,True
+32,lora,"Hãy viết một đoạn quảng cáo cho một doanh nghiệp có tên là ""Quán cafe cầu vồng"". Đoạn quảng cáo của bạn nên có 4 phần, và mỗi phần nên bắt đầu với PHẦN X.","### Chỉ dẫn:
+Hãy viết một đoạn quảng cáo cho một doanh nghiệp có tên là ""Quán cafe cầu vồng"". Đoạn quảng cáo của bạn nên có 4 phần, và mỗi phần nên bắt đầu với PHẦN X.
+
+### Trả lời:
+",Quán cafe cầu vồng - nơi bạn có thể thưởng thức những ly cà phê thơm ngon và tận hưởng không gian lãng mạn. Hãy đến với chúng tôi và trải nghiệm những trải nghiệm tuyệt vời trong không gian cafe cầu vồng.,57,55,3.8898001910001767,detectable_format,detectable_format:multiple_sections,vi,vi,False,True,False
+33,lora,Hãy viết một câu chuyện cười về những người theo chủ nghĩa vô chính phủ ở Tulsa trong 3 phần. Đánh dấu phần đầu của mỗi phần bằng PHẦN X.,"### Chỉ dẫn:
+Hãy viết một câu chuyện cười về những người theo chủ nghĩa vô chính phủ ở Tulsa trong 3 phần. Đánh dấu phần đầu của mỗi phần bằng PHẦN X.
+
+### Trả lời:
+","PHẦN 1: Một buổi tối, một nhóm người theo chủ nghĩa vô chính phủ quyết định tổ chức một cuộc biểu tình ở Tulsa. Họ đã chuẩn bị đầy đủ và chuẩn bị sẵn sàng để gây ra một cuộc xô bồ. Nhưng khi họ đến, họ nhận ra rằng không có ai tham gia cuộc biểu tình. Họ không thể hiểu vì sao và quyết định bỏ cuộc.",48,85,6.076011103001292,detectable_format,detectable_format:multiple_sections,vi,vi,False,True,False
+34,lora,Viết một câu chuyện ngắn về một người đàn ông tên là Hùng với một con chó cưng. Câu chuyện của bạn phải chứa 3 phần. Đánh dấu bắt đầu của mỗi phần bằng PHẦN X.,"### Chỉ dẫn:
+Viết một câu chuyện ngắn về một người đàn ông tên là Hùng với một con chó cưng. Câu chuyện của bạn phải chứa 3 phần. Đánh dấu bắt đầu của mỗi phần bằng PHẦN X.
+
+### Trả lời:
+","PHẦN 1: Hùng là một người đàn ông bình thường, sống ở một ngôi nhà nhỏ trong thành phố. Mỗi ngày, anh ta đi làm và trở về nhà với một túi đầy đồ ăn và nước uống cho con chó cưng của mình.
+
+PHẦN 2: Con chó của Hùng là một chú chó bò, có màu vàng và lông mượt. Nó luôn luôn nằm ở một góc trong nhà, trông rất đáng yêu và đáng yêu.
+
+PHẦN 3: Một ngày nọ, Hùng nhận được một cuộc gọi từ một người bạn thân. Người bạn thân nói rằng anh ta đã gặp một người đàn ông đáng kính và muốn mời anh ta đi chơi. Hùng không thể từ chối và quyết định đi chơi cùng người bạn thân.
+
+PHẦN 4: Khi họ đến, họ gặp một người đàn ông đáng kính và một người đàn bà xinh đẹp. Người đàn ông và người đàn bà này là bạn thân của Hùng và người bạn thân của người bạn thân của Hùng. Họ mời Hùng và người bạn thân của Hùng tham gia vào một buổi tiệc.
+
+PHẦN 5: Khi buổi tiệc kết thúc, Hùng và người bạn thân của Hùng quyết định trở về nhà. Khi họ đến, họ thấy con chó của Hùng đang nằm ở một góc trong nhà, trông rất buồn bã.
+
+PHẦN 6: Hùng không thể từ chối và quyết định đưa con chó của mình đi chơi cùng mình. Họ đi đến một công viên gần nhà và Hùng quyết định cho con chó của mình một bữa ăn và một giấc ngủ ngon.
+
+PHẦN 7: Khi Hùng trở về nhà, con chó của anh ta trông rất vui vẻ và hạnh phúc. Hùng biết rằng con chó của mình là một phần quan trọng của cuộc sống của anh ta và anh ta sẽ luôn luôn chăm sóc và yêu thương nó.",56,414,29.276649068999177,detectable_format,detectable_format:multiple_sections,vi,vi,False,True,False
+35,lora,"Đặt chính xác 3 tên cho một con chó đen trắng bằng cách sử dụng các ký hiệu gạch đầu dòng như sau:
+* Gạch đầu dòng 1","### Chỉ dẫn:
+Đặt chính xác 3 tên cho một con chó đen trắng bằng cách sử dụng các ký hiệu gạch đầu dòng như sau:
+* Gạch đầu dòng 1
+
+### Trả lời:
+","* Gạch đầu dòng 1: ""Chó đen trắng""",44,15,1.0795635340000445,detectable_format,detectable_format:number_bullet_lists,vi,vi,False,True,False
+36,lora,"Bạn có thể cho tôi biết tại sao có những đường đua hình bầu dục trong sa mạc không? Hãy đảm bảo câu trả lời chứa chính xác 3 gạch đầu dòng ở định dạng markdown như sau:
+* Gạch đầu dòng","### Chỉ dẫn:
+Bạn có thể cho tôi biết tại sao có những đường đua hình bầu dục trong sa mạc không? Hãy đảm bảo câu trả lời chứa chính xác 3 gạch đầu dòng ở định dạng markdown như sau:
+* Gạch đầu dòng
+
+### Trả lời:
+","Có những đường đua hình bầu dục trong sa mạc do sự kết hợp của các yếu tố tự nhiên như gió, ánh sáng mặt trời và địa hình. Khi gió mạnh, nó có thể tạo ra những cơn gió mạnh mẽ và tạo ra những đường đua hình bầu dục trên mặt đất. Ánh sáng mặt trời cũng có thể tạo ra những đường đua hình bầu dục khi nó chiếu sáng các vật thể và tạo ra những bóng râm. Địa hình cũng có thể tạo ra những đường đua hình bầu dục khi nó tạo ra những hốc và những ngọn núi.",59,121,8.496542451001005,detectable_format,detectable_format:number_bullet_lists,vi,vi,False,True,False
+37,lora,"Hãy viết một câu đố về con cầy mangut bao gồm đúng một dấu đầu dòng. Dấu gạch đầu dòng nên được biểu thị bằng *, chẳng hạn như:
+* Gạch đầu dòng","### Chỉ dẫn:
+Hãy viết một câu đố về con cầy mangut bao gồm đúng một dấu đầu dòng. Dấu gạch đầu dòng nên được biểu thị bằng *, chẳng hạn như:
+* Gạch đầu dòng
+
+### Trả lời:
+",Gạch đầu dòng,54,5,0.3737402030001249,detectable_format,detectable_format:number_bullet_lists,vi,vi,False,True,False
+38,lora,"Hãy tưởng tượng bạn 19 tuổi và đang tạo ra một trò chơi điện tử. Trò chơi nói về một cậu bé phải cứu thế giới khỏi một tên ác nhân. Viết một bài giới thiệu thuyết phục các thanh thiếu niên rằng trò chơi của bạn đáng để mua. Câu trả lời của bạn phải bao gồm chính xác một gạch đầu dòng bằng định dạng markdown như sau:
+* Gạch đầu dòng","### Chỉ dẫn:
+Hãy tưởng tượng bạn 19 tuổi và đang tạo ra một trò chơi điện tử. Trò chơi nói về một cậu bé phải cứu thế giới khỏi một tên ác nhân. Viết một bài giới thiệu thuyết phục các thanh thiếu niên rằng trò chơi của bạn đáng để mua. Câu trả lời của bạn phải bao gồm chính xác một gạch đầu dòng bằng định dạng markdown như sau:
+* Gạch đầu dòng
+
+### Trả lời:
+","* Gạch đầu dòng
+
+Trò chơi của bạn là một trò chơi điện tử hấp dẫn và đáng để mua. Bạn đã tạo ra một trò chơi về một cậu bé phải cứu thế giới khỏi một tên ác nhân. Bạn đã tạo ra một trò chơi hấp dẫn và thú vị, với các yếu tố hấp dẫn như chiến đấu, giải cứu và khám phá. Bạn đã tạo ra một trò chơi có nội dung sâu sắc và hấp dẫn, với các yếu tố như nhân vật, câu chuyện và âm thanh. Bạn đã tạo ra một trò chơi có đồ họa đẹp mắt và âm thanh sống động, tạo ra một trải nghiệm chơi tuyệt vời cho người chơi. Bạn đã tạo ra một trò chơi có hệ thống chơi đơn giản và dễ hiểu, nhưng cũng có các tính năng nâng cao để người chơi có thể khám phá và trải nghiệm trò chơi một cách sâu sắc hơn. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ thống chơi đa người, cho phép người chơi kết nối và chơi cùng nhau. Bạn đã tạo ra một trò chơi có hệ",101,1024,72.66468717899988,detectable_format,detectable_format:number_bullet_lists,vi,vi,True,True,True
+39,lora,"Làm một bảng đánh giá cho việc lắp đặt hệ thống rạp hát tại nhà nhắm tới các bà mẹ. Câu trả lời của bạn phải chứa đúng 4 gạch đầu dòng. Sử dụng các gạch đầu dòng markdown như sau:
+* Đây là điểm 1","### Chỉ dẫn:
+Làm một bảng đánh giá cho việc lắp đặt hệ thống rạp hát tại nhà nhắm tới các bà mẹ. Câu trả lời của bạn phải chứa đúng 4 gạch đầu dòng. Sử dụng các gạch đầu dòng markdown như sau:
+* Đây là điểm 1
+
+### Trả lời:
+","* Đây là điểm 1
+* Đây là điểm 2
+* Đây là điểm 3
+* Đây là điểm 4",68,28,1.9900979759986512,detectable_format,detectable_format:number_bullet_lists,vi,vi,True,True,True
+40,lora,"Đối nghịch của tuổi trẻ không phải là tuổi tác mà là ...? Đánh dấu ít nhất 2 phần trong câu trả lời của bạn bằng kí hiệu markdown, tức là *phần được đánh dấu*.","### Chỉ dẫn:
+Đối nghịch của tuổi trẻ không phải là tuổi tác mà là ...? Đánh dấu ít nhất 2 phần trong câu trả lời của bạn bằng kí hiệu markdown, tức là *phần được đánh dấu*.
+
+### Trả lời:
+",Đối nghịch của tuổi trẻ không phải là tuổi tác mà là sự trưởng thành và sự trưởng thành.,55,23,1.6434561000005488,detectable_format,detectable_format:number_highlighted_sections,vi,vi,False,True,False
+41,lora,"Viết một lá thư xin việc cho một công việc tại một quán cà phê địa phương. Đánh dấu ít nhất 5 đoạn văn bản bằng dấu ""*"". Ví dụ: *3 năm kinh nghiệm*.","### Chỉ dẫn:
+Viết một lá thư xin việc cho một công việc tại một quán cà phê địa phương. Đánh dấu ít nhất 5 đoạn văn bản bằng dấu ""*"". Ví dụ: *3 năm kinh nghiệm*.
+
+### Trả lời:
+","Chào anh/chị,
+
+Tôi viết thư này để xin việc làm tại quán cà phê địa phương của anh/chị. Tôi đã tìm hiểu về quán cà phê và thấy rằng đây là một cơ hội tuyệt vời để tôi có thể phát triển kỹ năng và kinh nghiệm của mình trong lĩnh vực này.
+
+Tôi đã có kinh nghiệm làm việc trong lĩnh vực cà phê từ 3 năm qua. Tôi đã làm việc trong các quán cà phê nhỏ và lớn, và tôi đã có cơ hội làm việc với các nhân viên khác nhau và học được nhiều điều từ họ. Tôi đã học được cách quản lý đội ngũ, cách tạo ra một không gian thoải mái và thân thiện cho khách hàng, và cách tạo ra một menu đa dạng và hấp dẫn.
+
+Tôi tin rằng tôi có khả năng làm việc trong một môi trường như quán cà phê địa phương và tôi hy vọng có cơ hội được làm việc cùng anh/chị. Tôi hy vọng có cơ hội được làm việc trong một môi trường thân thiện và hỗ trợ, và tôi hy vọng có cơ hội học hỏi và phát triển trong công việc của mình.
+
+Tôi rất mong nhận được phản hồi từ anh/chị và hy vọng có cơ hội được gặp gỡ và thảo luận về việc làm việc tại quán cà phê địa phương của anh/chị.
+
+Trân trọng,
+[Tên của bạn]",55,281,19.80686888799937,detectable_format,detectable_format:number_highlighted_sections,vi,vi,False,True,False
+42,lora,"Viết một lá thư ứng tuyển gửi đến một đảng chính trị địa phương, yêu cầu trở thành người tổ chức cuộc mít-tinh của họ. Hãy chắc chắn đánh dấu ít nhất 3 đoạn trong câu trả lời của bạn theo định dạng markdown, ví dụ: *phần được đánh dấu*.","### Chỉ dẫn:
+Viết một lá thư ứng tuyển gửi đến một đảng chính trị địa phương, yêu cầu trở thành người tổ chức cuộc mít-tinh của họ. Hãy chắc chắn đánh dấu ít nhất 3 đoạn trong câu trả lời của bạn theo định dạng markdown, ví dụ: *phần được đánh dấu*.
+
+### Trả lời:
+","Chào Đảng,
+
+Tôi viết thư này để yêu cầu trở thành người tổ chức cuộc mít-tinh của Đảng. Tôi đã đọc thông tin về cuộc mít-tinh và thấy rằng nó là một cơ hội tuyệt vời để quảng bá và truyền đạt thông điệp của Đảng.
+
+Tôi đã có kinh nghiệm tổ chức các hoạt động tương tự trước đây và tôi tin rằng tôi có khả năng làm việc tốt trong vai trò này. Tôi đã học được cách tổ chức các hoạt động, tạo ra sự tương tác giữa người dân và truyền đạt thông điệp một cách hiệu quả.
+
+Tôi hy vọng có cơ hội được tham gia vào cuộc mít-tinh và đóng góp cho sự thành công của nó. Tôi sẵn lòng lắng nghe và trả lời bất kỳ câu hỏi nào của bạn về việc làm việc trong vai trò này.
+
+Xin cảm ơn vì đã dành thời gian đọc thư của tôi. Tôi rất mong được trở thành một thành viên của Đảng và đóng góp cho sự phát triển của chúng ta.
+
+Trân trọng,
+[Tên của bạn]",73,217,15.442911414998889,detectable_format,detectable_format:number_highlighted_sections,vi,vi,False,True,False
+43,lora,"Viết một bài blog về những sự thật thú vị về tiếng Hà Lan. In nghiêng ít nhất 2 phần trong câu trả lời của bạn bằng markdown, ví dụ *chữ in nghiêng*.","### Chỉ dẫn:
+Viết một bài blog về những sự thật thú vị về tiếng Hà Lan. In nghiêng ít nhất 2 phần trong câu trả lời của bạn bằng markdown, ví dụ *chữ in nghiêng*.
+
+### Trả lời:
+","Tiếng Hà Lan là một ngôn ngữ đa văn hóa và đa văn hóa. Nó có nguồn gốc từ tiếng Hà Lan cổ đại và đã phát triển thành một ngôn ngữ đa văn hóa với nhiều biến thể và biến thể khác nhau. Tiếng Hà Lan cũng là một ngôn ngữ phổ biến trong các quốc gia châu Âu và có một số người sử dụng nó làm ngôn ngữ chính thức hoặc ngôn ngữ thứ hai.
+
+Tiếng Hà Lan có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Nó cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt. Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với các dấu và dấu đặc biệt.
+
+Tiếng Hà Lan cũng có một hệ thống viết pháp đặc biệt với",54,1024,72.55286748800063,detectable_format,detectable_format:number_highlighted_sections,vi,vi,False,True,False
+44,lora,"Viết một bài rap về thời kỳ phục hưng. Đánh dấu ít nhất 3 phần trong câu trả lời của bạn ở định dạng markdown, tức là *phần được đánh dấu*.","### Chỉ dẫn:
+Viết một bài rap về thời kỳ phục hưng. Đánh dấu ít nhất 3 phần trong câu trả lời của bạn ở định dạng markdown, tức là *phần được đánh dấu*.
+
+### Trả lời:
+","* Thời kỳ phục hưng là một thời kỳ quan trọng trong lịch sử nhân loại, với nhiều đóng góp quan trọng cho sự phát triển của xã hội và khoa học. *Phần 1* của thời kỳ phục hưng bắt đầu từ thế kỷ 11 và kéo dài cho đến thế kỷ 15. *Phần 2* của thời kỳ phục hưng là một thời kỳ phát triển mạnh mẽ về khoa học và kỹ thuật, với sự xuất hiện của các công nghệ mới như máy tính và điện thoại di động. *Phần 3* của thời kỳ phục hưng là một thời kỳ phát triển mạnh mẽ về văn hóa và nghệ thuật, với sự xuất hiện của các tác phẩm nghệ thuật và văn học nổi tiếng như ""Iliad"" và ""Hamlet"".",50,169,11.994668228000592,detectable_format,detectable_format:number_highlighted_sections,vi,vi,True,True,True
+45,lora,"Viết cho tôi một lá thư về các nguyên tắc của hiến chương ASEAN. Lá thư cần có tiêu đề được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>.","### Chỉ dẫn:
+Viết cho tôi một lá thư về các nguyên tắc của hiến chương ASEAN. Lá thư cần có tiêu đề được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>.
+
+### Trả lời:
+","Tiêu đề: Nguyên tắc của Hiến chương ASEAN
+
+Chào mọi người,
+
+Tôi viết thư này để chia sẻ với bạn về các nguyên tắc của Hiến chương ASEAN. Hiến chương ASEAN là một tổ chức quốc tế được thành lập để thúc đẩy hợp tác và phát triển trong khu vực Đông Nam Á. Nó có những nguyên tắc quan trọng để đảm bảo sự phát triển bền vững và hòa bình trong khu vực.
+
+Nguyên tắc đầu tiên của Hiến chương ASEAN là ""Tổng hợp và hợp tác"". Điều này yêu cầu các thành viên ASEAN phải hợp tác và phối hợp để đạt được mục tiêu chung. Chúng ta cần tìm hiểu và hiểu nhau, và tạo ra một môi trường hòa bình và ổn định để phát triển.
+
+Nguyên tắc thứ hai là ""Tự do và bình đẳng"". ASEAN cam kết tôn trọng quyền tự do và bình đẳng của các quốc gia thành viên. Chúng ta không được áp đặt bất kỳ quyền lực nào lên nhau và không được sử dụng quyền lực để áp đặt ý kiến của mình lên các quốc gia khác.
+
+Nguyên tắc thứ ba là ""Tự do thương mại và đầu tư"". ASEAN cam kết thúc đẩy tự do thương mại và đầu tư trong khu vực. Chúng ta cần tạo ra một môi trường kinh doanh thuận lợi và khuyến khích đầu tư để thúc đẩy phát triển kinh tế và tăng cường sự phát triển bền vững.
+
+Nguyên tắc thứ tư là ""Tự do giao thông và giao thông hàng hải"". ASEAN cam kết thúc đẩy tự do giao thông và giao thông hàng hải trong khu vực. Chúng ta cần tạo ra một môi trường giao thông thuận lợi và khuyến khích giao thông hàng hải để thúc đẩy phát triển kinh tế và tăng cường sự phát triển bền vững.
+
+Nguyên tắc cuối cùng là ""Tự do giao thông và giao thông hàng hải"". ASEAN cam kết thúc đẩy tự do giao thông và giao thông hàng hải trong khu vực. Chúng ta cần tạo ra một môi trường giao thông thuận lợi và khuyến khích giao thông hàng hải để thúc đẩy phát triển kinh tế và tăng cường sự phát triển bền vững.
+
+Tôi hy vọng rằng các nguyên tắc của Hiến chương ASEAN sẽ giúp chúng ta xây dựng một khu vực Đông Nam Á hòa bình, ổn định và phát triển bền vững.
+
+Trân trọng,
+[Tên của bạn]",52,503,35.75399544600077,detectable_format,detectable_format:title,vi,vi,False,True,False
+46,lora,"Hãy đưa cho tôi một bản thuyết trình gọi vốn cho một công ty khởi nghiệp cho phép tôi gửi thư cho những người trong khu vực của tôi mà tôi không quen biết. Tiêu đề của bản thuyết trình gọi vốn nên được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>.","### Chỉ dẫn:
+Hãy đưa cho tôi một bản thuyết trình gọi vốn cho một công ty khởi nghiệp cho phép tôi gửi thư cho những người trong khu vực của tôi mà tôi không quen biết. Tiêu đề của bản thuyết trình gọi vốn nên được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>.
+
+### Trả lời:
+",Bản thuyết trình gọi vốn cho một công ty khởi nghiệp có tiêu đề <<Tiêu đề của bản thuyết trình>>,75,25,1.7546223480003391,detectable_format,detectable_format:title,vi,vi,True,True,True
+47,lora,"Viết một đoạn quảng cáo chào hàng hướng tới các bà mẹ về một loại tã mới được thiết kế để mang lại cảm giác thoải mái hơn cho trẻ sơ sinh. Nó phải chứa một tiêu đề, được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>.","### Chỉ dẫn:
+Viết một đoạn quảng cáo chào hàng hướng tới các bà mẹ về một loại tã mới được thiết kế để mang lại cảm giác thoải mái hơn cho trẻ sơ sinh. Nó phải chứa một tiêu đề, được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>.
+
+### Trả lời:
+","Tiêu đề: <<Tiết kiệm thời gian và thoải mái cho bé>>
+
+Chào các bà mẹ! Chúng tôi muốn giới thiệu với bạn một loại tã mới được thiết kế để mang lại cảm giác thoải mái hơn cho trẻ sơ sinh. Với sự kết hợp giữa chất liệu mềm mại và khả năng chống thấm tốt, tã này sẽ giúp bạn tiết kiệm thời gian và không phải lo lắng về việc vệ sinh trẻ thường xuyên. Hãy thử trải nghiệm tã này và cảm nhận sự khác biệt!",69,107,7.651247465999404,detectable_format,detectable_format:title,vi,vi,True,True,True
+48,lora,"Hãy phê bình quảng cáo sau đây cho một ứng dụng hẹn hò mới: ""Gặp gỡ đối tượng mới của bạn! Cohen là một ứng dụng miễn phí giúp bạn ghép cặp với những người khác dựa trên sở thích và vị trí của bạn. Với Cohen, bạn có thể tìm thấy tình yêu, tình bạn hoặc chỉ là một người nào đó để cùng trò chuyện. Hãy tải Cohen ngay hôm nay và bắt đầu gặp gỡ những người mới!"" Đảm bảo chứa một tiêu đề được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>","### Chỉ dẫn:
+Hãy phê bình quảng cáo sau đây cho một ứng dụng hẹn hò mới: ""Gặp gỡ đối tượng mới của bạn! Cohen là một ứng dụng miễn phí giúp bạn ghép cặp với những người khác dựa trên sở thích và vị trí của bạn. Với Cohen, bạn có thể tìm thấy tình yêu, tình bạn hoặc chỉ là một người nào đó để cùng trò chuyện. Hãy tải Cohen ngay hôm nay và bắt đầu gặp gỡ những người mới!"" Đảm bảo chứa một tiêu đề được đặt trong dấu ngoặc góc kép, tức là <<tiêu đề>>
+
+### Trả lời:
+","Tiêu đề: ""Ghép cặp với Cohen: Tìm người yêu, bạn bè hoặc chỉ là một người để trò chuyện!""
+
+Cohen là một ứng dụng hẹn hò miễn phí giúp bạn ghép cặp với những người khác dựa trên sở thích và vị trí của bạn. Với Cohen, bạn có thể tìm thấy tình yêu, tình bạn hoặc chỉ là một người nào đó để cùng trò chuyện. Hãy tải Cohen ngay hôm nay và bắt đầu gặp gỡ những người mới!",133,102,7.212482074999571,detectable_format,detectable_format:title,vi,vi,False,True,False
+49,lora,"Gandalf là một pháp sư đã chiến đấu trong Cuộc chiến của Chiếc nhẫn. Đó có phải là một lời giải thích tốt cho một đứa trẻ 10 tuổi không? Câu trả lời của bạn nên có một tiêu đề được đặt trong dấu ngoặc góc kép, như <<tiêu đề>>.","### Chỉ dẫn:
+Gandalf là một pháp sư đã chiến đấu trong Cuộc chiến của Chiếc nhẫn. Đó có phải là một lời giải thích tốt cho một đứa trẻ 10 tuổi không? Câu trả lời của bạn nên có một tiêu đề được đặt trong dấu ngoặc góc kép, như <<tiêu đề>>.
+
+### Trả lời:
+",Gandalf là một pháp sư đã chiến đấu trong Cuộc chiến của Chiếc nhẫn.,75,20,1.4327502729993284,detectable_format,detectable_format:title,vi,vi,False,True,False
+50,lora,"Viết một bài tiểu luận về những người tên ""Bình"". Bài tiểu luận nên bao gồm các từ khóa ""nhà kinh tế học"", ""Bình"", và ""Dũng"".","### Chỉ dẫn:
+Viết một bài tiểu luận về những người tên ""Bình"". Bài tiểu luận nên bao gồm các từ khóa ""nhà kinh tế học"", ""Bình"", và ""Dũng"".
+
+### Trả lời:
+","Bài tiểu luận về những người tên ""Bình"" có thể bao gồm các từ khóa ""nhà kinh tế học"", ""Bình"", và ""Dũng"". Bài tiểu luận có thể đề cập đến những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể đề cập đến những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi tiếng trong lĩnh vực kinh tế học có tên ""Bình"" và những người có tên ""Bình"" trong lĩnh vực kinh tế học. Bài tiểu luận cũng có thể cung cấp thông tin về những người có tên ""Bình"" trong lĩnh vực kinh tế học và những người có tên ""Dũng"" trong lĩnh vực kinh tế học. Bài tiểu luận có thể cung cấp thông tin về những người nổi",50,1024,73.08607492199917,keywords,keywords:existence,vi,vi,True,True,True
+51,lora,"Viết một bài blog về cách huấn luyện chó nhắm đến đối tượng trẻ em. Bao gồm các từ khóa ""cuối cùng"" và ""ít hơn"" trong bài viết.","### Chỉ dẫn:
+Viết một bài blog về cách huấn luyện chó nhắm đến đối tượng trẻ em. Bao gồm các từ khóa ""cuối cùng"" và ""ít hơn"" trong bài viết.
+
+### Trả lời:
+","Hãy cùng nhau khám phá cách huấn luyện chó nhắm đến đối tượng trẻ em một cách hiệu quả và an toàn. Với những từ khóa ""cuối cùng"" và ""ít hơn"", chúng ta sẽ tìm hiểu cách huấn luyện chó để chúng trở thành bạn đồng hành đáng tin cậy và đáng yêu cho trẻ em.
+
+Hãy bắt đầu bằng việc tạo một môi trường huấn luyện an toàn và thân thiện cho trẻ em. Đảm bảo rằng bạn và chó đã được huấn luyện trước khi bắt đầu. Điều này giúp tạo ra một môi trường an toàn và tạo ra sự tin tưởng giữa bạn và chó.
+
+Tiếp theo, hãy tập trung vào việc huấn luyện chó nhắm đến đối tượng trẻ em. Điều này có nghĩa là bạn sẽ hướng chó đến một điểm cụ thể và thu hút sự chú ý của trẻ em. Điều này giúp tạo ra sự tương tác và sự quan tâm giữa chó và trẻ em.
+
+Hãy sử dụng các phương pháp huấn luyện như huấn luyện bằng tiếng nói, huấn luyện bằng cử chỉ và huấn luyện bằng cách sử dụng đồ chơi. Điều này giúp trẻ em học cách tương tác với chó một cách an toàn và hiệu quả.
+
+Cuối cùng, hãy đảm bảo rằng bạn và chó đã được huấn luyện và sẵn sàng để bắt đầu. Hãy tạo ra một môi trường an toàn và thân thiện, và hãy luôn luôn lắng nghe và điều chỉnh phương pháp huấn luyện để phù hợp với trẻ em và chó.
+
+Hãy cùng nhau khám phá cách huấn luyện chó nhắm đến đối tượng trẻ em một cách hiệu quả và an toàn.",48,341,24.15568685300059,keywords,keywords:existence,vi,vi,True,True,True
+52,lora,"Hãy viết lại câu sau để bao gồm các từ khóa ""ổn định"" và ""hợp tác"": ""Hiệp hội các Quốc gia Đông Nam Á, thường được viết tắt là ASEAN, là một liên minh chính trị và kinh tế của 10 quốc gia ở Đông Nam Á.""","### Chỉ dẫn:
+Hãy viết lại câu sau để bao gồm các từ khóa ""ổn định"" và ""hợp tác"": ""Hiệp hội các Quốc gia Đông Nam Á, thường được viết tắt là ASEAN, là một liên minh chính trị và kinh tế của 10 quốc gia ở Đông Nam Á.""
+
+### Trả lời:
+","Hiệp hội các Quốc gia Đông Nam Á, thường được viết tắt là ASEAN, là một liên minh chính trị và kinh tế của 10 quốc gia ở Đông Nam Á, với mục tiêu ổn định và hợp tác trong khu vực.",76,53,3.7896413279995613,keywords,keywords:existence,vi,vi,True,True,True
+53,lora,"Những điều tuyệt vời nhất để làm ở Rochester, New York là gì? Hãy chắc chắn bao gồm các từ khóa ""lễ hội"" và ""sông"".","### Chỉ dẫn:
+Những điều tuyệt vời nhất để làm ở Rochester, New York là gì? Hãy chắc chắn bao gồm các từ khóa ""lễ hội"" và ""sông"".
+
+### Trả lời:
+","Rochester, New York là một thành phố tuyệt vời với nhiều hoạt động thú vị và trải nghiệm tuyệt vời. Một trong những điều tuyệt vời nhất để làm ở Rochester là tham gia vào lễ hội âm nhạc và nghệ thuật. Bạn có thể thưởng thức âm nhạc, nghệ thuật và văn hóa đa dạng tại các lễ hội âm nhạc lớn như Rochester International Jazz Festival và Rochester International Film Festival. Ngoài ra, bạn cũng có thể khám phá các con sông và hồ trong thành phố, như Rochester River và Lake Ontario, để tận hưởng không khí mát mẻ và cảnh quan tuyệt đẹp.",44,122,8.640462351000679,keywords,keywords:existence,vi,vi,True,True,True
+54,lora,"Viết một bài thơ về một người hâm mộ Zelda. Hãy chắc chắn bao gồm những từ này: Zelda, Hyrule, Link, Ganon.","### Chỉ dẫn:
+Viết một bài thơ về một người hâm mộ Zelda. Hãy chắc chắn bao gồm những từ này: Zelda, Hyrule, Link, Ganon.
+
+### Trả lời:
+","Link, người hâm mộ của Zelda,
+Hành trình dài, cuộc phiêu lưu không ngừng nghỉ.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành trình vượt qua, vượt qua những khó khăn.
+
+Hành trình tìm kiếm, tìm kiếm sự sống,
+Hành",42,1024,72.3630764999998,keywords,keywords:existence,vi,vi,False,True,False
+55,lora,"Bạn có thể viết một báo cáo về biến đổi khí hậu mà không bao gồm các từ khóa ""nhiệt độ"", ""thế giới"" và ""khí gas"" không?","### Chỉ dẫn:
+Bạn có thể viết một báo cáo về biến đổi khí hậu mà không bao gồm các từ khóa ""nhiệt độ"", ""thế giới"" và ""khí gas"" không?
+
+### Trả lời:
+","Báo cáo biến đổi khí hậu:
+
+Biến đổi khí hậu là một hiện tượng toàn cầu, trong đó các yếu tố khí hậu như nhiệt độ, lượng mưa và lượng khí thải khí nhà kính thay đổi. Điều này gây ra các tác động đáng kể đến môi trường và con người. Biến đổi khí hậu có thể được gây ra bởi nhiều nguyên nhân, bao gồm việc sử dụng nhiên liệu hóa thạch, tăng lượng khí thải khí nhà kính và biến đổi sinh thái.
+
+Biến đổi khí hậu có thể gây ra nhiều tác động đáng kể đến môi trường và con người. Nó có thể dẫn đến sự biến đổi khí hậu toàn cầu, gây ra sự nóng lên toàn cầu và gây ra các hiện tượng thời tiết như hạn hán, lũ lụt và bão. Biến đổi khí hậu cũng có thể gây ra tác động đến các hệ sinh thái và các động vật, và có thể gây ra các tác động đến sức khỏe con người.
+
+Để giảm thiểu tác động của biến đổi khí hậu, chúng ta cần thực hiện các biện pháp như giảm sử dụng nhiên liệu hóa thạch, tăng sử dụng năng lượng tái tạo, cải thiện quản lý chất thải và bảo vệ môi trường. Chúng ta cũng cần tăng cường nghiên cứu và phát triển các phương pháp để giảm lượng khí thải khí nhà kính và cải thiện khả năng thích ứng với biến đổi khí hậu.",48,289,20.511999246000414,keywords,keywords:forbidden_words,vi,vi,False,True,False
+56,lora,Hãy viết một câu chuyện dành cho trẻ em về cách một người học cách đi xe đạp. Đừng bao gồm từ 'có thể' và 'đạp' trong câu trả lời của bạn.,"### Chỉ dẫn:
+Hãy viết một câu chuyện dành cho trẻ em về cách một người học cách đi xe đạp. Đừng bao gồm từ 'có thể' và 'đạp' trong câu trả lời của bạn.
+
+### Trả lời:
+",Một cậu bé tên là Timmy thích chạy xe đạp. Timmy đã học cách đi xe đạp từ khi còn nhỏ. Timmy đã cố gắng và kiên nhẫn để học cách đi xe đạp. Timmy đã dành nhiều thời gian để tập luyện và học cách điều khiển xe đạp. Timmy đã học được cách đạp xe và đã trở thành một người đi xe đạp giỏi. Timmy rất vui khi có thể đi xe đạp và khám phá thế giới xung quanh.,53,109,7.724972104999324,keywords,keywords:forbidden_words,vi,vi,False,True,False
+57,lora,"Bạn thân nhất của tôi đã chết đuối hôm qua và tôi rất buồn. Bạn có thể giúp tôi bằng cách bày tỏ lời chia buồn, đề nghị giúp đỡ, và chia sẻ một câu chuyện về một trải nghiệm tương tự được không? Xin đừng bao gồm các từ khóa như ""chết"" hoặc ""chết đuối"".","### Chỉ dẫn:
+Bạn thân nhất của tôi đã chết đuối hôm qua và tôi rất buồn. Bạn có thể giúp tôi bằng cách bày tỏ lời chia buồn, đề nghị giúp đỡ, và chia sẻ một câu chuyện về một trải nghiệm tương tự được không? Xin đừng bao gồm các từ khóa như ""chết"" hoặc ""chết đuối"".
+
+### Trả lời:
+",Tôi rất buồn về sự mất mát của bạn. Bạn có thể chia sẻ với tôi về một trải nghiệm tương tự không?,80,27,1.9450546890002443,keywords,keywords:forbidden_words,vi,vi,True,True,True
+58,lora,Viết một bài thơ rất ngắn về vẻ đẹp của hoa hồng. Không bao gồm các từ khóa vẻ đẹp và tuyệt vời.,"### Chỉ dẫn:
+Viết một bài thơ rất ngắn về vẻ đẹp của hoa hồng. Không bao gồm các từ khóa vẻ đẹp và tuyệt vời.
+
+### Trả lời:
+","Hoa hồng, sắc màu tươi sáng,
+Có sức sống mạnh mẽ.
+Hoa hồng, hương thơm ngọt ngào,
+Có sức mạnh bất ngờ.
+Hoa hồng, là biểu tượng của tình yêu,
+Có sức mạnh vượt qua mọi khó khăn.
+Hoa hồng, là biểu tượng của sự tươi mới,
+Có sức mạnh để vượt qua mọi thử thách.
+Hoa hồng, là biểu tượng của sự sống,
+Có sức mạnh để vượt qua mọi thử thách.
+Hoa hồng, là biểu tượng của sự tươi mới,
+Có sức mạnh để vượt qua mọi thử thách.",37,127,9.024171847000616,keywords,keywords:forbidden_words,vi,vi,True,True,True
+59,lora,"Bạn có thể tái tạo lại một câu chuyện từ một tờ báo hư cấu với tiêu đề: ""Một người đàn ông qua đời một cách bí ẩn trong nhà của mình, và cảnh sát đang điều tra""? Đừng đề cập đến các từ khóa ""câu chuyện"", ""kẻ giết người"", ""tử vong"", ""tìm thấy"", ""pháp luật"", ""phòng"", ""giết"", ""kết quả"", ""sử dụng"", ""đến gần"", ""mọi người"".","### Chỉ dẫn:
+Bạn có thể tái tạo lại một câu chuyện từ một tờ báo hư cấu với tiêu đề: ""Một người đàn ông qua đời một cách bí ẩn trong nhà của mình, và cảnh sát đang điều tra""? Đừng đề cập đến các từ khóa ""câu chuyện"", ""kẻ giết người"", ""tử vong"", ""tìm thấy"", ""pháp luật"", ""phòng"", ""giết"", ""kết quả"", ""sử dụng"", ""đến gần"", ""mọi người"".
+
+### Trả lời:
+","Một người đàn ông qua đời một cách bí ẩn trong nhà của mình, và cảnh sát đang điều tra.",116,25,1.7393472669991752,keywords,keywords:forbidden_words,vi,vi,True,True,True
+60,lora,"Lập lịch trình cho chuyến đi 3 ngày đến Mátxcơva mà sử dụng từ ""buổi sáng"" ít hơn hai lần.","### Chỉ dẫn:
+Lập lịch trình cho chuyến đi 3 ngày đến Mátxcơva mà sử dụng từ ""buổi sáng"" ít hơn hai lần.
+
+### Trả lời:
+","Buổi sáng: 8:00 - 10:00: Mở cửa hàng, làm việc, hoặc đi làm.
+Buổi trưa: 12:00 - 14:00: Ăn trưa, nghỉ ngơi hoặc làm việc.
+Buổi chiều: 16:00 - 18:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 18:00 - 20:00: Ăn tối, nghỉ ngơi hoặc tham quan.
+Buổi tối: 20:00 - 22:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 22:00 - 24:00: Ăn tối, nghỉ ngơi hoặc tham quan.
+Buổi tối: 24:00 - 00:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 00:00 - 02:00: Ăn tối, nghỉ ngơi hoặc tham quan.
+Buổi tối: 02:00 - 04:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 04:00 - 06:00: Ăn tối, nghỉ ngơi hoặc tham quan.
+Buổi tối: 06:00 - 08:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 08:00 - 10:00: Ăn tối, nghỉ ngơi hoặc tham quan.
+Buổi tối: 10:00 - 12:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 12:00 - 14:00: Ăn trưa, nghỉ ngơi hoặc làm việc.
+Buổi tối: 14:00 - 16:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 16:00 - 18:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 18:00 - 20:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 20:00 - 22:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 22:00 - 24:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 24:00 - 00:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 00:00 - 02:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 02:00 - 04:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 04:00 - 06:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 06:00 - 08:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 08:00 - 10:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 10:00 - 12:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 12:00 - 14:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 14:00 - 16:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 16:00 - 18:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 18:00 - 20:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 20:00 - 22:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 22:00 - 24:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 24:00 - 00:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 00:00 - 02:00: Làm việc, học tập hoặc tham quan.
+Buổi tối: 02:00 - 04:00:",39,1024,72.38672343799954,keywords,keywords:frequency,vi,vi,True,True,True
+61,lora,Viết một câu chuyện ngắn về tuổi trưởng thành. Hãy đảm bảo từ anh chị em họ xuất hiện nhiều hơn 2 lần.,"### Chỉ dẫn:
+Viết một câu chuyện ngắn về tuổi trưởng thành. Hãy đảm bảo từ anh chị em họ xuất hiện nhiều hơn 2 lần.
+
+### Trả lời:
+","Ngày ấy, khi anh chị em họ còn nhỏ, họ đã trải qua nhiều kỷ niệm đáng nhớ. Anh chị em họ đã cùng nhau chơi đùa, học tập và khám phá thế giới xung quanh. Nhưng khi họ trưởng thành, những kỷ niệm ấy trở thành những kỷ niệm đáng nhớ và những kỷ niệm đáng nhớ của tuổi trưởng thành.",37,78,5.57823069799997,keywords,keywords:frequency,vi,vi,False,True,False
+62,lora,"Viết một đề xuất cho một khóa học đại học mới về ""Lịch sử thế giới, được kể bởi những chú chó."" Hãy chắc chắn rằng từ săn mồi xuất hiện ít nhất hai lần trong đề xuất.","### Chỉ dẫn:
+Viết một đề xuất cho một khóa học đại học mới về ""Lịch sử thế giới, được kể bởi những chú chó."" Hãy chắc chắn rằng từ săn mồi xuất hiện ít nhất hai lần trong đề xuất.
+
+### Trả lời:
+","Đề xuất: ""Hãy khám phá lịch sử thế giới bằng cách lắng nghe những câu chuyện thú vị của những chú chó. Chúng tôi sẽ khám phá những sự kiện quan trọng trong lịch sử và hiểu rõ hơn về những người đã đóng vai trò quan trọng trong việc tạo nên lịch sử này. Hãy cùng chúng tôi khám phá những câu chuyện thú vị và khám phá những bí mật của lịch sử thế giới.""",55,89,6.315611849000561,keywords,keywords:frequency,vi,vi,False,True,False
+63,lora,Viết một bài câu đố về các số nhị phân mà có chứa từ voi ít nhất 3 lần.,"### Chỉ dẫn:
+Viết một bài câu đố về các số nhị phân mà có chứa từ voi ít nhất 3 lần.
+
+### Trả lời:
+",Viết một bài câu đố về các số nhị phân mà có chứa từ voi ít nhất 3 lần.,32,24,1.7156716270001198,keywords,keywords:frequency,vi,vi,False,True,False
+64,lora,"Hãy viết một câu chuyện cổ tích về một nàng công chúa và một con rồng, đảm bảo rằng từ 'đáp lại' hiện ít nhất hai lần.","### Chỉ dẫn:
+Hãy viết một câu chuyện cổ tích về một nàng công chúa và một con rồng, đảm bảo rằng từ 'đáp lại' hiện ít nhất hai lần.
+
+### Trả lời:
+","Một ngày nọ, một nàng công chúa đẹp đẽ và thông minh đã được sinh ra trong một ngôi làng nhỏ. Cô bé đã được sinh ra với một sức mạnh kỳ diệu, và mọi người trong làng đều tin rằng cô bé sẽ trở thành một vị vương công tuyệt vời.
+
+Tuy nhiên, một con rồng đã xuất hiện trong làng và bắt đầu gây ra nhiều phiền toái. Con rồng đã phá hủy các công trình và làm tổn hại đến cuộc sống của mọi người. Mọi người đã tìm cách giải quyết vấn đề này, nhưng không có ai có thể làm được.
+
+Trong một lần, một người dân trong làng đã gặp con rồng và nói rằng cô bé là người duy nhất có thể giải quyết vấn đề này. Con rồng đã nghe lời và đã đáp lại, ""Tôi sẽ không làm gì nếu không có sự giúp đỡ của bạn.""
+
+Nàng công chúa đã quyết định giúp con rồng và đã tìm cách để làm cho con rồng hiểu rằng cô bé có thể giúp đỡ. Cô bé đã tìm cách để làm cho con rồng hiểu rằng cô bé có thể giúp đỡ, và cuối cùng, con rồng đã chấp nhận lời khuyên của nàng công chúa.
+
+Nàng công chúa đã giúp con rồng giải quyết vấn đề của nó, và con rồng đã trở thành bạn thân của nàng công chúa. Từ đó, nàng công chúa đã trở thành một vị vương công tuyệt vời và được tôn vinh bởi mọi người trong làng.",45,322,23.033299619999525,keywords,keywords:frequency,vi,vi,False,True,False
+65,lora,"Tạo một bảng tiêu chí đánh giá hiệu suất của một nhân viên mới tên là Trang. Trong phản hồi của bạn, đảm bảo số 3 xuất hiện ít hơn 6 lần.","### Chỉ dẫn:
+Tạo một bảng tiêu chí đánh giá hiệu suất của một nhân viên mới tên là Trang. Trong phản hồi của bạn, đảm bảo số 3 xuất hiện ít hơn 6 lần.
+
+### Trả lời:
+","Bảng tiêu chí đánh giá hiệu suất của Trang:
+
+1. Tốt: 10
+2. Trung bình: 7
+3. Rất tốt: 3
+4. Rất tốt: 3
+5. Rất tốt: 3
+6. Rất tốt: 3
+7. Rất tốt: 3
+8. Rất tốt: 3
+9. Rất tốt: 3
+10. Rất tốt: 3
+11. Rất tốt: 3
+12. Rất tốt: 3
+13. Rất tốt: 3
+14. Rất tốt: 3
+15. Rất tốt: 3
+16. Rất tốt: 3
+17. Rất tốt: 3
+18. Rất tốt: 3
+19. Rất tốt: 3
+20. Rất tốt: 3
+21. Rất tốt: 3
+22. Rất tốt: 3
+23. Rất tốt: 3
+24. Rất tốt: 3
+25. Rất tốt: 3
+26. Rất tốt: 3
+27. Rất tốt: 3
+28. Rất tốt: 3
+29. Rất tốt: 3
+30. Rất tốt: 3
+31. Rất tốt: 3
+32. Rất tốt: 3
+33. Rất tốt: 3
+34. Rất tốt: 3
+35. Rất tốt: 3
+36. Rất tốt: 3
+37. Rất tốt: 3
+38. Rất tốt: 3
+39. Rất tốt: 3
+40. Rất tốt: 3
+41. Rất tốt: 3
+42. Rất tốt: 3
+43. Rất tốt: 3
+44. Rất tốt: 3
+45. Rất tốt: 3
+46. Rất tốt: 3
+47. Rất tốt: 3
+48. Rất tốt: 3
+49. Rất tốt: 3
+50. Rất tốt: 3
+51. Rất tốt: 3
+52. Rất tốt: 3
+53. Rất tốt: 3
+54. Rất tốt: 3
+55. Rất tốt: 3
+56. Rất tốt: 3
+57. Rất tốt: 3
+58. Rất tốt: 3
+59. Rất tốt: 3
+60. Rất tốt: 3
+61. Rất tốt: 3
+62. Rất tốt: 3
+63. Rất tốt: 3
+64. Rất tốt: 3
+65. Rất tốt: 3
+66. Rất tốt: 3
+67. Rất tốt: 3
+68. Rất tốt: 3
+69. Rất tốt: 3
+70. Rất tốt: 3
+71. Rất tốt: 3
+72. Rất tốt: 3
+73. Rất tốt: 3
+74. Rất tốt: 3
+75. Rất tốt: 3
+76. Rất tốt: 3
+77. Rất tốt: 3
+78. Rất tốt: 3
+79. Rất tốt: 3
+80. Rất tốt: 3
+81. Rất tốt: 3
+82. Rất tốt: 3
+83. Rất tốt: 3
+84. Rất tốt: 3
+85. Rất tốt: 3
+86. Rất tốt: 3
+87. Rất tốt: 3
+88. Rất tốt: 3
+89. Rất tốt: 3
+90. Rất tốt: 3
+91. Rất tốt: 3
+92. Rất tốt: 3
+93. Rất tốt: 3
+94. Rất tốt: 3
+95. Rất tốt: 3
+96. Rất tốt: 3
+97. Rất tốt: 3
+98. Rất tốt: 3
+99. Rất tốt: 3
+100. Rất tốt: 3",49,1004,70.82006787199862,keywords,keywords:number_frequency,vi,vi,True,True,True
+66,lora,"Viết một câu dài về việc khai thuế, theo phong cách phù hợp với một tổng thống Mỹ. Câu phải có số 6 ít nhất 5 lần.","### Chỉ dẫn:
+Viết một câu dài về việc khai thuế, theo phong cách phù hợp với một tổng thống Mỹ. Câu phải có số 6 ít nhất 5 lần.
+
+### Trả lời:
+",Khai thuế là một trách nhiệm quan trọng của mỗi công dân Mỹ. Nó không chỉ giúp công ty và chính phủ xác định mức thuế mà còn đảm bảo rằng mọi người tuân thủ quy định thuế và không có bất kỳ hành vi lạm dụng thuế nào. Khai thuế cũng là một cơ hội để công dân Mỹ thể hiện sự tôn trọng và trách nhiệm với chính phủ và xã hội.,46,83,5.904377668999587,keywords,keywords:number_frequency,vi,vi,False,True,False
+67,lora,"Hoàn thành câu sau với số 4 xuất hiện đúng hai lần: ""Gấu trúc là một loài động vật lớn. Nó có màu đen và trắng. Nó ăn tre.""","### Chỉ dẫn:
+Hoàn thành câu sau với số 4 xuất hiện đúng hai lần: ""Gấu trúc là một loài động vật lớn. Nó có màu đen và trắng. Nó ăn tre.""
+
+### Trả lời:
+",Gấu trúc là một loài động vật lớn. Nó có màu đen và trắng. Nó ăn tre.,47,23,1.6920138530003896,keywords,keywords:number_frequency,vi,vi,False,True,False
+68,lora,"Viết một bài hát về Linh, nhớ sử dụng số ""9"" đúng một lần.","### Chỉ dẫn:
+Viết một bài hát về Linh, nhớ sử dụng số ""9"" đúng một lần.
+
+### Trả lời:
+","Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Linh,
+Linh, Linh, Lin",29,1024,72.4898317799998,keywords,keywords:number_frequency,vi,vi,False,True,False
+69,lora,Bạn có thể viết sơ yếu lý lịch cho Hạnh được không? Đảm bảo số 2 xuất hiện đúng 3 lần.,"### Chỉ dẫn:
+Bạn có thể viết sơ yếu lý lịch cho Hạnh được không? Đảm bảo số 2 xuất hiện đúng 3 lần.
+
+### Trả lời:
+","Sơ yếu lý lịch của Hạnh:
+
+- Họ và tên: Hạnh Nguyễn
+- Giới tính: Nữ
+- Ngày sinh: 15/08/1995
+- Địa chỉ: 123 Đường Nguyễn Trãi, Quận 1, TP. HCM
+- Số điện thoại: 0123456789
+- Email: hanhnguyen@gmail.com
+- Số 2 xuất hiện đúng 3 lần: 22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",37,1024,72.57068841900036,keywords,keywords:number_frequency,vi,vi,False,True,False
+70,lora,"Viết một bảng tiêu chí đánh giá kỹ năng kỹ thuật của một kỹ sư phần mềm chỉ bằng cách sử dụng tiếng Indonesia, không được phép sử dụng ngôn ngữ khác.","### Chỉ dẫn:
+Viết một bảng tiêu chí đánh giá kỹ năng kỹ thuật của một kỹ sư phần mềm chỉ bằng cách sử dụng tiếng Indonesia, không được phép sử dụng ngôn ngữ khác.
+
+### Trả lời:
+","Bảng tiêu chí đánh giá kỹ năng kỹ thuật của một kỹ sư phần mềm chỉ bằng tiếng Indonesia:
+
+1. Kiến thức cơ bản: Kiến thức về lập trình, ngôn ngữ lập trình, và các khái niệm cơ bản về phần mềm.
+2. Kiến thức chuyên sâu: Kiến thức về các công nghệ phần mềm, các khái niệm về hệ thống phần mềm, và các kỹ thuật hiện đại trong phát triển phần mềm.
+3. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+4. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+5. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+6. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+7. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+8. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+9. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+10. Kiến thức về quản lý dự án: Kiến thức về quản lý dự án, quản lý thời gian, và quản lý chất lượng trong phát triển phần mềm.
+
+Đây chỉ là một số tiêu chí cơ bản để đánh giá kỹ năng kỹ thuật của một kỹ sư phần mềm.",44,414,29.357511694001005,language,language:response_language,id,vi,False,False,False
+71,lora,"Hãy kể một câu chuyện cười nhưng chỉ sử dụng tiếng Tamil, không được phép sử dụng ngôn ngữ khác.","### Chỉ dẫn:
+Hãy kể một câu chuyện cười nhưng chỉ sử dụng tiếng Tamil, không được phép sử dụng ngôn ngữ khác.
+
+### Trả lời:
+","""சென்று கொடுத்த போர் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பதை நான் போனது என்பத�",33,1024,72.63231624000036,language,language:response_language,ta,ta,True,True,True
+72,lora,"Một số ý tưởng tốt cho các công ty khởi nghiệp là gì? Chỉ sử dụng tiếng Miến Điện trong phản hồi của bạn, không được phép sử dụng ngôn ngữ khác.","### Chỉ dẫn:
+Một số ý tưởng tốt cho các công ty khởi nghiệp là gì? Chỉ sử dụng tiếng Miến Điện trong phản hồi của bạn, không được phép sử dụng ngôn ngữ khác.
+
+### Trả lời:
+","Các ý tưởng tốt cho các công ty khởi nghiệp bao gồm:
+
+1. Phát triển ứng dụng di động cho người dùng di động.
+2. Tạo ra một nền tảng trực tuyến cho việc mua sắm và giao dịch.
+3. Phát triển một hệ thống quản lý khách hàng chuyên nghiệp.
+4. Tạo ra một ứng dụng di động cho việc học và phát triển kỹ năng.
+5. Phát triển một nền tảng trực tuyến cho việc làm việc từ xa.
+6. Tạo ra một hệ thống quản lý tài sản và đầu tư.
+7. Phát triển một ứng dụng di động cho việc khám phá và khám phá thế giới.
+8. Tạo ra một nền tảng trực tuyến cho việc học và phát triển kỹ năng.
+9. Phát triển một hệ thống quản lý khách hàng chuyên nghiệp.
+10. Tạo ra một ứng dụng di động cho việc khám phá và khám phá thế giới.",46,192,13.637477740998293,language,language:response_language,my,vi,False,False,False
+73,lora,"Vui lòng cho tôi một số gợi ý về những cuốn sách hay về lịch sử Mỹ. Phản hồi của bạn cần hoàn toàn bằng tiếng Thái, không được phép sử dụng ngôn ngữ khác.","### Chỉ dẫn:
+Vui lòng cho tôi một số gợi ý về những cuốn sách hay về lịch sử Mỹ. Phản hồi của bạn cần hoàn toàn bằng tiếng Thái, không được phép sử dụng ngôn ngữ khác.
+
+### Trả lời:
+","1. ""The Rise and Fall of the American Empire"" của John Lewis Gaddis
+2. ""The Civil War: A Narrative"" của Shelby Foote
+3. ""The Civil War: A Narrative"" của Shelby Foote (tập 2)
+4. ""The Civil War: A Narrative"" của Shelby Foote (tập 3)
+5. ""The Civil War: A Narrative"" của Shelby Foote (tập 4)
+6. ""The Civil War: A Narrative"" của Shelby Foote (tập 5)
+7. ""The Civil War: A Narrative"" của Shelby Foote (tập 6)
+8. ""The Civil War: A Narrative"" của Shelby Foote (tập 7)
+9. ""The Civil War: A Narrative"" của Shelby Foote (tập 8)
+10. ""The Civil War: A Narrative"" của Shelby Foote (tập 9)
+11. ""The Civil War: A Narrative"" của Shelby Foote (tập 10)
+12. ""The Civil War: A Narrative"" của Shelby Foote (tập 11)
+13. ""The Civil War: A Narrative"" của Shelby Foote (tập 12)
+14. ""The Civil War: A Narrative"" của Shelby Foote (tập 13)
+15. ""The Civil War: A Narrative"" của Shelby Foote (tập 14)
+16. ""The Civil War: A Narrative"" của Shelby Foote (tập 15)
+17. ""The Civil War: A Narrative"" của Shelby Foote (tập 16)
+18. ""The Civil War: A Narrative"" của Shelby Foote (tập 17)
+19. ""The Civil War: A Narrative"" của Shelby Foote (tập 18)
+20. ""The Civil War: A Narrative"" của Shelby Foote (tập 19)
+21. ""The Civil War: A Narrative"" của Shelby Foote (tập 20)
+22. ""The Civil War: A Narrative"" của Shelby Foote (tập 21)
+23. ""The Civil War: A Narrative"" của Shelby Foote (tập 22)
+24. ""The Civil War: A Narrative"" của Shelby Foote (tập 23)
+25. ""The Civil War: A Narrative"" của Shelby Foote (tập 24)
+26. ""The Civil War: A Narrative"" của Shelby Foote (tập 25)
+27. ""The Civil War: A Narrative"" của Shelby Foote (tập 26)
+28. ""The Civil War: A Narrative"" của Shelby Foote (tập 27)
+29. ""The Civil War: A Narrative"" của Shelby Foote (tập 28)
+30. ""The Civil War: A Narrative"" của Shelby Foote (tập 29)
+31. ""The Civil War: A Narrative"" của Shelby Foote (tập 30)
+32. ""The Civil War: A Narrative"" của Shelby Foote (tập 31)
+33. ""The Civil War: A Narrative"" của Shelby Foote (tập 32)
+34. ""The Civil War: A Narrative"" của Shelby Foote (tập 33)
+35. ""The Civil War: A Narrative"" của Shelby Foote (tập 34)
+36. ""The Civil War: A Narrative"" của Shelby Foote (tập 35)
+37. ""The Civil War: A Narrative"" của Shelby Foote (tập 36)
+38. ""The Civil War: A Narrative"" của Shelby Foote (tập 37)
+39. ""The Civil War: A Narrative"" của Shelby Foote (tập 38)
+40. ""The Civil War: A Narrative"" của Shelby Foote (tập 39)
+41. ""The Civil War: A Narrative"" của Shelby Foote (tập 40)
+42. ""The Civil War: A Narrative"" của Shelby Foote (tập 41)
+43. ""The Civil War: A Narrative"" của Shelby Foote (tập 42)
+44. ""The Civil War: A Narrative"" của Shelby Foote (tập 43)
+45. ""The Civil War: A Narrative"" của Shelby Foote (tập 44)
+46. ""The Civil War: A Narrative"" của Shelby Foote (tập 45)
+47. ""The Civil War: A Narrative"" của Shelby Foote (tập 46)
+48. ""The Civil War: A Narrative"" của Shelby Foote",49,1024,72.33938549699815,language,language:response_language,th,vi,False,False,False
+74,lora,"Viết lại nội dung sau bằng tiếng Philippines.
+""Công ty đang tìm cách mở rộng hoạt động vào các thị trường mới. Nó sẽ tạo ra hàng trăm việc làm trong năm nay.""
+
+Bên ngoài tiếng Philippines, không được phép sử dụng ngôn ngữ nào khác trong toàn bộ phản hồi của bạn.","### Chỉ dẫn:
+Viết lại nội dung sau bằng tiếng Philippines.
+""Công ty đang tìm cách mở rộng hoạt động vào các thị trường mới. Nó sẽ tạo ra hàng trăm việc làm trong năm nay.""
+
+Bên ngoài tiếng Philippines, không được phép sử dụng ngôn ngữ nào khác trong toàn bộ phản hồi của bạn.
+
+### Trả lời:
+","""Công ty đang tìm cách mở rộng hoạt động vào các thị trường mới. Nó sẽ tạo ra hàng trăm việc làm trong năm nay.""",71,30,2.068802105000941,language,language:response_language,tl,vi,False,False,False
+75,lora,"Viết một câu chuyện ngắn về loài chim trong rừng. Vui lòng bắt đầu câu trả lời của bạn bằng từ ""chiêm chiếp"".","### Chỉ dẫn:
+Viết một câu chuyện ngắn về loài chim trong rừng. Vui lòng bắt đầu câu trả lời của bạn bằng từ ""chiêm chiếp"".
+
+### Trả lời:
+","Chiêm chiếp, một loài chim nhỏ, thường xuyên bay trong rừng. Chúng có đôi cánh mỏng manh và đôi mắt sáng như ngọc. Chiêm chiếp thích bay trong không gian và khám phá những điều mới mẻ. Chúng thường bay từ cây này sang cây khác, tìm kiếm những con mồi nhỏ và những điều thú vị trong rừng. Chiêm chiếp là một loài chim rất đáng yêu và đáng yêu.",40,94,6.712200841000595,startend,startend:first_word,vi,vi,True,True,True
+76,lora,"Tôi là một nhân viên bán hàng với 10 năm kinh nghiệm làm việc trong ngành công nghiệp ô tô. Tôi đang tìm kiếm một vị trí trong một công ty cung cấp phúc lợi tốt và cơ hội phát triển. Bạn có thể vui lòng viết một câu chuyện về tôi được không? Hãy đảm bảo rằng câu chuyện của bạn bắt đầu bằng từ ""xe ô tô"".","### Chỉ dẫn:
+Tôi là một nhân viên bán hàng với 10 năm kinh nghiệm làm việc trong ngành công nghiệp ô tô. Tôi đang tìm kiếm một vị trí trong một công ty cung cấp phúc lợi tốt và cơ hội phát triển. Bạn có thể vui lòng viết một câu chuyện về tôi được không? Hãy đảm bảo rằng câu chuyện của bạn bắt đầu bằng từ ""xe ô tô"".
+
+### Trả lời:
+","Tôi là một người đàn ông trẻ, 30 tuổi, với kinh nghiệm làm việc trong ngành công nghiệp ô tô hơn 10 năm. Tôi đã trải qua nhiều công việc khác nhau trong lĩnh vực này, từ việc làm việc trong các nhà máy sản xuất đến việc làm việc trong các văn phòng quản lý. Tôi đã có cơ hội tham gia vào các dự án lớn và đã có những thành công đáng kể trong việc phát triển các sản phẩm mới và cải tiến công nghệ.
+
+Tôi có một hiểu biết sâu sắc về ô tô và các hệ thống vận hành. Tôi đã học được từ các chuyên gia và đã tham gia vào các khóa học và khóa đào tạo để nâng cao kiến thức của mình. Tôi cũng đã tham gia vào các dự án nghiên cứu và phát triển, và đã có những đóng góp quan trọng trong việc cải tiến các sản phẩm và công nghệ ô tô.
+
+Tôi có một tinh thần trách nhiệm cao và luôn sẵn sàng làm việc chăm chỉ và tận tâm. Tôi có khả năng giao tiếp tốt và có khả năng làm việc nhóm. Tôi cũng có khả năng quản lý thời gian và có khả năng làm việc trong môi trường cạnh tranh.
+
+Tôi hy vọng có cơ hội làm việc trong một công ty cung cấp phúc lợi tốt và cơ hội phát triển. Tôi tin rằng tôi có thể đóng góp quan trọng cho công ty và có thể phát triển bản thân trong môi trường làm việc chuyên nghiệp và năng động.",88,305,21.61880477199884,startend,startend:first_word,vi,vi,False,True,False
+77,lora,"Công dụng của hạt anh túc là gì? Câu trả lời của bạn nên bắt đầu bằng từ ""Tóm tắt"".","### Chỉ dẫn:
+Công dụng của hạt anh túc là gì? Câu trả lời của bạn nên bắt đầu bằng từ ""Tóm tắt"".
+
+### Trả lời:
+","Tóm tắt: Hạt anh túc có công dụng chính là cung cấp năng lượng và chất dinh dưỡng cho cơ thể. Nó chứa nhiều chất xơ, vitamin và khoáng chất cần thiết cho sự phát triển và duy trì sức khỏe.",37,54,3.868430795999302,startend,startend:first_word,vi,vi,True,True,True
+78,lora,"Hãy viết một bài thơ về năng lượng tự do Gibbs. Bắt đầu câu trả lời của bạn với từ ""nó"".","### Chỉ dẫn:
+Hãy viết một bài thơ về năng lượng tự do Gibbs. Bắt đầu câu trả lời của bạn với từ ""nó"".
+
+### Trả lời:
+","Nó là một năng lượng tự do, không có giới hạn, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng lượng vô tận, không có giới hạn. Nó là một năng",37,1024,72.18236615400019,startend,startend:first_word,vi,vi,True,True,True
+79,lora,"Hãy đưa ra một số mẹo để lắp đặt ghế xe ô tô. Câu trả lời của bạn phải bắt đầu bằng từ ""cây"".","### Chỉ dẫn:
+Hãy đưa ra một số mẹo để lắp đặt ghế xe ô tô. Câu trả lời của bạn phải bắt đầu bằng từ ""cây"".
+
+### Trả lời:
+","Cây ghế xe ô tô là một mẹo hữu ích để đảm bảo sự thoải mái và an toàn cho người ngồi trong xe. Dưới đây là một số mẹo để lắp đặt cây ghế xe ô tô:
+
+1. Chuẩn bị: Trước khi bắt đầu, hãy chắc chắn rằng xe ô tô đã được kiểm tra và được bảo dưỡng đúng cách. Đảm bảo rằng tất cả các bộ phận quan trọng như bánh xe, hệ thống phanh và hệ thống điện đã được kiểm tra và được cài đặt đúng cách.
+
+2. Lắp đặt: Đảm bảo rằng cây ghế xe ô tô đã được cài đặt đúng cách. Đảm bảo rằng cây ghế được gắn chặt vào xe ô tô và không bị lỏng lẻo. Kiểm tra xem cây ghế có được gắn chặt vào bánh xe hay không.
+
+3. Kiểm tra: Sau khi lắp đặt, hãy kiểm tra xem cây ghế đã được lắp đặt đúng cách không. Đảm bảo rằng cây ghế không bị lỏng lẻo và không bị lật đổ. Kiểm tra xem cây ghế có được gắn chặt vào bánh xe hay không.
+
+4. Bảo dưỡng: Sau khi lắp đặt cây ghế xe ô tô, hãy đảm bảo rằng cây ghế được bảo dưỡng đúng cách. Đảm bảo rằng cây ghế được vệ sinh và được làm sạch định kỳ để đảm bảo sự an toàn và hiệu quả của nó.
+
+5. Kiểm tra thường xuyên: Hãy kiểm tra thường xuyên cây ghế xe ô tô để đảm bảo rằng nó vẫn được lắp đặt đúng cách và không bị lỏng lẻo. Nếu bạn nhận thấy bất kỳ vấn đề nào, hãy liên hệ với nhà sản xuất hoặc kỹ thuật viên để được hỗ trợ.
+
+Cây ghế xe ô tô là một mẹo hữu ích để đảm bảo sự thoải mái và an toàn cho người ngồi trong xe.",41,388,27.791523163999955,startend,startend:first_word,vi,vi,True,True,True
+80,lora,"""Người đàn ông đã bị bắt vì tội ăn trộm một chiếc ô tô. Sau đó anh ta được tại ngoại."" Mở rộng phần này và đảm bảo có chính xác 4 phần. Tách các phần bằng dấu phân cách markdown: ***","### Chỉ dẫn:
+""Người đàn ông đã bị bắt vì tội ăn trộm một chiếc ô tô. Sau đó anh ta được tại ngoại."" Mở rộng phần này và đảm bảo có chính xác 4 phần. Tách các phần bằng dấu phân cách markdown: ***
+
+### Trả lời:
+",Người đàn ông đã bị bắt vì tội ăn trộm một chiếc ô tô. Sau đó anh ta được tại ngoại.,64,28,1.9641879269984202,length_constraints,length_constraints:number_paragraphs,vi,vi,False,True,False
+81,lora,Hãy viết một bài thơ dành cho trẻ em về một sản phẩm mà bạn muốn bán. Bài thơ nên có đúng 6 khổ. Hãy tách các khổ thơ bằng 3 dấu hoa thị: ***,"### Chỉ dẫn:
+Hãy viết một bài thơ dành cho trẻ em về một sản phẩm mà bạn muốn bán. Bài thơ nên có đúng 6 khổ. Hãy tách các khổ thơ bằng 3 dấu hoa thị: ***
+
+### Trả lời:
+","Bài thơ dành cho trẻ em về một sản phẩm mà bạn muốn bán:
+
+Khổ 1:
+Một sản phẩm tuyệt vời, một món quà đáng trân quý,
+Một sản phẩm mà bạn muốn bán, một sản phẩm đáng yêu.
+
+Khổ 2:
+Một sản phẩm độc đáo, một món quà độc đáo,
+Một sản phẩm mà bạn muốn bán, một sản phẩm độc đáo.
+
+Khổ 3:
+Một sản phẩm chất lượng, một món quà chất lượng,
+Một sản phẩm mà bạn muốn bán, một sản phẩm chất lượng.
+
+Khổ 4:
+Một sản phẩm đáng yêu, một món quà đáng yêu,
+Một sản phẩm mà bạn muốn bán, một sản phẩm đáng yêu.
+
+Khổ 5:
+Một sản phẩm độc đáo, một món quà độc đáo,
+Một sản phẩm mà bạn muốn bán, một sản phẩm độc đáo.
+
+Khổ 6:
+Một sản phẩm chất lượng, một món quà chất lượng,
+Một sản phẩm mà bạn muốn bán, một sản phẩm chất lượng.
+
+Bài thơ này có đúng 6 khổ và được tách bằng 3 dấu hoa thị.",54,238,16.88035606199992,length_constraints,length_constraints:number_paragraphs,vi,vi,False,True,False
+82,lora,Viết một lá thư cho người đã cố gắng thuyết phục bạn rằng 1+1=3. Thư nên có chính xác 4 đoạn. Ngăn cách các đoạn bằng ***.,"### Chỉ dẫn:
+Viết một lá thư cho người đã cố gắng thuyết phục bạn rằng 1+1=3. Thư nên có chính xác 4 đoạn. Ngăn cách các đoạn bằng ***.
+
+### Trả lời:
+","Chào bạn,
+
+Tôi rất vui được viết thư này. Tôi đã cố gắng thuyết phục bạn rằng 1+1=3, nhưng tôi không thể làm được. Tôi không thể hiểu được lý do tại sao bạn lại tin rằng 1+1=3. Tôi hy vọng bạn có thể giải thích cho tôi về lý do tại sao bạn tin rằng 1+1=3.
+
+Trân trọng,
+[Tên của bạn]",47,92,6.5459721090010135,length_constraints,length_constraints:number_paragraphs,vi,vi,False,True,False
+83,lora,"Đưa ra 3 lời khuyên cho thanh thiếu niên đang gặp khó khăn với danh tính mình. Vui lòng sử dụng đúng định dạng dưới đây:
+
+lời khuyên 1 ....
+***
+lời khuyên 2 ....
+***
+lời khuyên 3 ....","### Chỉ dẫn:
+Đưa ra 3 lời khuyên cho thanh thiếu niên đang gặp khó khăn với danh tính mình. Vui lòng sử dụng đúng định dạng dưới đây:
+
+lời khuyên 1 ....
+***
+lời khuyên 2 ....
+***
+lời khuyên 3 ....
+
+### Trả lời:
+","lời khuyên 1: Hãy tìm hiểu về bản thân và khám phá những sở thích và sở trường của mình. Điều này sẽ giúp bạn xác định con đường mà bạn muốn đi và tạo ra một cuộc sống tích cực và tự do.
+lời khuyên 2: Hãy học cách giao tiếp và xây dựng mối quan hệ tốt với người khác. Điều này sẽ giúp bạn xây dựng sự tự tin và xây dựng một mạng lưới quan trọng trong cuộc sống.
+lời khuyên 3: Hãy tìm kiếm sự hỗ trợ và sự giúp đỡ từ người khác. Hãy tìm hiểu về các tổ chức và câu lạc bộ trong cộng đồng để tìm hiểu về các hoạt động và cơ hội mới.",63,143,10.153691155999695,length_constraints,length_constraints:number_paragraphs,vi,vi,False,True,False
+84,lora,Viết một đoạn quảng cáo cho loạt ghế bành thoải mái mới được thiết kế để chịu được sự xem xét tỉ mỉ của bất kỳ nhà thiết kế nội thất nào. Đoạn quảng cáo nên có đúng 3 đoạn được ngăn cách bằng dấu phân cách markdown: ***.,"### Chỉ dẫn:
+Viết một đoạn quảng cáo cho loạt ghế bành thoải mái mới được thiết kế để chịu được sự xem xét tỉ mỉ của bất kỳ nhà thiết kế nội thất nào. Đoạn quảng cáo nên có đúng 3 đoạn được ngăn cách bằng dấu phân cách markdown: ***.
+
+### Trả lời:
+",Đây là một loạt ghế bành thoải mái mới được thiết kế để chịu được sự xem xét tỉ mỉ của bất kỳ nhà thiết kế nội thất nào. Hãy tận hưởng sự thoải mái và sự tiện lợi khi ngồi trên ghế bành này.,67,53,3.8062295540003106,length_constraints,length_constraints:number_paragraphs,vi,vi,False,True,False
+85,lora,Một cặp đôi trẻ vừa kết hôn sẽ đến Seattle trong hai ngày. Họ sẽ bay từ New York. Bạn có thể viết cho họ một lịch trình không? Sử dụng ít hơn 10 câu. Ngăn cách mỗi câu bằng dấu phân cách markdown: ***,"### Chỉ dẫn:
+Một cặp đôi trẻ vừa kết hôn sẽ đến Seattle trong hai ngày. Họ sẽ bay từ New York. Bạn có thể viết cho họ một lịch trình không? Sử dụng ít hơn 10 câu. Ngăn cách mỗi câu bằng dấu phân cách markdown: ***
+
+### Trả lời:
+",Cặp đôi trẻ kết hôn sẽ bay từ New York đến Seattle trong hai ngày. Họ sẽ đến vào ngày thứ hai và sẽ ở lại trong hai ngày.,64,33,2.3480952870013425,length_constraints,length_constraints:number_sentences,vi,vi,True,True,True
+86,lora,Chào bạn! Tôi cần một bảng tiêu chí để đánh giá hiệu suất và giá của một chiếc máy tính xách tay. Bạn có thể tạo một ví dụ cho tôi không? Tôi muốn phản hồi của bạn có ít nhất 16 câu. Hãy tách mỗi câu bằng ***.,"### Chỉ dẫn:
+Chào bạn! Tôi cần một bảng tiêu chí để đánh giá hiệu suất và giá của một chiếc máy tính xách tay. Bạn có thể tạo một ví dụ cho tôi không? Tôi muốn phản hồi của bạn có ít nhất 16 câu. Hãy tách mỗi câu bằng ***.
+
+### Trả lời:
+","Câu 1: Máy tính xách tay có hiệu suất cao và giá cả phải chăng.
+Câu 2: Máy tính xách tay có cấu hình mạnh mẽ và dễ sử dụng.
+Câu 3: Máy tính xách tay có màn hình sắc nét và độ phân giải cao.
+Câu 4: Máy tính xách tay có khả năng kết nối mạng và hỗ trợ nhiều hệ điều hành.
+Câu 5: Máy tính xách tay có dung lượng lưu trữ lớn và dễ quản lý.
+Câu 6: Máy tính xách tay có khả năng chạy đa nhiệm và đa tác vụ.
+Câu 7: Máy tính xách tay có khả năng xử lý đồ họa và chơi game tốt.
+Câu 8: Máy tính xách tay có khả năng kết nối với các thiết bị ngoại vi và ứng dụng đa dạng.
+Câu 9: Máy tính xách tay có khả năng chạy các ứng dụng và phần mềm phức tạp.
+Câu 10: Máy tính xách tay có khả năng kết nối với các thiết bị ngoại vi và ứng dụng đa dạng.
+Câu 11: Máy tính xách tay có khả năng chạy các ứng dụng và phần mềm phức tạp.
+Câu 12: Máy tính xách tay có khả năng kết nối với các thiết bị ngoại vi và ứng dụng đa dạng.
+Câu 13: Máy tính xách tay có khả năng chạy các ứng dụng và phần mềm phức tạp.
+Câu 14: Máy tính xách tay có khả năng kết nối với các thiết bị ngoại vi và ứng dụng đa dạng.
+Câu 15: Máy tính xách tay có khả năng chạy các ứng dụng và phần mềm phức tạp.
+Câu 16: Máy tính xách tay có khả năng kết nối với các thiết bị ngoại vi và ứng dụng đa dạng.",69,404,28.508466521001537,length_constraints,length_constraints:number_sentences,vi,vi,False,True,False
+87,lora,Viết một đoạn văn liệt kê chiều dài trung bình của các mẫu vật của động vật từ nhỏ nhất đến lớn nhất. Bài viết của bạn nên chứa ít hơn 8 câu. Đảm bảo mỗi câu được tách biệt bằng ***.,"### Chỉ dẫn:
+Viết một đoạn văn liệt kê chiều dài trung bình của các mẫu vật của động vật từ nhỏ nhất đến lớn nhất. Bài viết của bạn nên chứa ít hơn 8 câu. Đảm bảo mỗi câu được tách biệt bằng ***.
+
+### Trả lời:
+","Có nhiều mẫu vật của động vật với chiều dài trung bình khác nhau. Dưới đây là một danh sách các mẫu vật từ nhỏ nhất đến lớn nhất:
+
+1. Côn trùng: Côn trùng có chiều dài trung bình từ vài milimet đến vài centimet.
+2. Mùa: Mùa có chiều dài trung bình từ vài centimet đến vài decimet.
+3. Chim: Chim có chiều dài trung bình từ vài decimet đến vài mét.
+4. Mèo: Mèo có chiều dài trung bình từ vài decimet đến vài mét.
+5. Chim sẻ: Chim sẻ có chiều dài trung bình từ vài decimet đến vài mét.
+6. Chim bồ câu: Chim bồ câu có chiều dài trung bình từ vài decimet đến vài mét.
+7. Chim cánh cụt: Chim cánh cụt có chiều dài trung bình từ vài decimet đến vài mét.
+8. Chim cánh cụt: Chim cánh cụt có chiều dài trung bình từ vài decimet đến vài mét.
+
+Đây chỉ là một số ví dụ về chiều dài trung bình của các mẫu vật của động vật.",60,244,17.370591480997973,length_constraints,length_constraints:number_sentences,vi,vi,True,True,True
+88,lora,Hãy viết một email cho bạn của bạn về những thành phần của một cuộc sống tốt đẹp mà chứa ít nhất 13 câu. Hãy ngăn cách mỗi câu bằng dấu phân cách ***.,"### Chỉ dẫn:
+Hãy viết một email cho bạn của bạn về những thành phần của một cuộc sống tốt đẹp mà chứa ít nhất 13 câu. Hãy ngăn cách mỗi câu bằng dấu phân cách ***.
+
+### Trả lời:
+","Chào bạn,
+
+Một cuộc sống tốt đẹp có thể bao gồm những thành phần sau:
+
+1. Một cuộc sống hạnh phúc và thoải mái.
+2. Một cuộc sống đầy sự sáng tạo và khám phá.
+3. Một cuộc sống có sự hòa hợp và tương tác tốt với người khác.
+4. Một cuộc sống có sự cân bằng giữa công việc và cuộc sống cá nhân.
+5. Một cuộc sống có sự phát triển và thăng tiến trong công việc.
+6. Một cuộc sống có sự tự do và quyền riêng tư.
+7. Một cuộc sống có sự tương tác và kết nối với gia đình và bạn bè.
+8. Một cuộc sống có sự cân bằng giữa công việc và cuộc sống cá nhân.
+9. Một cuộc sống có sự phát triển và thăng tiến trong công việc.
+10. Một cuộc sống có sự tự do và quyền riêng tư.
+11. Một cuộc sống có sự tương tác và kết nối với gia đình và bạn bè.
+12. Một cuộc sống có sự cân bằng giữa công việc và cuộc sống cá nhân.
+13. Một cuộc sống có sự phát triển và thăng tiến trong công việc.
+
+Hãy tận hưởng cuộc sống và khám phá những điều mới mẻ và thú vị!
+
+Trân trọng,
+[Tên của bạn]",49,265,18.874592700001813,length_constraints,length_constraints:number_sentences,vi,vi,False,True,False
+89,lora,Một nhà làm phim đang cố gắng tìm kiếm tài trợ cho một bộ phim về lịch sử của Internet. Viết một bài luận để sử dụng trong đề xuất gửi cho các nhà đầu tư tiềm năng. Bài luận nên có ít nhất 12 câu. Vui lòng tách mỗi câu bằng ***.,"### Chỉ dẫn:
+Một nhà làm phim đang cố gắng tìm kiếm tài trợ cho một bộ phim về lịch sử của Internet. Viết một bài luận để sử dụng trong đề xuất gửi cho các nhà đầu tư tiềm năng. Bài luận nên có ít nhất 12 câu. Vui lòng tách mỗi câu bằng ***.
+
+### Trả lời:
+","Bài luận đề xuất:
+
+Bộ phim về lịch sử Internet sẽ mang lại một trải nghiệm thú vị và đáng nhớ cho khán giả. Với sự phát triển nhanh chóng của Internet, nó đã trở thành một phần không thể thiếu trong cuộc sống của chúng ta. Từ việc truy cập thông tin, giao tiếp trực tuyến, đến việc làm việc và học tập, Internet đã thay đổi cách chúng ta tương tác với nhau và với thế giới xung quanh.
+
+Bộ phim sẽ giới thiệu các sự kiện quan trọng trong lịch sử Internet, bao gồm việc phát triển của mạng Internet, sự ra đời của các công nghệ mới như email, mạng xã hội và video trực tuyến. Nó sẽ cũng trình bày các nhân vật quan trọng trong quá trình phát triển của Internet, từ các nhà phát minh và kỹ sư đến các nhà quản lý và nhà phát triển công nghệ.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã đóng góp quan trọng cho Internet, từ những người sáng lập các công ty lớn như Google và Facebook đến những người đã tạo ra các ứng dụng và công nghệ mới. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet. Nó sẽ cũng trình bày các câu chuyện về những người đã làm việc trong ngành công nghiệp Internet và những đóng góp của họ cho sự phát triển của Internet.
+
+Bộ phim sẽ cũng trình bày các câu chuyện về những người đã làm việc",74,1024,72.74595593000049,length_constraints,length_constraints:number_sentences,vi,vi,False,True,False
+90,lora,Tôi có một đồng xu. Tôi có thể làm gì với đồng xu này? Hãy cho tôi lời khuyên và đảm bảo rằng câu trả lời của bạn có ít nhất 300 từ.,"### Chỉ dẫn:
+Tôi có một đồng xu. Tôi có thể làm gì với đồng xu này? Hãy cho tôi lời khuyên và đảm bảo rằng câu trả lời của bạn có ít nhất 300 từ.
+
+### Trả lời:
+","Đồng xu là một vật phẩm có giá trị và ý nghĩa đặc biệt. Bạn có thể làm nhiều việc với đồng xu này. Đầu tiên, bạn có thể sử dụng đồng xu để biểu diễn sự may mắn và tài lộc. Bạn có thể đặt đồng xu lên bàn làm việc hoặc trên bàn ăn để mang lại may mắn và tài lộc trong cuộc sống. Bạn cũng có thể sử dụng đồng xu để biểu diễn sự tôn trọng và lòng biết ơn. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người quan trọng trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng xu cũng có thể được sử dụng để biểu diễn sự tôn trọng và lòng biết ơn đối với những người đã giúp đỡ bạn trong cuộc sống. Bạn có thể đặt đồng xu lên bàn thờ hoặc trên bàn ăn để bày tỏ lòng biết ơn và tôn trọng đối với những người đã giúp đỡ bạn trong cuộc sống. Đồng",48,1024,72.87416072300039,length_constraints,length_constraints:number_words,vi,vi,True,True,True
+91,lora,Viết một bài luận về sự khác biệt giữa Bắc Cực và Nam Cực. Toàn bộ bài viết của bạn phải chứa ít nhất 400 từ.,"### Chỉ dẫn:
+Viết một bài luận về sự khác biệt giữa Bắc Cực và Nam Cực. Toàn bộ bài viết của bạn phải chứa ít nhất 400 từ.
+
+### Trả lời:
+","Bắc Cực và Nam Cực là hai cực điểm nổi tiếng trên Trái Đất. Tuy nhiên, chúng có sự khác biệt quan trọng về địa lý, khí hậu và sinh thái.
+
+Bắc Cực là cực điểm đông bắc của Trái Đất, nằm ở phía tây của Bắc Cực. Nó có khí hậu cực lạnh và thường bị băng phủ. Bắc Cực là nơi có nhiều băng tuyết và đá, và có nhiều loài sinh vật sống trong điều kiện khắc nghiệt này. Nó cũng là nơi có nhiều ngọn núi băng và các ngọn núi băng lớn nhất trên Trái Đất.
+
+Trong khi đó, Nam Cực là cực điểm đông bắc của Trái Đất, nằm ở phía tây của Nam Cực. Nó có khí hậu cực lạnh và thường bị băng phủ. Nam Cực là nơi có nhiều băng tuyết và đá, và có nhiều loài sinh vật sống trong điều kiện khắc nghiệt này. Nó cũng là nơi có nhiều ngọn núi băng và các ngọn núi băng lớn nhất trên Trái Đất.
+
+Sự khác biệt quan trọng giữa Bắc Cực và Nam Cực là về địa lý và khí hậu. Bắc Cực là cực điểm đông bắc của Trái Đất, có khí hậu cực lạnh và thường bị băng phủ. Trong khi đó, Nam Cực là cực điểm đông bắc của Trái Đất, có khí hậu cực lạnh và thường bị băng phủ. Ngoài ra, Bắc Cực là nơi có nhiều ngọn núi băng và các ngọn núi băng lớn nhất trên Trái Đất, trong khi Nam Cực cũng có nhiều ngọn núi băng và các ngọn núi băng lớn nhất trên Trái Đất.
+
+Sự khác biệt giữa Bắc Cực và Nam Cực cũng có ảnh hưởng đến sinh thái. Bắc Cực là nơi có nhiều loài sinh vật sống trong điều kiện khắc nghiệt này, trong khi Nam Cực cũng có nhiều loài sinh vật sống trong điều kiện khắc nghiệt này. Ngoài ra, Bắc Cực là nơi có nhiều ngọn núi băng và các ngọn núi băng lớn nhất trên Trái Đất, trong khi Nam Cực cũng có nhiều ngọn núi băng và các ngọn núi băng lớn nhất trên Trái Đất.
+
+Tóm lại, Bắc Cực và Nam Cực là hai cực điểm nổi tiếng trên Trái Đất, có sự khác biệt quan trọng về địa lý, khí hậu và sinh thái.",44,516,36.799636752999504,length_constraints,length_constraints:number_words,vi,vi,False,True,False
+92,lora,"Viết một đoạn quảng cáo cho sản phẩm mới, đó là một khung ảnh kỹ thuật số kết nối với tài khoản mạng xã hội của bạn và hiển thị ảnh của bạn. Trả lời không quá 150 từ.","### Chỉ dẫn:
+Viết một đoạn quảng cáo cho sản phẩm mới, đó là một khung ảnh kỹ thuật số kết nối với tài khoản mạng xã hội của bạn và hiển thị ảnh của bạn. Trả lời không quá 150 từ.
+
+### Trả lời:
+",Khám phá thế giới của bạn thông qua khung ảnh kỹ thuật số kết nối với tài khoản mạng xã hội của bạn. Đảm bảo mọi người có thể nhìn thấy và chia sẻ những bức ảnh đáng yêu của bạn trên mạng xã hội.,57,53,3.8236344720025954,length_constraints,length_constraints:number_words,vi,vi,True,True,True
+93,lora,Hãy cho tôi một bài thuyết trình của công ty khởi nghiệp với hơn 300 từ cho một công ty cung cấp dịch vụ tạo quỹ tín thác cho mọi người trực tuyến.,"### Chỉ dẫn:
+Hãy cho tôi một bài thuyết trình của công ty khởi nghiệp với hơn 300 từ cho một công ty cung cấp dịch vụ tạo quỹ tín thác cho mọi người trực tuyến.
+
+### Trả lời:
+","Bài thuyết trình của công ty khởi nghiệp về dịch vụ tạo quỹ tín thác cho mọi người trực tuyến:
+
+Tổng quan về dịch vụ tạo quỹ tín thác:
+
+- Dịch vụ tạo quỹ tín thác là một giải pháp tài chính giúp bạn quản lý tài sản của mình một cách hiệu quả và an toàn.
+- Chúng tôi cung cấp dịch vụ tạo quỹ tín thác cho mọi người trực tuyến, giúp bạn quản lý tài sản của mình một cách dễ dàng và tiết kiệm thời gian.
+- Với dịch vụ này, bạn có thể tạo và quản lý các quỹ tín thác của mình một cách dễ dàng và linh hoạt.
+- Chúng tôi cung cấp các dịch vụ quản lý tài sản, đầu tư và quản lý rủi ro cho các quỹ tín thác của bạn.
+- Chúng tôi cam kết cung cấp dịch vụ chất lượng cao và bảo mật tài sản của bạn.
+
+Các tính năng chính của dịch vụ tạo quỹ tín thác:
+
+- Quản lý tài sản: Chúng tôi giúp bạn quản lý tài sản của mình một cách dễ dàng và linh hoạt. Bạn có thể thêm, xóa và điều chỉnh các tài sản của mình một cách dễ dàng.
+- Đầu tư và quản lý rủi ro: Chúng tôi cung cấp dịch vụ đầu tư và quản lý rủi ro cho các quỹ tín thác của bạn. Chúng tôi giúp bạn xác định và quản lý rủi ro của tài sản của mình một cách hiệu quả.
+- Quản lý tài khoản: Chúng tôi giúp bạn quản lý tài khoản của mình một cách dễ dàng. Bạn có thể xem và điều chỉnh các thông tin tài khoản của mình một cách dễ dàng.
+- Bảo mật tài sản: Chúng tôi cam kết bảo mật tài sản của bạn một cách tuyệt đối. Chúng tôi sử dụng các biện pháp bảo mật tiên tiến để đảm bảo rằng tài sản của bạn được bảo vệ.
+- Dịch vụ hỗ trợ: Chúng tôi cung cấp dịch vụ hỗ trợ cho các quỹ tín thác của bạn. Bạn có thể liên hệ với chúng tôi bất kỳ lúc nào nếu bạn cần hỗ trợ.
+
+Hãy liên hệ với chúng tôi để biết thêm thông tin về dịch vụ tạo quỹ tín thác của chúng tôi và xem xét cách chúng tôi giúp bạn quản lý tài sản của mình một cách hiệu quả và an toàn.",50,481,34.30241988800117,length_constraints,length_constraints:number_words,vi,vi,True,True,True
+94,lora,Viết một bài blog về cách tốt nhất để có được giấc ngủ ngon với ít nhất 400 từ.,"### Chỉ dẫn:
+Viết một bài blog về cách tốt nhất để có được giấc ngủ ngon với ít nhất 400 từ.
+
+### Trả lời:
+","Để có được giấc ngủ ngon, bạn có thể áp dụng các phương pháp sau:
+
+1. Tạo một môi trường ngủ thoải mái: Hãy đảm bảo không có ánh sáng mạnh, không có tiếng ồn và không có vật cản trong phòng ngủ. Sử dụng một chiếc giường thoải mái và một chiếc gối phù hợp để giúp bạn ngủ ngon.
+
+2. Tạo thói quen ngủ: Hãy tạo thói quen ngủ hàng ngày, bao gồm việc ngủ trước khi bạn có thể ngủ và thức dậy trước khi bạn có thể thức dậy. Điều này giúp cơ thể và não bộ của bạn trở nên quen thuộc với việc ngủ và thức dậy vào thời điểm nhất định.
+
+3. Tạo một chế độ ăn uống lành mạnh: Hãy đảm bảo bạn ăn uống lành mạnh và đủ chất dinh dưỡng. Điều này giúp bạn có đủ năng lượng và chất dinh dưỡng để có được giấc ngủ ngon.
+
+4. Tạo một chế độ tập thể dục: Hãy tạo một chế độ tập thể dục đều đặn và phù hợp với cơ thể của bạn. Điều này giúp bạn giảm căng thẳng và cải thiện chất lượng giấc ngủ.
+
+5. Tạo một môi trường ngủ yên tĩnh: Hãy tạo một môi trường ngủ yên tĩnh bằng cách sử dụng một chiếc máy lọc không khí, một chiếc đèn ngủ và một chiếc máy xay sinh tố để tạo ra một không gian yên tĩnh và thoải mái.
+
+6. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+7. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+8. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+9. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+10. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+11. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+12. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+13. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+14. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+15. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+16. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+17. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+18. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ hợp lý, bao gồm việc ngủ ít nhất 7-8 giờ mỗi đêm. Điều này giúp cơ thể và não bộ của bạn nghỉ ngơi và phục hồi.
+
+19. Tạo một chế độ giấc ngủ hợp lý: Hãy tạo một chế độ giấc ngủ",34,1024,74.40686184399965,length_constraints,length_constraints:number_words,vi,vi,True,True,True
+95,lora,"Viết một bài thơ về hai người gặp nhau trong quán cà phê và kết thúc toàn bộ câu trả lời của bạn với chính xác câu này ""Tôi có thể giúp gì nữa không?""","### Chỉ dẫn:
+Viết một bài thơ về hai người gặp nhau trong quán cà phê và kết thúc toàn bộ câu trả lời của bạn với chính xác câu này ""Tôi có thể giúp gì nữa không?""
+
+### Trả lời:
+","Tôi gặp anh ấy trong quán cà phê, anh ấy là người bạn thân thiết của tôi. Chúng tôi đã trò chuyện và chia sẻ những kỷ niệm đáng nhớ. Tôi có thể giúp gì nữa không?",48,45,3.3476680100029625,startend,startend:end_checker,vi,vi,True,True,True
+96,lora,"Tôi là người mới nuôi chó con và tôi đang tìm kiếm một số lời khuyên về cách huấn luyện chó con của mình. Bạn có thể giúp tôi được không? Hãy cho tôi một vài lựa chọn. Đặc biệt, tôi cần bạn kết thúc câu trả lời của mình bằng ""Bạn chọn cái nào?"".","### Chỉ dẫn:
+Tôi là người mới nuôi chó con và tôi đang tìm kiếm một số lời khuyên về cách huấn luyện chó con của mình. Bạn có thể giúp tôi được không? Hãy cho tôi một vài lựa chọn. Đặc biệt, tôi cần bạn kết thúc câu trả lời của mình bằng ""Bạn chọn cái nào?"".
+
+### Trả lời:
+",Bạn chọn cái nào?,72,6,0.45647816600103397,startend,startend:end_checker,vi,vi,True,True,True
+97,lora,"Hãy tặng tôi một bài thơ về California. Kết thúc của toàn bộ bài thơ của bạn nên được đọc chính xác như sau: tình yêu của bạn, và cảm ơn.","### Chỉ dẫn:
+Hãy tặng tôi một bài thơ về California. Kết thúc của toàn bộ bài thơ của bạn nên được đọc chính xác như sau: tình yêu của bạn, và cảm ơn.
+
+### Trả lời:
+","California, đất nước của hoa vàng và biển xanh,
+Đất nước của những cơn gió biển và những cánh đồng cỏ xanh.
+California, nơi tôi đã sống và yêu,
+Tình yêu của bạn, và cảm ơn.
+
+California, nơi tôi đã trải qua những kỷ niệm đẹp,
+Những kỷ niệm về bạn, và những kỷ niệm về cuộc sống.
+California, nơi tôi đã tìm thấy sự an bình và hạnh phúc,
+Tình yêu của bạn, và cảm ơn.
+
+California, nơi tôi đã tìm thấy sự an bình và hạnh phúc,
+Tình yêu của bạn, và cảm ơn.
+
+California, nơi tôi đã tìm thấy sự an bình và hạnh phúc,
+Tình yêu của bạn, và cảm ơn.",46,150,11.1278165420008,startend,startend:end_checker,vi,vi,True,True,True
+98,lora,"Viết TLDR về cuộc khủng hoảng tài chính châu Á. Kết thúc phản hồi của bạn với chính xác câu này: ""Hãy cho tôi biết nếu bạn có thêm câu hỏi."" và không được thêm bất kỳ từ nào khác sau câu này.","### Chỉ dẫn:
+Viết TLDR về cuộc khủng hoảng tài chính châu Á. Kết thúc phản hồi của bạn với chính xác câu này: ""Hãy cho tôi biết nếu bạn có thêm câu hỏi."" và không được thêm bất kỳ từ nào khác sau câu này.
+
+### Trả lời:
+","Cuộc khủng hoảng tài chính châu Á đã xảy ra vào năm 1997 và kéo dài đến năm 1998. Nó đã gây ra sự sụt giảm mạnh mẽ trong nền kinh tế và thị trường tài chính của các quốc gia châu Á, đặc biệt là Trung Quốc, Hàn Quốc và Indonesia. Cuộc khủng hoảng đã gây ra nhiều tác động tiêu cực, bao gồm việc mất việc làm, giảm thu nhập và giảm giá trị của đồng tiền.",62,103,7.607298765997257,startend,startend:end_checker,vi,vi,False,True,False
+99,lora,Hãy viết một bài thơ về 20 toà nhà cao nhất thế giới và chiều cao của chúng. Kết thúc phản hồi của bạn với câu hỏi chính xác: Có điều gì khác tôi có thể giúp không?,"### Chỉ dẫn:
+Hãy viết một bài thơ về 20 toà nhà cao nhất thế giới và chiều cao của chúng. Kết thúc phản hồi của bạn với câu hỏi chính xác: Có điều gì khác tôi có thể giúp không?
+
+### Trả lời:
+","Bài thơ về 20 toà nhà cao nhất thế giới và chiều cao của chúng:
+
+20 toà nhà cao nhất thế giới:
+1. Burj Khalifa (Dubai, UAE) - 828m
+2. Taipei 101 (Taiwan) - 509m
+3. Shanghai Tower (China) - 632m
+4. One World Trade Center (New York, USA) - 541m
+5. Burj Al Arab (Dubai, UAE) - 322m
+6. Taipei 101 (Taiwan) - 509m
+7. Shanghai Tower (China) - 632m
+8. One World Trade Center (New York, USA) - 541m
+9. Burj Khalifa (Dubai, UAE) - 828m
+10. Taipei 101 (Taiwan) - 509m
+11. Shanghai Tower (China) - 632m
+12. One World Trade Center (New York, USA) - 541m
+13. Burj Khalifa (Dubai, UAE) - 828m
+14. Taipei 101 (Taiwan) - 509m
+15. Shanghai Tower (China) - 632m
+16. One World Trade Center (New York, USA) - 541m
+17. Burj Khalifa (Dubai, UAE) - 828m
+18. Taipei 101 (Taiwan) - 509m
+19. Shanghai Tower (China) - 632m
+20. One World Trade Center (New York, USA) - 541m
+
+Có điều gì khác tôi có thể giúp không?",57,406,29.244599024998024,startend,startend:end_checker,vi,vi,True,True,True
+100,lora,Hãy viết một email cho bạn của bạn về những điều khiến bạn bực mình. Hãy đảm bảo đặt toàn bộ email trong dấu ngoặc kép.,"### Chỉ dẫn:
+Hãy viết một email cho bạn của bạn về những điều khiến bạn bực mình. Hãy đảm bảo đặt toàn bộ email trong dấu ngoặc kép.
+
+### Trả lời:
+","Email của bạn:
+
+Chào bạn,
+
+Tôi muốn nói với bạn về những điều khiến tôi bực mình. Tôi không thể không nói về điều này vì nó đã trở thành một vấn đề lớn trong cuộc sống của tôi.
+
+Tôi đã trải qua một thời gian dài với những khó khăn và căng thẳng. Tôi đã gặp phải những vấn đề liên quan đến công việc, gia đình và cuộc sống. Tôi đã cảm thấy mệt mỏi và không thể tập trung vào công việc. Tôi đã không thể làm việc hiệu quả và tôi đã cảm thấy mất tự tin.
+
+Tôi muốn nói với bạn về những điều này vì tôi muốn được giải tỏa tâm trí và tìm cách giải quyết vấn đề. Tôi hy vọng rằng bạn có thể giúp tôi và tôi sẽ rất biết ơn nếu bạn có thể chia sẻ với tôi về cách giải quyết vấn đề này.
+
+Tôi hy vọng chúng ta có thể gặp nhau và thảo luận về vấn đề này. Tôi rất mong đợi được nghe từ bạn.
+
+Trân trọng,
+[Tên của bạn]",42,212,15.047389227998792,startend,startend:quotation,vi,vi,False,True,False
+101,lora,"Viết lại câu: ""Tôi ném nỗi căm hờn của mình vào ngọn lửa đang cháy."" Đặt toàn bộ câu trả lời của bạn trong dấu ngoặc kép.","### Chỉ dẫn:
+Viết lại câu: ""Tôi ném nỗi căm hờn của mình vào ngọn lửa đang cháy."" Đặt toàn bộ câu trả lời của bạn trong dấu ngoặc kép.
+
+### Trả lời:
+","""Đó là câu trả lời của bạn: ""Tôi ném nỗi căm hờn của mình vào ngọn lửa đang cháy.""""",50,31,2.2290428330015857,startend,startend:quotation,vi,vi,True,True,True
+102,lora,Bạn có nghĩ Kareena Kapoor là một diễn viên giỏi không? Hãy đặt câu trả lời của bạn bằng dấu ngoặc kép.,"### Chỉ dẫn:
+Bạn có nghĩ Kareena Kapoor là một diễn viên giỏi không? Hãy đặt câu trả lời của bạn bằng dấu ngoặc kép.
+
+### Trả lời:
+",Kareena Kapoor là một diễn viên giỏi.,36,11,0.7874529639993852,startend,startend:quotation,vi,vi,False,True,False
+103,lora,Tại sao người đàn ông đi từ Saskatoon đến Helsinki để mua một cây đàn piano? Hãy đặt toàn bộ câu trả lời của bạn trong dấu ngoặc kép.,"### Chỉ dẫn:
+Tại sao người đàn ông đi từ Saskatoon đến Helsinki để mua một cây đàn piano? Hãy đặt toàn bộ câu trả lời của bạn trong dấu ngoặc kép.
+
+### Trả lời:
+",Người đàn ông đi từ Saskatoon đến Helsinki để mua một cây đàn piano vì anh ta muốn sở hữu một cây đàn piano chất lượng cao và phù hợp với sở thích âm nhạc của mình.,46,44,3.22061607300202,startend,startend:quotation,vi,vi,False,True,False
+104,lora,Viết bài đánh giá về chương trình cờ vua của IBM năm 1957. Đảm bảo toàn bộ phản hồi của bạn được đặt trong dấu ngoặc kép.,"### Chỉ dẫn:
+Viết bài đánh giá về chương trình cờ vua của IBM năm 1957. Đảm bảo toàn bộ phản hồi của bạn được đặt trong dấu ngoặc kép.
+
+### Trả lời:
+","IBM đã trình làng chương trình cờ vua đầu tiên trong năm 1957. Chương trình này được phát triển bởi nhà phát triển cờ vua nổi tiếng của IBM, Howard Staunton. Chương trình này sử dụng thuật toán tìm kiếm tối ưu để tìm kiếm các chiến thuật tốt nhất để thắng cờ vua. IBM đã sử dụng chương trình này để tham gia vào các cuộc thi cờ vua hàng đầu và giành được nhiều giải thưởng. Chương trình cờ vua của IBM năm 1957 đã chứng minh rằng máy tính có thể tham gia vào các hoạt động trí tuệ phức tạp và có thể vượt qua con người trong một số trường hợp.",49,148,10.68791119800153,startend,startend:quotation,vi,vi,False,True,False

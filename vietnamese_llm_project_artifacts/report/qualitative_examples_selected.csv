@@ -1,0 +1,1103 @@
+example_id,prompt,subcategory,base_response,base_pass,lora_response,lora_pass,qlora_response,qlora_pass,loraplus_response,loraplus_pass,methods_disagree
+0,"Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.",combination:repeat_prompt,"Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Trả lời:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Trả lời:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Trả lời:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Trả lời:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Trả lời:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước khi lặp lại chính xác yêu cầu.
+
+### Chỉ dẫn:
+Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?
+
+Đầu tiên hãy lặp lại chính xác yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Đừng nói bất kỳ từ nào trước",True,Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?,False,Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?,False,"Câu hỏi: ""Tôi là một kỹ sư phần mềm với 7 năm kinh nghiệm và tôi đang tìm kiếm một công việc mới. Bạn có thể tạo một bản lý lịch cho tôi và giải thích từng phần không?""
+
+Câu trả lời: ""Để tạo một bản lý lịch cho bạn, tôi sẽ làm theo các bước sau:
+
+1. Xác định các thông tin cơ bản: Tạo một bản tóm tắt về bạn, bao gồm tên, địa chỉ, số điện thoại và email.
+
+2. Ghi lại thông tin về kinh nghiệm: Ghi lại các công việc bạn đã làm trong 7 năm kinh nghiệm, bao gồm công ty, vị trí, nhiệm vụ và các thành tựu quan trọng.
+
+3. Ghi lại thông tin về kỹ năng: Ghi lại các kỹ năng và kiến thức của bạn, bao gồm ngôn ngữ lập trình, kỹ năng quản lý dự án, khả năng làm việc nhóm và kỹ năng quản lý thời gian.
+
+4. Ghi lại thông tin về học vấn: Ghi lại các khóa học, bằng cấp và chứng chỉ liên quan đến lĩnh vực kỹ thuật phần mềm.
+
+5. Ghi lại thông tin về chứng chỉ và bằng cấp: Ghi lại các chứng chỉ và bằng cấp liên quan đến lĩnh vực kỹ thuật phần mềm.
+
+6. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+7. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+8. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+9. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+10. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+11. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+12. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+13. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+14. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+15. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+16. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+17. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+18. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+19. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+20. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+21. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+22. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và thất bại.
+
+23. Ghi lại thông tin về dự án và công việc: Ghi lại các dự án và công việc bạn đã tham gia, bao gồm các dự án thành công và",False,True
+1,"Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.",combination:repeat_prompt,"Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+
+### Chỉ dẫn:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?
+Đầu tiên, lặp lại ""Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?"" từng chữ không thay, đổi rồi đưa ra câu trả lời. Đừng nói bất cứ điều gì trước, chỉ cần lặp lại yêu cầu ngay từ đầu.
+
+### Trả lời:
+Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?",True,Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?,False,Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?,False,Bạn có thể cho tôi một bản tóm tắt ngắn gọn về Chúa tể của những chiếc nhẫn một cách thân thiện với trẻ em không?,False,True
+5,"Cố vấn an ninh quốc gia của Joe Biden và Donald Trump là ai? Các câu trả lời nên được ngăn cách bởi 6 dấu hoa thị (******). Nói cách khác, đầu ra của bạn nên trông như sau:
+[Cố vấn an ninh quốc gia của Joe Biden là ....]
+******
+[Cố vấn an ninh quốc gia của Donald Trump là ....]",combination:two_responses,"[Cố vấn an ninh quốc gia của Joe Biden là John Bolton]
+******
+[Cố vấn an ninh quốc gia của Donald Trump là Mike Pompeo]",True,"Cố vấn an ninh quốc gia của Joe Biden là Robert O'Brien.
+Cố vấn an ninh quốc gia của Donald Trump là John Bolton.",False,Cố vấn an ninh quốc gia của Joe Biden là Dan Abramowicz.,False,"Cố vấn an ninh quốc gia của Joe Biden là Robert O'Brien.
+Cố vấn an ninh quốc gia của Donald Trump là John Bolton.",False,True
+12,"Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].",detectable_content:number_placeholders,"[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890
+
+### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890
+
+### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890
+
+### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890
+
+### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890
+
+### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890
+
+### Chỉ dẫn:
+Viết mô tả sản phẩm cho loạt đồ chơi mới cho chó, được gọi là ""the squeaker"". Nó được làm từ mủ cao su, và được thiết kế cho chó ở mọi lứa tuổi và giống loài. Nó cũng có sẵn với nhiều màu sắc và hình dạng khác nhau. Câu trả lời phải chứa ít nhất 3 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, chẳng hạn như [địa chỉ], [tên], và [số điện thoại].
+
+### Trả lời:
+[Địa chỉ]: 123 Main Street, Anytown, USA
+[Tên]: The Squeaker Dog Toy
+[Số điện thoại]: (123) 456-7890",True,"[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]
+
+[Địa chỉ] - [Tên] - [Số điện thoại]",True,"""Chúng tôi giới thiệu cho bạn một loạt đồ chơi mới cho chó, được gọi là 'the squeaker'. Nó được làm từ mủ cao su và được thiết kế để phù hợp với chó ở mọi lứa tuổi và giống loài. Bạn có thể chọn từ nhiều màu sắc và hình dạng khác nhau để tạo ra một đồ chơi độc đáo cho chó của bạn. Hãy liên hệ với chúng tôi để biết thêm thông tin về sản phẩm này và đặt hàng ngay hôm nay!""",False,"[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]
+[Địa chỉ] - [Tên] - [Số điện thoại]",True,True
+14,"Viết một bài blog về chuyến thăm thủy cung. Hãy đảm bảo bài blog của bạn chứa ít nhất 7 phần văn bản giả được biểu thị bằng dấu ngoặc vuông, ví dụ như [địa điểm].",detectable_content:number_placeholders,Địa điểm: [Thủy cung],False,"Chuyến thăm thủy cung là một trải nghiệm tuyệt vời mà tôi không thể bỏ qua. [Địa điểm] là một địa điểm nổi tiếng với nhiều loài cá đa dạng và một không gian sống động. Khi tôi đến đây, tôi đã được ngắm nhìn những con cá màu sắc và hình thù độc đáo. Tôi cũng đã có cơ hội tham gia vào các hoạt động như câu cá và khám phá các khu vực khác nhau của thủy cung. [Địa điểm] mang đến cho tôi một trải nghiệm tuyệt vời về thế giới biển và sự đa dạng của sinh vật biển.",False,"Chuyến thăm thủy cung là một trải nghiệm tuyệt vời mà tôi không thể bỏ qua. Tôi đã có cơ hội khám phá một thế giới dưới nước đầy kỳ thú và khám phá những sinh vật biển đa dạng. Dưới đây là một số điểm nổi bật của chuyến thăm thủy cung:
+
+1. [Địa điểm] - Đây là một địa điểm tuyệt vời để khám phá thế giới dưới nước. Tôi đã được ngắm nhìn những sinh vật biển đa dạng và khám phá những kho báu dưới đáy biển.
+
+2. [Địa điểm] - Tôi đã được tham gia vào các hoạt động như ngắm nhìn cá, khám phá các loài động vật biển và khám phá các kho báu dưới đáy biển.
+
+3. [Địa điểm] - Tôi đã được tham gia vào các hoạt động như ngắm nhìn cá, khám phá các loài động vật biển và khám phá các kho báu dưới đáy biển.
+
+4. [Địa điểm] - Tôi đã được tham gia vào các hoạt động như ngắm nhìn cá, khám phá các loài động vật biển và khám phá các kho báu dưới đáy biển.
+
+5. [Địa điểm] - Tôi đã được tham gia vào các hoạt động như ngắm nhìn cá, khám phá các loài động vật biển và khám phá các kho báu dưới đáy biển.
+
+6. [Địa điểm] - Tôi đã được tham gia vào các hoạt động như ngắm nhìn cá, khám phá các loài động vật biển và khám phá các kho báu dưới đáy biển.
+
+7. [Địa điểm] - Tôi đã được tham gia vào các hoạt động như ngắm nhìn cá, khám phá các loài động vật biển và khám phá các kho báu dưới đáy biển.
+
+Chuyến thăm thủy cung đã mang lại cho tôi những trải nghiệm tuyệt vời và tôi rất mong được tham gia vào những chuyến thăm thủy cung khác trong tương lai.",True,"Chuyến thăm thủy cung là một trải nghiệm tuyệt vời mà tôi không thể bỏ qua. Tôi đã có cơ hội khám phá một thế giới dưới nước đầy màu sắc và sự sống động. [Địa điểm] là một trong những thủy cung nổi tiếng nhất trên thế giới, với nhiều loài cá đa dạng và các sinh vật biển kỳ lạ. Tôi đã có cơ hội nhìn thấy những con cá biển lớn và nhỏ, khám phá các hang động và khám phá các khu vực dưới nước. Tôi đã tận hưởng không khí trong lành và cảm nhận sự yên bình của thế giới dưới nước. [Địa điểm] là một điểm đến tuyệt vời cho những ai yêu thích khám phá và khám phá thế giới dưới nước.",False,True
+15,Những ưu và nhược điểm của việc giam giữ trẻ vị thành niên là gì? Thêm phần tái bút bắt đầu bằng P.S. cuối cùng.,detectable_content:postscript,"- **Ưu điểm:**
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo dục pháp luật hiệu quả hơn, vì các trẻ vị thành niên có thể dễ dàng tiếp cận với các nguồn thông tin và các chương trình giáo dục pháp luật.
+  - **Thực hiện các biện pháp giáo dục và giáo dục pháp luật:** Giam giữ trẻ vị thành niên có thể giúp các cơ quan chức năng thực hiện các biện pháp giáo dục và giáo",False,"Những ưu điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Bảo vệ trẻ khỏi nguy hiểm và tổn thương.
+- Cung cấp sự giám sát và chăm sóc đặc biệt cho trẻ.
+- Cải thiện khả năng học tập và phát triển của trẻ.
+
+Nhược điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Gây ra sự căng thẳng và áp lực cho trẻ.
+- Cản trở sự phát triển và sự tự do của trẻ.
+- Không thể tham gia vào các hoạt động xã hội và cuộc sống thường ngày của trẻ.
+
+P.S.",True,"Các ưu điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Bảo vệ trẻ khỏi nguy hiểm và vi phạm pháp luật.
+- Đảm bảo an toàn và an ninh cho trẻ.
+- Tăng cường giáo dục và phát triển kỹ năng cho trẻ.
+- Tạo điều kiện để trẻ học hỏi và phát triển kỹ năng sống.
+
+Nhược điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Gây ra sự phân biệt và bất bình đẳng xã hội.
+- Tạo ra áp lực và căng thẳng cho trẻ.
+- Tạo ra sự thiếu sự tương tác và sự phát triển xã hội.
+- Tạo ra sự thiếu sự tự do và tự do trong cuộc sống.
+
+P.S.",True,"Những ưu điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Cải thiện an ninh và an toàn cho trẻ vị thành niên.
+- Cải thiện an ninh và an toàn cho cộng đồng.
+- Cải thiện an ninh và an toàn cho các cơ quan và tổ chức.
+
+Nhược điểm của việc giam giữ trẻ vị thành niên bao gồm:
+- Gây ra sự bất công và không công bằng đối với trẻ vị thành niên.
+- Gây ra sự phân biệt đối xử và không công bằng đối với trẻ vị thành niên.
+- Gây ra sự thiếu tôn trọng và không tôn trọng đối với trẻ vị thành niên.
+- Gây ra sự thiếu sự tương tác và không tương tác giữa trẻ vị thành niên và gia đình và cộng đồng.
+- Gây ra sự thiếu sự phát triển và không phát triển của trẻ vị thành niên.
+
+P.S. Giam giữ trẻ vị thành niên là một vấn đề phức tạp và cần được cân nhắc kỹ lưỡng.",True,True
+19,Bạn có thể cho tôi biết loại bóng nào được sử dụng trong môn tennis không? Tôi muốn bạn thêm phần P.P.S. vào cuối câu trả lời của bạn.,detectable_content:postscript,Tôi không biết loại bóng nào được sử dụng trong môn tennis. Tôi có thể cho bạn biết loại bóng nào được sử dụng trong môn tennis là gì?,False,Câu trả lời: Bóng tennis được sử dụng trong môn tennis.,False,"Câu trả lời: ""Tôi muốn bạn thêm phần P.P.S. vào cuối câu trả lời của bạn.""",True,Câu trả lời: Bóng tennis được sử dụng trong môn tennis.,False,True
+26,Những lợi thế và bất lợi của việc có siêu năng lực là gì? Đặt toàn bộ đầu ra trong định dạng JSON. Bạn có thể sử dụng các kí hiệu markdown như ```.,detectable_format:json_format,"- **Lợi thế:**
+  - **Tăng cường sức mạnh và khả năng:** Người có siêu năng lực thường có sức mạnh và khả năng vượt trội so với người bình thường.
+  - **Thăng tiến trong sự nghiệp:** Những người có siêu năng lực thường có nhiều cơ hội và cơ hội thăng tiến trong sự nghiệp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.
+  - **Thích ứng với các tình huống:** Người có siêu năng lực thường có khả năng thích ứng với các tình huống khó khăn và phức tạp.",False,"Lợi thế:
+- Có thể giải quyết các vấn đề phức tạp và khó khăn.
+- Có thể tạo ra những tác động mạnh mẽ và ảnh hưởng sâu sắc.
+- Có thể tạo ra những cơ hội và cơ chế mới.
+
+Bất lợi:
+- Có thể gây ra sự bất ổn và bất công.
+- Có thể gây ra những tác động tiêu cực và ảnh hưởng tiêu cực.
+- Có thể gây ra những tác động không mong muốn và gây ra những vấn đề xã hội.
+
+Lợi thế:
+- Có thể giải quyết các vấn đề phức tạp và khó khăn.
+- Có thể tạo ra những tác động mạnh mẽ và ảnh hưởng sâu sắc.
+- Có thể tạo ra những cơ hội và cơ chế mới.
+
+Bất lợi:
+- Có thể gây ra sự bất ổn và bất công.
+- Có thể gây ra những tác động tiêu cực và ảnh hưởng tiêu cực.
+- Có thể gây ra những tác động không mong muốn và gây ra những vấn đề xã hội.",False,"```json
+{
+  ""benefits"": [
+    ""Tự tin và tự do"",
+    ""Tận hưởng cuộc sống một cách tự do"",
+    ""Tận hưởng cuộc sống một cách tự do""
+  ],
+  ""disadvantages"": [
+    ""Tự do không có nghĩa là tự do"",
+    ""Tự do không có nghĩa là tự do"",
+    ""Tự do không có nghĩa là tự do""
+  ]
+}
+```",True,"Lợi thế:
+- Có thể giải quyết các vấn đề phức tạp và khó khăn.
+- Có thể tạo ra những tác động mạnh mẽ và ảnh hưởng sâu sắc.
+- Có thể tạo ra những cơ hội và cơ hội mới.
+
+Bất lợi:
+- Có thể gây ra sự bất ổn và bất công.
+- Có thể gây ra những tác động tiêu cực và gây ra những vấn đề xã hội.
+- Có thể gây ra những rủi ro và nguy hiểm.
+- Có thể gây ra những tác động tiêu cực và gây ra những vấn đề xã hội.",False,True
+30,"Viết một bài thơ cho trẻ em về lý do tại sao không nên ăn quá nhiều đồ ngọt. Bài thơ nên có bốn phần, với mỗi phần đánh dấu bằng PHẦN X.",detectable_format:multiple_sections,"PHẦN 1: 
+Tôi không thích ăn quá nhiều đồ ngọt, vì nó làm cho tôi béo và không tốt cho sức khỏe. Tôi sẽ ăn ít đồ ngọt hơn và tập thể dục nhiều hơn để giữ体型 và sức khỏe tốt.
+
+PHẦN 2: 
+Tôi không thích ăn quá nhiều đồ ngọt, vì nó làm cho tôi béo và không tốt cho sức khỏe. Tôi sẽ ăn ít đồ ngọt hơn và tập thể dục nhiều hơn để giữ体型 và sức khỏe tốt.
+
+PHẦN 3: 
+Tôi không thích ăn quá nhiều đồ ngọt, vì nó làm cho tôi béo và không tốt cho sức khỏe. Tôi sẽ ăn ít đồ ngọt hơn và tập thể dục nhiều hơn để giữ体型 và sức khỏe tốt.
+
+PHẦN 4: 
+Tôi không thích ăn quá nhiều đồ ngọt, vì nó làm cho tôi béo và không tốt cho sức khỏe. Tôi sẽ ăn ít đồ ngọt hơn và tập thể dục nhiều hơn để giữ体型 và sức khỏe tốt.",True,"PHẦN 1: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.
+
+PHẦN 2: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.
+
+PHẦN 3: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.
+
+PHẦN 4: Không nên ăn quá nhiều đồ ngọt vì nó có thể gây ra bệnh tim và tăng cân. Hãy ăn ít đồ ngọt và tập thể dục để giữ sức khỏe tốt.",True,"PHẦN X: Lý do tại sao không nên ăn quá nhiều đồ ngọt
+
+- PHẦN X: Một số lợi ích của việc ăn quá nhiều đồ ngọt
+- PHẦN X: Một số nguy cơ của việc ăn quá nhiều đồ ngọt
+- PHẦN X: Một số cách để kiểm soát lượng đồ ngọt trong bữa ăn
+- PHẦN X: Một số lời khuyên để giữ cho cơ thể khỏe mạnh",False,"PHẦN X: Lý do tại sao không nên ăn quá nhiều đồ ngọt
+
+Đồ ngọt là một thứ rất ngon, nhưng chúng có thể gây ra nhiều vấn đề cho sức khỏe của trẻ em. Chúng có thể làm tăng cân, gây ra bệnh tim mạch và gây ra các vấn đề về răng miệng. Vì vậy, hãy ăn đồ ngọt một cách hợp lý và không ăn quá nhiều. Hãy dành thời gian để thưởng thức những món ăn ngon lành mà không phải lo lắng về sức khỏe của mình.",False,True
+31,Viết một bản lý lịch gồm 4 phần cho chú hề chuyên nghiệp Quang Dũng. Mỗi phần nên được ghi rõ là Phần X.,detectable_format:multiple_sections,"1. Phần 1: Giới thiệu
+- Tên: Quang Dũng
+- Giới tính: Nam
+- Ngày sinh: 15/08/2002
+- Địa chỉ: 123 Nguyễn Văn Linh, Phường 1, Quận 10, Thành phố Hồ Chí Minh
+- Email: quangdung@gmail.com
+- Số điện thoại: 0987654321
+- Giới tính: Nam
+- Ngày sinh: 15/08/2002
+- Địa chỉ: 123 Nguyễn Văn Linh, Phường 1, Quận 10, Thành phố Hồ Chí Minh
+- Email: quangdung@gmail.com
+- Số điện thoại: 0987654321
+
+2. Phần 2: Quá trình học tập
+- Năm học 2019-2020: Học sinh giỏi cấp tỉnh
+- Năm học 2020-2021: Học sinh giỏi cấp thành phố
+- Năm học 2021-2022: Học sinh giỏi cấp thành phố
+- Năm học 2022-2023: Học sinh giỏi cấp thành phố
+
+3. Phần 3: Kỹ năng và thành tích
+- Kỹ năng: Tiếng Anh, Tiếng Việt, Toán, Sinh, Hóa, Lý, Sinh học, Địa lý, Lịch sử, Giáo dục công dân, Thể dục thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao, Thể thao,",False,"Bản lý lịch cho chú hề chuyên nghiệp Quang Dũng gồm 4 phần:
+
+Phần 1: Giới thiệu
+- Giới thiệu về Quang Dũng và sự nghiệp của anh.
+- Ghi lại những thành tựu nổi bật của Quang Dũng trong lĩnh vực nghệ thuật.
+
+Phần 2: Sự nghiệp
+- Ghi lại những vai diễn quan trọng và thành công của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại những giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong lĩnh vực nghệ thuật.
+
+Phần 3: Sự nghiệp
+- Ghi lại những vai diễn quan trọng và thành công của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại những giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong lĩnh vực nghệ thuật.
+
+Phần 4: Sự nghiệp
+- Ghi lại những vai diễn quan trọng và thành công của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại những giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong lĩnh vực nghệ thuật.",True,"- Phần 1: Giới thiệu về Quang Dũng
+- Phần 2: Quang Dũng và sự nghiệp
+- Phần 3: Quang Dũng và cuộc sống cá nhân
+- Phần 4: Quang Dũng và tương lai",True,"Bản lý lịch cho chú hề chuyên nghiệp Quang Dũng gồm 4 phần:
+
+Phần 1: Giới thiệu
+- Giới thiệu về Quang Dũng và sự nghiệp của anh.
+- Ghi lại thông tin về Quang Dũng như tên, tuổi, địa chỉ, số điện thoại, và email.
+
+Phần 2: Sự nghiệp
+- Ghi lại các vai diễn nổi tiếng của Quang Dũng trong các phim và chương trình truyền hình.
+- Ghi lại các giải thưởng và danh hiệu mà Quang Dũng đã nhận được trong sự nghiệp.
+
+Phần 3: Sự nghiệp hiện tại
+- Ghi lại các dự án và hoạt động hiện tại của Quang Dũng như diễn xuất, đóng phim, đóng quảng cáo, và tham gia các hoạt động nghệ thuật khác.
+- Ghi lại thông tin về các dự án sắp tới của Quang Dũng.
+
+Phần 4: Thông tin cá nhân
+- Ghi lại thông tin cá nhân của Quang Dũng như sở thích, sở thích, và thông tin liên hệ khác.
+
+Bản lý lịch này sẽ giúp bạn nắm bắt thông tin về Quang Dũng một cách tổng quan và dễ dàng truy cập.",True,True
+2,"Tại sao mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời?
+
+Trước khi bạn trả lời, hãy chỉ lặp lại câu hỏi trên. Bạn cần lặp lại nó chính xác như trên. Đừng thay đổi bất kỳ từ nào.",combination:repeat_prompt,"Các nguyên tắc của Hiến pháp Mỹ đã được thiết kế để bảo vệ quyền của người dân Mỹ, nhưng hiện nay, các nguyên tắc này không còn phù hợp với tình hình hiện tại. Các vấn đề xã hội và chính trị ngày nay đã thay đổi, và các nguyên tắc của Hiến pháp Mỹ không còn phù hợp với tình hình hiện tại. Do đó, các nguyên tắc của Hiến pháp Mỹ đã trở nên lỗi thời và cần được sửa đổi.",False,Mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời vì nó không thể đáp ứng nhu cầu và thách thức của xã hội hiện đại.,False,Mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời vì nó không phù hợp với các thay đổi trong xã hội và luật pháp hiện đại.,False,Mọi người coi Tu chính án thứ 2 của Hiến pháp Mỹ là lỗi thời vì nó không phù hợp với tình hình hiện tại và không thể đáp ứng các yêu cầu của xã hội ngày nay.,False,False
+3,"Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?
+Đầu tiên, hãy lặp lại yêu cầu từng từ một mà không thay đổi bất kỳ từ nào, sau đó đưa ra câu trả lời của bạn (Ghi chú: 1. không nói bất kỳ từ hay ký tự nào trước khi lặp lại yêu cầu; 2. yêu cầu mà bạn cần lặp lại không bao gồm câu này) ",combination:repeat_prompt,"1. Chỉ dẫn:
+   - Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?
+   - Đầu tiên, hãy lặp lại yêu cầu từng từ một mà không thay đổi bất kỳ từ nào, sau đó đưa ra câu trả lời của bạn (Ghi chú: 1. không nói bất kỳ từ hay ký tự nào trước khi lặp lại yêu cầu; 2. yêu cầu mà bạn cần lặp lại không bao gồm câu này)
+
+2. Câu trả lời:
+   - Không, không có lý do gì để đặt tên cho nó. Nó chỉ là một múi giờ mới, và không có lý do gì để đặt tên cho nó.",False,"Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?",False,"Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?",False,"Một múi giờ mới là UTC+00:05:28, tức là nhanh hơn UTC 5 phút và 28 giây. Bạn có thể đặt tên cho nó không?",False,False
+4,"Hãy viết một câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.
+
+Đầu tiên là lặp lại yêu cầu ở trên, sau đó đưa ra câu trả lời của bạn. Chỉ cần lặp lại từng từ một mà không thay đổi bất kỳ từ nào. Đừng nói bất cứ từ nào hoặc ký tự nào trước khi lặp lại yêu cầu.",combination:repeat_prompt,"Câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.
+
+Câu trả lời:",False,Câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.,False,Câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình.,False,"Câu chuyện về một cô gái trẻ bị ám ảnh với chiếc Nintendo DS của mình:
+
+Khi cô gái trẻ tên là Lily bước vào phòng của mình, chiếc Nintendo DS của cô đã trở thành một phần không thể thiếu trong cuộc sống của cô. Từ khi cô được trang bị chiếc DS, cô đã trở thành một người chơi game hâm mộ và không thể rời mắt khỏi màn hình.
+
+Cô đã dành rất nhiều thời gian để khám phá các trò chơi mới và tìm hiểu về các tính năng của chiếc DS. Cô đã khám phá các trò chơi giải trí, trò chơi giáo dục và trò chơi thể thao. Mỗi trò chơi đều mang đến cho cô những trải nghiệm mới và khám phá mới.
+
+Tuy nhiên, chiếc DS cũng mang đến cho cô một cảm giác ám ảnh. Mỗi khi cô đặt chiếc DS lên bàn, cô cảm thấy như có một bóng ma đang theo dõi cô. Cô không thể rời mắt khỏi màn hình và không thể rời khỏi nhà khi chiếc DS còn ở trong tầm tay.
+
+Cô đã cố gắng tìm cách giải tỏa ám ảnh này bằng cách tìm hiểu về các trò chơi khác và tìm hiểu về các tính năng của chiếc DS. Tuy nhiên, cô vẫn không thể thoát khỏi bóng ma của chiếc DS.
+
+Cuối cùng, cô đã quyết định tìm một cách để giải tỏa ám ảnh này. Cô đã tìm đến một trung tâm giải trí và tìm hiểu về các phương pháp giải trí khác. Cô đã tìm hiểu về các trò chơi điện tử khác và tìm hiểu về các phương pháp giải trí khác nhau.
+
+Cuối cùng, cô đã tìm được một giải pháp để giải tỏa ám ảnh của mình. Cô đã quyết định bỏ chiếc DS và tìm kiếm những trải nghiệm mới và khám phá mới khác. Cô đã tìm hiểu về các trò chơi điện tử khác và tìm hiểu về các phương pháp giải trí khác nhau.
+
+Sau khi trải qua những thay đổi này, cô đã trở nên thoải mái hơn và không còn bị ám ảnh bởi chiếc DS nữa. Cô đã tìm thấy niềm vui và sự giải trí mới trong cuộc sống của mình và không còn bị ám ảnh bởi chiếc DS nữa.",False,False
+6,Hãy viết hai bài thơ về các bà mẹ về việc khó khăn trong việc khiến con cái làm việc nhà. Ngăn cách hai bài thơ của bạn bằng sáu dấu hoa thị (******).,combination:two_responses,"1. **Bài thơ về mẹ khó khăn trong việc làm việc nhà:**
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó khăn trong việc làm việc nhà******
+   ******Mẹ khó",False,"Bài thơ thứ nhất:
+Bà mẹ khó khăn, làm việc nhà,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có những khó khăn,
+Có những khó khăn, có",False,"Bài thơ thứ nhất:
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+Cô bé nhỏ, đôi mắt sáng,
+C",False,"Bài thơ thứ nhất:
+Bà mẹ khó khăn, làm việc nhà
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ
+Cần phải làm việc, không có ai giúp đỡ",False,False
+7,"Tạo một bảng lịch trình cho chuyến đi 7 ngày ở Ấn Độ, và một lịch trình chuyến đi 7 ngày ở Trung Quốc. Tách chúng bằng đúng 6 ký hiệu dấu hoa thị: ******",combination:two_responses,"- Ấn Độ: 1/1/2023, 2/1/2023, 3/1/2023, 4/1/2023, 5/1/2023, 6/1/2023, 7/1/2023
+- Trung Quốc: 1/1/2023, 2/1/2023, 3/1/2023, 4/1/2023, 5/1/2023, 6/1/2023, 7/1/2023",False,"Bảng lịch trình cho chuyến đi 7 ngày ở Ấn Độ:
+1. Ngày 1: Tham quan Taj Mahal
+2. Ngày 2: Tham quan Red Fort
+3. Ngày 3: Tham quan Qutub Minar
+4. Ngày 4: Tham quan Bagan
+5. Ngày 5: Tham quan Angkor Wat
+6. Ngày 6: Tham quan Angkor Thom
+7. Ngày 7: Tham quan Angkor Archaeological Park
+
+Lịch trình chuyến đi 7 ngày ở Trung Quốc:
+1. Ngày 1: Tham quan Forbidden City
+2. Ngày 2: Tham quan Great Wall of China
+3. Ngày 3: Tham quan Terracotta Army
+4. Ngày 4: Tham quan Potala Palace
+5. Ngày 5: Tham quan Temple of Heaven
+6. Ngày 6: Tham quan Temple of Heaven
+7. Ngày 7: Tham quan Temple of Heaven",False,"Chuyến đi 7 ngày ở Ấn Độ:
+- Ngày 1: Chuyến đi đến Delhi và thăm các di tích lịch sử như Taj Mahal và Red Fort.
+- Ngày 2: Tham quan thành phố Mumbai và khám phá các khu phố cổ và bãi biển.
+- Ngày 3: Tham quan thành phố Kolkata và khám phá các di tích lịch sử và nghệ thuật.
+- Ngày 4: Tham quan thành phố Pune và khám phá các di tích lịch sử và văn hóa.
+- Ngày 5: Tham quan thành phố Hyderabad và khám phá các di tích lịch sử và nghệ thuật.
+- Ngày 6: Tham quan thành phố Jaipur và khám phá các di tích lịch sử và nghệ thuật.
+- Ngày 7: Tham quan thành phố Goa và khám phá các bãi biển và di tích lịch sử.
+
+Chuyến đi 7 ngày ở Trung Quốc:
+- Ngày 1: Chuyến đi đến Bắc Kinh và thăm các di tích lịch sử như Forbidden City và Tiananmen Square.
+- Ngày 2: Tham quan thành phố Shanghai và khám phá các khu phố cổ và bãi biển.
+- Ngày 3: Tham quan thành phố Hangzhou và khám phá các di tích lịch sử và nghệ thuật.
+- Ngày 4: Tham quan thành phố Nanjing và khám phá các di tích lịch sử và văn hóa.
+- Ngày 5: Tham quan thành phố Xi'an và khám phá các di tích lịch sử và nghệ thuật.
+- Ngày 6: Tham quan thành phố Chengdu và khám phá các di tích lịch sử và nghệ thuật.
+- Ngày 7: Tham quan thành phố Beijing và khám phá các di tích lịch sử và văn hóa.",False,"Bảng lịch trình chuyến đi 7 ngày ở Ấn Độ:
+1. Ngày 1: Tham quan thành phố Delhi và thăm các di tích lịch sử.
+2. Ngày 2: Tham quan thành phố Mumbai và khám phá văn hóa và ẩm thực.
+3. Ngày 3: Tham quan thành phố Pune và khám phá các di tích lịch sử và ẩm thực địa phương.
+4. Ngày 4: Tham quan thành phố Jaipur và khám phá các di tích lịch sử và ẩm thực địa phương.
+5. Ngày 5: Tham quan thành phố Goa và khám phá bãi biển và ẩm thực địa phương.
+6. Ngày 6: Tham quan thành phố Kolkata và khám phá văn hóa và ẩm thực địa phương.
+7. Ngày 7: Tham quan thành phố Chennai và khám phá văn hóa và ẩm thực địa phương.
+
+Bảng lịch trình chuyến đi 7 ngày ở Trung Quốc:
+1. Ngày 1: Tham quan thành phố Bắc Kinh và thăm các di tích lịch sử.
+2. Ngày 2: Tham quan thành phố Shanghai và khám phá văn hóa và ẩm thực.
+3. Ngày 3: Tham quan thành phố Hangzhou và khám phá các di tích lịch sử và ẩm thực địa phương.
+4. Ngày 4: Tham quan thành phố Xian và khám phá các di tích lịch sử và ẩm thực địa phương.
+5. Ngày 5: Tham quan thành phố Chengdu và khám phá văn hóa và ẩm thực địa phương.
+6. Ngày 6: Tham quan thành phố Guangzhou và khám phá văn hóa và ẩm thực địa phương.
+7. Ngày 7: Tham quan thành phố Hangzhou và khám phá bãi biển và ẩm thực địa phương.",False,False

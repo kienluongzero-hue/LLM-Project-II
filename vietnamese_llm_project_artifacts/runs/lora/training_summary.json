@@ -1,0 +1,38 @@
+{
+  "method": "lora",
+  "status": "completed",
+  "total_parameters": 1562179072,
+  "trainable_parameters": 18464768,
+  "trainable_percent": 1.1819879251333358,
+  "global_steps": 376,
+  "epochs": 2,
+  "wall_clock_sec": 2969.780207935,
+  "wall_clock_min": 49.496336798916666,
+  "peak_vram_allocated_gb": 4.872003078460693,
+  "peak_vram_reserved_gb": 13.8046875,
+  "processed_tokens_estimate": 1416968,
+  "estimated_tokens_per_sec": 477.1289121713392,
+  "adapter_weight_size_mb": 70.48712921142578,
+  "adapter_artifact_size_mb": 85.63654708862305,
+  "best_eval_loss": 0.9729233384132385,
+  "final_eval_loss": 0.9729233384132385,
+  "trainer_train_metrics": {
+    "train_runtime": 2969.0733,
+    "train_samples_per_second": 2.021,
+    "train_steps_per_second": 0.127,
+    "total_flos": 1.1297248176119808e+16,
+    "train_loss": 1.0109085364544645
+  },
+  "trainer_final_eval_metrics": {
+    "eval_loss": 0.9729233384132385,
+    "eval_runtime": 23.2815,
+    "eval_samples_per_second": 8.591,
+    "eval_steps_per_second": 8.591
+  },
+  "base_weight_format": "FP16",
+  "optimizer": "AdamW",
+  "optimizer_initial_lrs": null,
+  "loraplus_learning_rate_A": null,
+  "loraplus_learning_rate_B": null,
+  "loraplus_lr_ratio_B_over_A": null
+}
